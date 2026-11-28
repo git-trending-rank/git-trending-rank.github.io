@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026-11-28
-date: 2026-11-28T14:34:28Z
+date: 2026-11-28T22:15:10Z
 categories:
 - daily
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 26793</span>
-						<span>🔱 2752</span>
+						<span>⭐ 27233</span>
+						<span>🔱 2826</span>
 					</div>
 				<div class="stars-today">⭐ 1372 stars today</div>
 				</div>
@@ -52,8 +52,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 328773</span>
-						<span>🔱 29229</span>
+						<span>⭐ 329061</span>
+						<span>🔱 29274</span>
 					</div>
 				<div class="stars-today">⭐ 809 stars today</div>
 				</div>
@@ -74,8 +74,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 67293</span>
-						<span>🔱 6195</span>
+						<span>⭐ 67489</span>
+						<span>🔱 6226</span>
 					</div>
 				<div class="stars-today">⭐ 561 stars today</div>
 				</div>
@@ -96,8 +96,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 72440</span>
-						<span>🔱 9484</span>
+						<span>⭐ 72547</span>
+						<span>🔱 9525</span>
 					</div>
 				<div class="stars-today">⭐ 391 stars today</div>
 				</div>
@@ -118,8 +118,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 20112</span>
-						<span>🔱 2269</span>
+						<span>⭐ 20168</span>
+						<span>🔱 2307</span>
 					</div>
 				<div class="stars-today">⭐ 214 stars today</div>
 				</div>
@@ -140,8 +140,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 212040</span>
-						<span>🔱 11172</span>
+						<span>⭐ 212243</span>
+						<span>🔱 11218</span>
 					</div>
 				<div class="stars-today">⭐ 717 stars today</div>
 				</div>
@@ -162,8 +162,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C</span>
-						<span>⭐ 33721</span>
-						<span>🔱 8496</span>
+						<span>⭐ 33750</span>
+						<span>🔱 8532</span>
 					</div>
 				<div class="stars-today">⭐ 131 stars today</div>
 				</div>
@@ -184,8 +184,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 12999</span>
-						<span>🔱 3833</span>
+						<span>⭐ 13028</span>
+						<span>🔱 3862</span>
 					</div>
 				<div class="stars-today">⭐ 111 stars today</div>
 				</div>
@@ -206,8 +206,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 74741</span>
-						<span>🔱 5065</span>
+						<span>⭐ 74898</span>
+						<span>🔱 5099</span>
 					</div>
 				<div class="stars-today">⭐ 499 stars today</div>
 				</div>
@@ -228,8 +228,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 76645</span>
-						<span>🔱 6829</span>
+						<span>⭐ 76812</span>
+						<span>🔱 6864</span>
 					</div>
 				<div class="stars-today">⭐ 519 stars today</div>
 				</div>
@@ -250,8 +250,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 13774</span>
-						<span>🔱 1656</span>
+						<span>⭐ 13878</span>
+						<span>🔱 1692</span>
 					</div>
 				<div class="stars-today">⭐ 293 stars today</div>
 				</div>
@@ -267,13 +267,13 @@ keywords:
 
       app-store-compliance</a></p>
 				<p>
-      Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
+      Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 8310</span>
-						<span>🔱 634</span>
+						<span>⭐ 8547</span>
+						<span>🔱 690</span>
 					</div>
 				<div class="stars-today">⭐ 907 stars today</div>
 				</div>
@@ -294,8 +294,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 16283</span>
-						<span>🔱 2184</span>
+						<span>⭐ 16395</span>
+						<span>🔱 2211</span>
 					</div>
 				<div class="stars-today">⭐ 270 stars today</div>
 				</div>
@@ -316,8 +316,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 79714</span>
-						<span>🔱 5876</span>
+						<span>⭐ 79870</span>
+						<span>🔱 5915</span>
 					</div>
 				<div class="stars-today">⭐ 495 stars today</div>
 				</div>
@@ -338,8 +338,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 20300</span>
-						<span>🔱 1305</span>
+						<span>⭐ 20457</span>
+						<span>🔱 1332</span>
 					</div>
 				<div class="stars-today">⭐ 664 stars today</div>
 				</div>
@@ -360,8 +360,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 17921</span>
-						<span>🔱 2526</span>
+						<span>⭐ 18092</span>
+						<span>🔱 2575</span>
 					</div>
 				<div class="stars-today">⭐ 517 stars today</div>
 				</div>
