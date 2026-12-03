@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年第49周
-date: 2026-12-02T05:16:48Z
+date: 2026-12-03T05:39:23Z
 categories:
 - weekly
 keywords:
@@ -30,10 +30,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 16095</span>
-						<span>🔱 1423</span>
+						<span>⭐ 16242</span>
+						<span>🔱 1387</span>
 					</div>
-				<div class="stars-today">⭐ 1222 stars this week</div>
+				<div class="stars-today">⭐ 1177 stars this week</div>
 				</div>
 			</div>
 	
@@ -52,10 +52,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 15348</span>
-						<span>🔱 1845</span>
+						<span>⭐ 15816</span>
+						<span>🔱 1835</span>
 					</div>
-				<div class="stars-today">⭐ 2622 stars this week</div>
+				<div class="stars-today">⭐ 2668 stars this week</div>
 				</div>
 			</div>
 	
@@ -74,10 +74,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 12286</span>
-						<span>🔱 803</span>
+						<span>⭐ 12440</span>
+						<span>🔱 783</span>
 					</div>
-				<div class="stars-today">⭐ 1487 stars this week</div>
+				<div class="stars-today">⭐ 1420 stars this week</div>
 				</div>
 			</div>
 	
@@ -96,10 +96,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 6042</span>
-						<span>🔱 880</span>
+						<span>⭐ 6324</span>
+						<span>🔱 919</span>
 					</div>
-				<div class="stars-today">⭐ 2504 stars this week</div>
+				<div class="stars-today">⭐ 2709 stars this week</div>
 				</div>
 			</div>
 	
@@ -118,10 +118,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 57761</span>
-						<span>🔱 4670</span>
+						<span>⭐ 57936</span>
+						<span>🔱 4626</span>
 					</div>
-				<div class="stars-today">⭐ 1761 stars this week</div>
+				<div class="stars-today">⭐ 1678 stars this week</div>
 				</div>
 			</div>
 	
@@ -135,15 +135,15 @@ keywords:
 
       last30days-skill</a></p>
 				<p>
-      AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 79074</span>
-						<span>🔱 7153</span>
+						<span>⭐ 79717</span>
+						<span>🔱 7305</span>
 					</div>
-				<div class="stars-today">⭐ 4939 stars this week</div>
+				<div class="stars-today">⭐ 4684 stars this week</div>
 				</div>
 			</div>
 	
@@ -162,10 +162,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 60122</span>
-						<span>🔱 4849</span>
+						<span>⭐ 60244</span>
+						<span>🔱 4848</span>
 					</div>
-				<div class="stars-today">⭐ 969 stars this week</div>
+				<div class="stars-today">⭐ 922 stars this week</div>
 				</div>
 			</div>
 	
@@ -184,10 +184,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 9404</span>
-						<span>🔱 1551</span>
+						<span>⭐ 9550</span>
+						<span>🔱 1527</span>
 					</div>
-				<div class="stars-today">⭐ 1116 stars this week</div>
+				<div class="stars-today">⭐ 1076 stars this week</div>
 				</div>
 			</div>
 	
@@ -206,10 +206,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 22423</span>
-						<span>🔱 2116</span>
+						<span>⭐ 22512</span>
+						<span>🔱 2072</span>
 					</div>
-				<div class="stars-today">⭐ 883 stars this week</div>
+				<div class="stars-today">⭐ 808 stars this week</div>
 				</div>
 			</div>
 	
@@ -228,10 +228,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 34338</span>
-						<span>🔱 2676</span>
+						<span>⭐ 34531</span>
+						<span>🔱 2689</span>
 					</div>
-				<div class="stars-today">⭐ 1529 stars this week</div>
+				<div class="stars-today">⭐ 1429 stars this week</div>
 				</div>
 			</div>
 	
@@ -250,10 +250,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Objective-C</span>
-						<span>⭐ 2732</span>
+						<span>⭐ 2762</span>
 						<span>🔱 217</span>
 					</div>
-				<div class="stars-today">⭐ 253 stars this week</div>
+				<div class="stars-today">⭐ 251 stars this week</div>
 				</div>
 			</div>
 	
@@ -272,10 +272,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Ruby</span>
-						<span>⭐ 18747</span>
-						<span>🔱 1608</span>
+						<span>⭐ 18873</span>
+						<span>🔱 1603</span>
 					</div>
-				<div class="stars-today">⭐ 1015 stars this week</div>
+				<div class="stars-today">⭐ 945 stars this week</div>
 				</div>
 			</div>
 	
@@ -294,10 +294,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 55664</span>
-						<span>🔱 3947</span>
+						<span>⭐ 55902</span>
+						<span>🔱 3954</span>
 					</div>
-				<div class="stars-today">⭐ 1935 stars this week</div>
+				<div class="stars-today">⭐ 2082 stars this week</div>
 				</div>
 			</div>
 	
@@ -316,10 +316,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 32352</span>
-						<span>🔱 2855</span>
+						<span>⭐ 32435</span>
+						<span>🔱 2850</span>
 					</div>
-				<div class="stars-today">⭐ 826 stars this week</div>
+				<div class="stars-today">⭐ 731 stars this week</div>
 				</div>
 			</div>
 	
@@ -333,15 +333,15 @@ keywords:
 
       ffmpeg-skill</a></p>
 				<p>
-      Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+      Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 13447</span>
-						<span>🔱 1071</span>
+						<span>⭐ 13773</span>
+						<span>🔱 1084</span>
 					</div>
-				<div class="stars-today">⭐ 2804 stars this week</div>
+				<div class="stars-today">⭐ 2675 stars this week</div>
 				</div>
 			</div>
 	
