@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年第49周
-date: 2026-12-04T06:23:22Z
+date: 2026-12-04T16:27:24Z
 categories:
 - weekly
 keywords:
@@ -16,112 +16,88 @@ keywords:
 
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/backnotprop/plannotator" target="_blank">
+				<p><a href="https://github.com/anthropics/formal-math" target="_blank">
     
 
 
       
-        backnotprop /
+        anthropics /
 
-      plannotator</a></p>
-				<p>
-      The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
-    </p>
+      formal-math</a></p>
+				<p></p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 16403</span>
-						<span>🔱 1381</span>
+						<span>🔠 Lean</span>
+						<span>⭐ 1878</span>
+						<span>🔱 243</span>
 					</div>
-				<div class="stars-today">⭐ 1153 stars this week</div>
+				<div class="stars-today">⭐ 757 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/google-labs-code/stitch-skills" target="_blank">
+				<p><a href="https://github.com/p-e-w/heretic" target="_blank">
     
 
 
       
-        google-labs-code /
+        p-e-w /
 
-      stitch-skills</a></p>
+      heretic</a></p>
 				<p>
-      A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+      Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 16247</span>
-						<span>🔱 1853</span>
+						<span>🔠 Python</span>
+						<span>⭐ 45422</span>
+						<span>🔱 8520</span>
 					</div>
-				<div class="stars-today">⭐ 2852 stars this week</div>
+				<div class="stars-today">⭐ 2043 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/GoogleChrome/modern-web-guidance-src" target="_blank">
+				<p><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank">
     
 
 
       
-        GoogleChrome /
+        elementalsouls /
 
-      modern-web-guidance-src</a></p>
+      Claude-BugHunter</a></p>
 				<p>
-      Keep your coding agent up to date with the latest web best practices
+      A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 12555</span>
-						<span>🔱 758</span>
+						<span>🔠 Python</span>
+						<span>⭐ 35146</span>
+						<span>🔱 3474</span>
 					</div>
-				<div class="stars-today">⭐ 1319 stars this week</div>
+				<div class="stars-today">⭐ 10237 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/n8n-io/nod" target="_blank">
+				<p><a href="https://github.com/zhouxiaoka/autoclip" target="_blank">
     
 
 
       
-        n8n-io /
+        zhouxiaoka /
 
-      nod</a></p>
+      autoclip</a></p>
 				<p>
-      Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
+      AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 6618</span>
-						<span>🔱 948</span>
+						<span>🔠 Python</span>
+						<span>⭐ 21996</span>
+						<span>🔱 3065</span>
 					</div>
-				<div class="stars-today">⭐ 2652 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/alibaba/open-code-review" target="_blank">
-    
-
-
-      
-        alibaba /
-
-      open-code-review</a></p>
-				<p>
-      Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 58114</span>
-						<span>🔱 4624</span>
-					</div>
-				<div class="stars-today">⭐ 1511 stars this week</div>
+				<div class="stars-today">⭐ 4778 stars this week</div>
 				</div>
 			</div>
 	
@@ -140,230 +116,208 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 80372</span>
-						<span>🔱 7421</span>
+						<span>⭐ 80575</span>
+						<span>🔱 7474</span>
 					</div>
 				<div class="stars-today">⭐ 4623 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank">
+				<p><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">
     
 
 
       
-        ChromeDevTools /
+        VoltAgent /
 
-      chrome-devtools-mcp</a></p>
+      awesome-design-md</a></p>
 				<p>
-      Chrome DevTools for coding agents
+      A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 60404</span>
-						<span>🔱 4858</span>
+						<span>🔠 </span>
+						<span>⭐ 132699</span>
+						<span>🔱 14583</span>
 					</div>
-				<div class="stars-today">⭐ 933 stars this week</div>
+				<div class="stars-today">⭐ 3096 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/tradermonty/claude-trading-skills" target="_blank">
+				<p><a href="https://github.com/cathrynlavery/diagram-design" target="_blank">
     
 
 
       
-        tradermonty /
+        cathrynlavery /
 
-      claude-trading-skills</a></p>
+      diagram-design</a></p>
 				<p>
-      Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
+      Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 HTML</span>
+						<span>⭐ 79057</span>
+						<span>🔱 5537</span>
+					</div>
+				<div class="stars-today">⭐ 4878 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/HKUDS/CLI-Anything" target="_blank">
+    
+
+
+      
+        HKUDS /
+
+      CLI-Anything</a></p>
+				<p>
+      "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 9677</span>
-						<span>🔱 1518</span>
+						<span>⭐ 70895</span>
+						<span>🔱 6674</span>
 					</div>
-				<div class="stars-today">⭐ 1089 stars this week</div>
+				<div class="stars-today">⭐ 4253 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/ag-ui-protocol/ag-ui" target="_blank">
+				<p><a href="https://github.com/obra/superpowers" target="_blank">
     
 
 
       
-        ag-ui-protocol /
+        obra /
 
-      ag-ui</a></p>
+      superpowers</a></p>
 				<p>
-      AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 22588</span>
-						<span>🔱 2052</span>
-					</div>
-				<div class="stars-today">⭐ 753 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/meta/astryx" target="_blank">
-    
-
-
-      
-        meta /
-
-      astryx</a></p>
-				<p>
-      An open source design system that's fully customizable and agent ready
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 34790</span>
-						<span>🔱 2709</span>
-					</div>
-				<div class="stars-today">⭐ 1409 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/pookjw/HermesEnabler" target="_blank">
-    
-
-
-      
-        pookjw /
-
-      HermesEnabler</a></p>
-				<p>
-      Enable Hermès Watch Faces on any Apple Watch devices
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Objective-C</span>
-						<span>⭐ 2789</span>
-						<span>🔱 219</span>
-					</div>
-				<div class="stars-today">⭐ 248 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/we-promise/sure" target="_blank">
-    
-
-
-      
-        we-promise /
-
-      sure</a></p>
-				<p>
-      The personal finance app for everyone (by everyone)
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Ruby</span>
-						<span>⭐ 19043</span>
-						<span>🔱 1614</span>
-					</div>
-				<div class="stars-today">⭐ 929 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/obsidianmd/obsidian-skills" target="_blank">
-    
-
-
-      
-        obsidianmd /
-
-      obsidian-skills</a></p>
-				<p>
-      Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
+      An agentic skills framework & software development methodology that works.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 56153</span>
-						<span>🔱 3965</span>
+						<span>⭐ 332675</span>
+						<span>🔱 29815</span>
 					</div>
-				<div class="stars-today">⭐ 2175 stars this week</div>
+				<div class="stars-today">⭐ 6302 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/dream-num/univer" target="_blank">
+				<p><a href="https://github.com/google-labs-code/stitch-skills" target="_blank">
     
 
 
       
-        dream-num /
+        google-labs-code /
 
-      univer</a></p>
+      stitch-skills</a></p>
 				<p>
-      Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
+      A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 32519</span>
-						<span>🔱 2851</span>
+						<span>⭐ 16409</span>
+						<span>🔱 1892</span>
 					</div>
-				<div class="stars-today">⭐ 675 stars this week</div>
+				<div class="stars-today">⭐ 2852 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/kajisho5/ffmpeg-skill" target="_blank">
+				<p><a href="https://github.com/stablyai/orca" target="_blank">
     
 
 
       
-        kajisho5 /
+        stablyai /
 
-      ffmpeg-skill</a></p>
+      orca</a></p>
 				<p>
-      Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 14091</span>
-						<span>🔱 1104</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 156030</span>
+						<span>🔱 10021</span>
 					</div>
-				<div class="stars-today">⭐ 2577 stars this week</div>
+				<div class="stars-today">⭐ 14192 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/jiwoochris/artex-global" target="_blank">
+				<p><a href="https://github.com/toeverything/AFFiNE" target="_blank">
     
 
 
       
-        jiwoochris /
+        toeverything /
 
-      artex-global</a></p>
+      AFFiNE</a></p>
 				<p>
-      Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)
+      There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. 
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 5869</span>
-						<span>🔱 4336</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 82352</span>
+						<span>🔱 6221</span>
 					</div>
-				<div class="stars-today">⭐ 658 stars this week</div>
+				<div class="stars-today">⭐ 3284 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/yc-software/qm" target="_blank">
+    
+
+
+      
+        yc-software /
+
+      qm</a></p>
+				<p>
+      Multiplayer agent harness for teams
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 16238</span>
+						<span>🔱 2019</span>
+					</div>
+				<div class="stars-today">⭐ 436 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/cursor/plugins" target="_blank">
+    
+
+
+      
+        cursor /
+
+      plugins</a></p>
+				<p>
+      Cursor plugin specification and official plugins
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 21571</span>
+						<span>🔱 2590</span>
+					</div>
+				<div class="stars-today">⭐ 1666 stars this week</div>
 				</div>
 			</div>
 	

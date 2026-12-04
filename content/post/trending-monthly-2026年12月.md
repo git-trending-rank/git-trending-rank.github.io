@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-04T06:23:22Z
+date: 2026-12-04T16:27:24Z
 categories:
 - monthly
 keywords:
@@ -16,156 +16,24 @@ keywords:
 
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/Nutlope/hallmark" target="_blank">
+				<p><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank">
     
 
 
       
-        Nutlope /
+        elementalsouls /
 
-      hallmark</a></p>
+      Claude-BugHunter</a></p>
 				<p>
-      Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 CSS</span>
-						<span>⭐ 66389</span>
-						<span>🔱 3702</span>
-					</div>
-				<div class="stars-today">⭐ 19701 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/cloudflare/security-audit-skill" target="_blank">
-    
-
-
-      
-        cloudflare /
-
-      security-audit-skill</a></p>
-				<p>
-      A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 82117</span>
-						<span>🔱 5602</span>
-					</div>
-				<div class="stars-today">⭐ 24416 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/milind-soni/OpenMausBot" target="_blank">
-    
-
-
-      
-        milind-soni /
-
-      OpenMausBot</a></p>
-				<p>
-      Open-source Grok Bot alternative with a virtual machine that bots can use
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 30390</span>
-						<span>🔱 4339</span>
-					</div>
-				<div class="stars-today">⭐ 18938 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/pingdotgg/t3code" target="_blank">
-    
-
-
-      
-        pingdotgg /
-
-      t3code</a></p>
-				<p>
-      The best way to control Claude Code, Codex and more from any computer or phone
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 88751</span>
-						<span>🔱 15365</span>
-					</div>
-				<div class="stars-today">⭐ 45414 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/anthropics/skills" target="_blank">
-    
-
-
-      
-        anthropics /
-
-      skills</a></p>
-				<p>
-      Public repository for Agent Skills
+      A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 204135</span>
-						<span>🔱 23896</span>
+						<span>⭐ 35146</span>
+						<span>🔱 3474</span>
 					</div>
-				<div class="stars-today">⭐ 17590 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/thedotmack/claude-mem" target="_blank">
-    
-
-
-      
-        thedotmack /
-
-      claude-mem</a></p>
-				<p>
-      Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 121655</span>
-						<span>🔱 10601</span>
-					</div>
-				<div class="stars-today">⭐ 10766 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/Jakeschincariol/instagram-agent-skill" target="_blank">
-    
-
-
-      
-        Jakeschincariol /
-
-      instagram-agent-skill</a></p>
-				<p>
-      Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 11876</span>
-						<span>🔱 1837</span>
-					</div>
-				<div class="stars-today">⭐ 6997 stars this month</div>
+				<div class="stars-today">⭐ 28887 stars this month</div>
 				</div>
 			</div>
 	
@@ -184,164 +52,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 16403</span>
-						<span>🔱 1381</span>
+						<span>⭐ 16474</span>
+						<span>🔱 1386</span>
 					</div>
 				<div class="stars-today">⭐ 6555 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/Ebony-Vinyl/dsh-our-free-model" target="_blank">
-    
-
-
-      
-        Ebony-Vinyl /
-
-      dsh-our-free-model</a></p>
-				<p>
-      在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 93828</span>
-						<span>🔱 2670</span>
-					</div>
-				<div class="stars-today">⭐ 37714 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/HKUDS/DeepTutor" target="_blank">
-    
-
-
-      
-        HKUDS /
-
-      DeepTutor</a></p>
-				<p>
-      DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 65490</span>
-						<span>🔱 7876</span>
-					</div>
-				<div class="stars-today">⭐ 11071 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/yetone/magpie" target="_blank">
-    
-
-
-      
-        yetone /
-
-      magpie</a></p>
-				<p>
-      Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 45476</span>
-						<span>🔱 4185</span>
-					</div>
-				<div class="stars-today">⭐ 16764 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/pbakaus/impeccable" target="_blank">
-    
-
-
-      
-        pbakaus /
-
-      impeccable</a></p>
-				<p>
-      The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 121686</span>
-						<span>🔱 7345</span>
-					</div>
-				<div class="stars-today">⭐ 20719 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/Jakeschincariol/replica-skill" target="_blank">
-    
-
-
-      
-        Jakeschincariol /
-
-      replica-skill</a></p>
-				<p>
-      Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 11440</span>
-						<span>🔱 2089</span>
-					</div>
-				<div class="stars-today">⭐ 4073 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/sherlock-project/sherlock" target="_blank">
-    
-
-
-      
-        sherlock-project /
-
-      sherlock</a></p>
-				<p>
-      Hunt down social media accounts by username across social networks
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 120861</span>
-						<span>🔱 13718</span>
-					</div>
-				<div class="stars-today">⭐ 25668 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/AgriciDaniel/claude-seo" target="_blank">
-    
-
-
-      
-        AgriciDaniel /
-
-      claude-seo</a></p>
-				<p>
-      Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 34563</span>
-						<span>🔱 4333</span>
-					</div>
-				<div class="stars-today">⭐ 8402 stars this month</div>
 				</div>
 			</div>
 	
@@ -360,54 +74,186 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 16247</span>
-						<span>🔱 1853</span>
+						<span>⭐ 16409</span>
+						<span>🔱 1892</span>
 					</div>
 				<div class="stars-today">⭐ 7398 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/heygen-com/hyperframes" target="_blank">
+				<p><a href="https://github.com/anthropics/skills" target="_blank">
     
 
 
       
-        heygen-com /
+        anthropics /
 
-      hyperframes</a></p>
+      skills</a></p>
 				<p>
-      Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 95506</span>
-						<span>🔱 9021</span>
-					</div>
-				<div class="stars-today">⭐ 17495 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank">
-    
-
-
-      
-        elementalsouls /
-
-      Claude-BugHunter</a></p>
-				<p>
-      A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+      Public repository for Agent Skills
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 34721</span>
-						<span>🔱 3395</span>
+						<span>⭐ 204308</span>
+						<span>🔱 23941</span>
 					</div>
-				<div class="stars-today">⭐ 28887 stars this month</div>
+				<div class="stars-today">⭐ 17590 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/milind-soni/OpenMausBot" target="_blank">
+    
+
+
+      
+        milind-soni /
+
+      OpenMausBot</a></p>
+				<p>
+      Open-source Grok Bot alternative with a virtual machine that bots can use
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 30527</span>
+						<span>🔱 4351</span>
+					</div>
+				<div class="stars-today">⭐ 18938 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/mvanhorn/last30days-skill" target="_blank">
+    
+
+
+      
+        mvanhorn /
+
+      last30days-skill</a></p>
+				<p>
+      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 80575</span>
+						<span>🔱 7474</span>
+					</div>
+				<div class="stars-today">⭐ 14019 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/HKUDS/CLI-Anything" target="_blank">
+    
+
+
+      
+        HKUDS /
+
+      CLI-Anything</a></p>
+				<p>
+      "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 70895</span>
+						<span>🔱 6674</span>
+					</div>
+				<div class="stars-today">⭐ 12917 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/pingdotgg/t3code" target="_blank">
+    
+
+
+      
+        pingdotgg /
+
+      t3code</a></p>
+				<p>
+      The best way to control Claude Code, Codex and more from any computer or phone
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 89238</span>
+						<span>🔱 15420</span>
+					</div>
+				<div class="stars-today">⭐ 45414 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/sherlock-project/sherlock" target="_blank">
+    
+
+
+      
+        sherlock-project /
+
+      sherlock</a></p>
+				<p>
+      Hunt down social media accounts by username across social networks
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 120998</span>
+						<span>🔱 13728</span>
+					</div>
+				<div class="stars-today">⭐ 25668 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/p-e-w/heretic" target="_blank">
+    
+
+
+      
+        p-e-w /
+
+      heretic</a></p>
+				<p>
+      Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 45422</span>
+						<span>🔱 8520</span>
+					</div>
+				<div class="stars-today">⭐ 6410 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/NVIDIA/auto-ontology" target="_blank">
+    
+
+
+      
+        NVIDIA /
+
+      auto-ontology</a></p>
+				<p>
+      Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 19146</span>
+						<span>🔱 1740</span>
+					</div>
+				<div class="stars-today">⭐ 15608 stars this month</div>
 				</div>
 			</div>
 	
@@ -426,10 +272,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 14091</span>
-						<span>🔱 1104</span>
+						<span>⭐ 14204</span>
+						<span>🔱 1110</span>
 					</div>
 				<div class="stars-today">⭐ 9538 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/tradermonty/claude-trading-skills" target="_blank">
+    
+
+
+      
+        tradermonty /
+
+      claude-trading-skills</a></p>
+				<p>
+      Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 9726</span>
+						<span>🔱 1524</span>
+					</div>
+				<div class="stars-today">⭐ 6149 stars this month</div>
 				</div>
 			</div>
 	
@@ -448,10 +316,98 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 55389</span>
-						<span>🔱 3864</span>
+						<span>⭐ 55477</span>
+						<span>🔱 3868</span>
 					</div>
 				<div class="stars-today">⭐ 10103 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/google/elephant-goldfish-model" target="_blank">
+    
+
+
+      
+        google /
+
+      elephant-goldfish-model</a></p>
+				<p>
+      Open-source plugin for designing and reviewing software with agents
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 24873</span>
+						<span>🔱 1840</span>
+					</div>
+				<div class="stars-today">⭐ 13409 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/obra/superpowers" target="_blank">
+    
+
+
+      
+        obra /
+
+      superpowers</a></p>
+				<p>
+      An agentic skills framework & software development methodology that works.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Shell</span>
+						<span>⭐ 332675</span>
+						<span>🔱 29815</span>
+					</div>
+				<div class="stars-today">⭐ 24588 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/ZhuLinsen/daily_stock_analysis" target="_blank">
+    
+
+
+      
+        ZhuLinsen /
+
+      daily_stock_analysis</a></p>
+				<p>
+      LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 75946</span>
+						<span>🔱 59454</span>
+					</div>
+				<div class="stars-today">⭐ 8750 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/LadybirdBrowser/ladybird" target="_blank">
+    
+
+
+      
+        LadybirdBrowser /
+
+      ladybird</a></p>
+				<p>
+      Truly independent web browser
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 70399</span>
+						<span>🔱 3389</span>
+					</div>
+				<div class="stars-today">⭐ 3784 stars this month</div>
 				</div>
 			</div>
 	
