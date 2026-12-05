@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026-12-05
-date: 2026-12-05T00:14:09Z
+date: 2026-12-05T09:51:48Z
 categories:
 - daily
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 339518</span>
-						<span>🔱 28690</span>
+						<span>⭐ 339917</span>
+						<span>🔱 28781</span>
 					</div>
 				<div class="stars-today">⭐ 694 stars today</div>
 				</div>
@@ -52,8 +52,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 91021</span>
-						<span>🔱 39526</span>
+						<span>⭐ 91149</span>
+						<span>🔱 39578</span>
 					</div>
 				<div class="stars-today">⭐ 49 stars today</div>
 				</div>
@@ -74,8 +74,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 17175</span>
-						<span>🔱 1195</span>
+						<span>⭐ 17581</span>
+						<span>🔱 1243</span>
 					</div>
 				<div class="stars-today">⭐ 231 stars today</div>
 				</div>
@@ -94,8 +94,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 20404</span>
-						<span>🔱 2953</span>
+						<span>⭐ 20591</span>
+						<span>🔱 3003</span>
 					</div>
 				<div class="stars-today">⭐ 297 stars today</div>
 				</div>
@@ -116,8 +116,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 </span>
-						<span>⭐ 21305</span>
-						<span>🔱 1733</span>
+						<span>⭐ 21376</span>
+						<span>🔱 1771</span>
 					</div>
 				<div class="stars-today">⭐ 59 stars today</div>
 				</div>
@@ -138,10 +138,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Kotlin</span>
-						<span>⭐ 3070</span>
-						<span>🔱 355</span>
+						<span>⭐ 3233</span>
+						<span>🔱 410</span>
 					</div>
 				<div class="stars-today">⭐ 135 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/BitterSecurity/Decepticon" target="_blank">
+    
+
+
+      
+        BitterSecurity /
+
+      Decepticon</a></p>
+				<p>
+      Autonomous Hacking Agent for Red Team
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 7383</span>
+						<span>🔱 1492</span>
+					</div>
+				<div class="stars-today">⭐ 28 stars today</div>
 				</div>
 			</div>
 	
@@ -160,8 +182,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 31341</span>
-						<span>🔱 2564</span>
+						<span>⭐ 31551</span>
+						<span>🔱 2626</span>
 					</div>
 				<div class="stars-today">⭐ 66 stars today</div>
 				</div>
@@ -182,8 +204,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 21647</span>
-						<span>🔱 2622</span>
+						<span>⭐ 21758</span>
+						<span>🔱 2676</span>
 					</div>
 				<div class="stars-today">⭐ 279 stars today</div>
 				</div>
@@ -204,8 +226,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 60597</span>
-						<span>🔱 4901</span>
+						<span>⭐ 60749</span>
+						<span>🔱 4952</span>
 					</div>
 				<div class="stars-today">⭐ 158 stars today</div>
 				</div>
@@ -226,8 +248,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 125089</span>
-						<span>🔱 23916</span>
+						<span>⭐ 125371</span>
+						<span>🔱 23977</span>
 					</div>
 				<div class="stars-today">⭐ 215 stars today</div>
 				</div>
