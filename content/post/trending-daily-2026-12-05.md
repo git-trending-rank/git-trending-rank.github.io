@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026-12-05
-date: 2026-12-05T09:51:48Z
+date: 2026-12-05T18:27:48Z
 categories:
 - daily
 keywords:
@@ -14,6 +14,72 @@ keywords:
 	<main class="container">
         <div class="repo-list" id="repoList">
 
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/Infisical/infisical" target="_blank">
+    
+
+
+      
+        Infisical /
+
+      infisical</a></p>
+				<p>
+      Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 31798</span>
+						<span>🔱 2671</span>
+					</div>
+				<div class="stars-today">⭐ 513 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/jundot/omlx" target="_blank">
+    
+
+
+      
+        jundot /
+
+      omlx</a></p>
+				<p>
+      LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 24398</span>
+						<span>🔱 2312</span>
+					</div>
+				<div class="stars-today">⭐ 75 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/unslothai/unsloth" target="_blank">
+    
+
+
+      
+        unslothai /
+
+      unsloth</a></p>
+				<p>
+      Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 81095</span>
+						<span>🔱 7631</span>
+					</div>
+				<div class="stars-today">⭐ 175 stars today</div>
+				</div>
+			</div>
 	
 			<div class="repo-card">
 				<p><a href="https://github.com/mattpocock/skills" target="_blank">
@@ -30,10 +96,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 339917</span>
-						<span>🔱 28781</span>
+						<span>⭐ 340283</span>
+						<span>🔱 28837</span>
 					</div>
-				<div class="stars-today">⭐ 694 stars today</div>
+				<div class="stars-today">⭐ 1117 stars today</div>
 				</div>
 			</div>
 	
@@ -52,140 +118,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 91149</span>
-						<span>🔱 39578</span>
+						<span>⭐ 91245</span>
+						<span>🔱 39615</span>
 					</div>
-				<div class="stars-today">⭐ 49 stars today</div>
+				<div class="stars-today">⭐ 309 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/thesysdev/openui" target="_blank">
+				<p><a href="https://github.com/Niko1221/Strata" target="_blank">
     
 
 
       
-        thesysdev /
+        Niko1221 /
 
-      openui</a></p>
+      Strata</a></p>
 				<p>
-      The Open Standard for Generative UI
+      Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 17581</span>
-						<span>🔱 1243</span>
+						<span>🔠 C++</span>
+						<span>⭐ 51791</span>
+						<span>🔱 5962</span>
 					</div>
-				<div class="stars-today">⭐ 231 stars today</div>
+				<div class="stars-today">⭐ 787 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/andrewyng/openworker" target="_blank">
+				<p><a href="https://github.com/ggml-org/llama.cpp" target="_blank">
     
 
 
       
-        andrewyng /
+        ggml-org /
 
-      openworker</a></p>
-				<p></p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 20591</span>
-						<span>🔱 3003</span>
-					</div>
-				<div class="stars-today">⭐ 297 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/Universidade-Livre/ciencia-da-computacao" target="_blank">
-    
-
-
-      
-        Universidade-Livre /
-
-      ciencia-da-computacao</a></p>
+      llama.cpp</a></p>
 				<p>
-      🎓 Um caminho para a educação autodidata em Ciência da Computação!
+      LLM inference in C/C++
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 </span>
-						<span>⭐ 21376</span>
-						<span>🔱 1771</span>
+						<span>🔠 C++</span>
+						<span>⭐ 137532</span>
+						<span>🔱 26619</span>
 					</div>
-				<div class="stars-today">⭐ 59 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/ravindu644/Droidspaces-OSS" target="_blank">
-    
-
-
-      
-        ravindu644 /
-
-      Droidspaces-OSS</a></p>
-				<p>
-      A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Kotlin</span>
-						<span>⭐ 3233</span>
-						<span>🔱 410</span>
-					</div>
-				<div class="stars-today">⭐ 135 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/BitterSecurity/Decepticon" target="_blank">
-    
-
-
-      
-        BitterSecurity /
-
-      Decepticon</a></p>
-				<p>
-      Autonomous Hacking Agent for Red Team
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 7383</span>
-						<span>🔱 1492</span>
-					</div>
-				<div class="stars-today">⭐ 28 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/Infisical/infisical" target="_blank">
-    
-
-
-      
-        Infisical /
-
-      infisical</a></p>
-				<p>
-      Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 31551</span>
-						<span>🔱 2626</span>
-					</div>
-				<div class="stars-today">⭐ 66 stars today</div>
+				<div class="stars-today">⭐ 169 stars today</div>
 				</div>
 			</div>
 	
@@ -204,10 +184,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 21758</span>
-						<span>🔱 2676</span>
+						<span>⭐ 21846</span>
+						<span>🔱 2712</span>
 					</div>
-				<div class="stars-today">⭐ 279 stars today</div>
+				<div class="stars-today">⭐ 276 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/thesysdev/openui" target="_blank">
+    
+
+
+      
+        thesysdev /
+
+      openui</a></p>
+				<p>
+      The Open Standard for Generative UI
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 17983</span>
+						<span>🔱 1291</span>
+					</div>
+				<div class="stars-today">⭐ 969 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/Alishahryar1/free-claude-code" target="_blank">
+    
+
+
+      
+        Alishahryar1 /
+
+      free-claude-code</a></p>
+				<p>
+      Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 77085</span>
+						<span>🔱 12017</span>
+					</div>
+				<div class="stars-today">⭐ 388 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/figma/mcp-server-guide" target="_blank">
+    
+
+
+      
+        figma /
+
+      mcp-server-guide</a></p>
+				<p>
+      A guide on how to use the Figma MCP server
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 2343</span>
+						<span>🔱 261</span>
+					</div>
+				<div class="stars-today">⭐ 36 stars today</div>
 				</div>
 			</div>
 	
@@ -226,32 +272,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 60749</span>
-						<span>🔱 4952</span>
+						<span>⭐ 60900</span>
+						<span>🔱 4998</span>
 					</div>
-				<div class="stars-today">⭐ 158 stars today</div>
+				<div class="stars-today">⭐ 346 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/TauricResearch/TradingAgents" target="_blank">
+				<p><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">
     
 
 
       
-        TauricResearch /
+        VoltAgent /
 
-      TradingAgents</a></p>
+      awesome-design-md</a></p>
 				<p>
-      TradingAgents: Towards Agentic Finance Research
+      A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 </span>
+						<span>⭐ 134481</span>
+						<span>🔱 14751</span>
+					</div>
+				<div class="stars-today">⭐ 1682 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/ArnasDon/wacrm" target="_blank">
+    
+
+
+      
+        ArnasDon /
+
+      wacrm</a></p>
+				<p>
+      Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 125371</span>
-						<span>🔱 23977</span>
+						<span>⭐ 3185</span>
+						<span>🔱 7302</span>
 					</div>
-				<div class="stars-today">⭐ 215 stars today</div>
+				<div class="stars-today">⭐ 156 stars today</div>
 				</div>
 			</div>
 	
