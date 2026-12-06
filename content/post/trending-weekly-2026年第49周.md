@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年第49周
-date: 2026-12-06T09:30:35Z
+date: 2026-12-06T18:18:49Z
 categories:
 - weekly
 keywords:
@@ -28,32 +28,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Lean</span>
-						<span>⭐ 2066</span>
-						<span>🔱 267</span>
+						<span>⭐ 2101</span>
+						<span>🔱 270</span>
 					</div>
 				<div class="stars-today">⭐ 864 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/p-e-w/heretic" target="_blank">
-    
-
-
-      
-        p-e-w /
-
-      heretic</a></p>
-				<p>
-      Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 45784</span>
-						<span>🔱 8805</span>
-					</div>
-				<div class="stars-today">⭐ 2158 stars this week</div>
 				</div>
 			</div>
 	
@@ -72,10 +50,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 </span>
-						<span>⭐ 135275</span>
-						<span>🔱 14858</span>
+						<span>⭐ 135626</span>
+						<span>🔱 14890</span>
 					</div>
 				<div class="stars-today">⭐ 4625 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/p-e-w/heretic" target="_blank">
+    
+
+
+      
+        p-e-w /
+
+      heretic</a></p>
+				<p>
+      Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 45926</span>
+						<span>🔱 8892</span>
+					</div>
+				<div class="stars-today">⭐ 2158 stars this week</div>
 				</div>
 			</div>
 	
@@ -94,32 +94,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 81194</span>
-						<span>🔱 7543</span>
+						<span>⭐ 81362</span>
+						<span>🔱 7565</span>
 					</div>
 				<div class="stars-today">⭐ 4425 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank">
-    
-
-
-      
-        elementalsouls /
-
-      Claude-BugHunter</a></p>
-				<p>
-      A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 35649</span>
-						<span>🔱 3528</span>
-					</div>
-				<div class="stars-today">⭐ 8163 stars this week</div>
 				</div>
 			</div>
 	
@@ -138,32 +116,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 22444</span>
-						<span>🔱 3114</span>
+						<span>⭐ 22593</span>
+						<span>🔱 3127</span>
 					</div>
 				<div class="stars-today">⭐ 4478 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/cathrynlavery/diagram-design" target="_blank">
-    
-
-
-      
-        cathrynlavery /
-
-      diagram-design</a></p>
-				<p>
-      Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 HTML</span>
-						<span>⭐ 79693</span>
-						<span>🔱 5596</span>
-					</div>
-				<div class="stars-today">⭐ 4816 stars this week</div>
 				</div>
 			</div>
 	
@@ -182,10 +138,98 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 159013</span>
-						<span>🔱 10263</span>
+						<span>⭐ 159866</span>
+						<span>🔱 10309</span>
 					</div>
 				<div class="stars-today">⭐ 14537 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/thesysdev/openui" target="_blank">
+    
+
+
+      
+        thesysdev /
+
+      openui</a></p>
+				<p>
+      The Open Standard for Generative UI
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 19033</span>
+						<span>🔱 1374</span>
+					</div>
+				<div class="stars-today">⭐ 2111 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank">
+    
+
+
+      
+        elementalsouls /
+
+      Claude-BugHunter</a></p>
+				<p>
+      A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 35809</span>
+						<span>🔱 3542</span>
+					</div>
+				<div class="stars-today">⭐ 8163 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/kunkundi/crossdesk" target="_blank">
+    
+
+
+      
+        kunkundi /
+
+      crossdesk</a></p>
+				<p>
+      A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 C++</span>
+						<span>⭐ 12033</span>
+						<span>🔱 1336</span>
+					</div>
+				<div class="stars-today">⭐ 2930 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/cathrynlavery/diagram-design" target="_blank">
+    
+
+
+      
+        cathrynlavery /
+
+      diagram-design</a></p>
+				<p>
+      Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 HTML</span>
+						<span>⭐ 79835</span>
+						<span>🔱 5611</span>
+					</div>
+				<div class="stars-today">⭐ 4816 stars this week</div>
 				</div>
 			</div>
 	
@@ -204,32 +248,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 333492</span>
-						<span>🔱 29905</span>
+						<span>⭐ 333769</span>
+						<span>🔱 29933</span>
 					</div>
 				<div class="stars-today">⭐ 5922 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/google-labs-code/stitch-skills" target="_blank">
-    
-
-
-      
-        google-labs-code /
-
-      stitch-skills</a></p>
-				<p>
-      A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 16838</span>
-						<span>🔱 1931</span>
-					</div>
-				<div class="stars-today">⭐ 2930 stars this week</div>
 				</div>
 			</div>
 	
@@ -248,8 +270,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 16384</span>
-						<span>🔱 2029</span>
+						<span>⭐ 16407</span>
+						<span>🔱 2033</span>
 					</div>
 				<div class="stars-today">⭐ 530 stars this week</div>
 				</div>
@@ -270,54 +292,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 21996</span>
-						<span>🔱 2769</span>
+						<span>⭐ 22074</span>
+						<span>🔱 2775</span>
 					</div>
 				<div class="stars-today">⭐ 1728 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/thesysdev/openui" target="_blank">
+				<p><a href="https://github.com/bitcoin/bitcoin" target="_blank">
     
 
 
       
-        thesysdev /
+        bitcoin /
 
-      openui</a></p>
+      bitcoin</a></p>
 				<p>
-      The Open Standard for Generative UI
+      Bitcoin Core integration/staging tree
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 18599</span>
-						<span>🔱 1354</span>
+						<span>🔠 C++</span>
+						<span>⭐ 91579</span>
+						<span>🔱 39686</span>
 					</div>
-				<div class="stars-today">⭐ 2111 stars this week</div>
+				<div class="stars-today">⭐ 496 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/mjmirza/app-store-compliance" target="_blank">
+				<p><a href="https://github.com/google-labs-code/stitch-skills" target="_blank">
     
 
 
       
-        mjmirza /
+        google-labs-code /
 
-      app-store-compliance</a></p>
+      stitch-skills</a></p>
 				<p>
-      Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
+      A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 11300</span>
-						<span>🔱 957</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 16934</span>
+						<span>🔱 1939</span>
 					</div>
-				<div class="stars-today">⭐ 3008 stars this week</div>
+				<div class="stars-today">⭐ 2930 stars this week</div>
 				</div>
 			</div>
 	

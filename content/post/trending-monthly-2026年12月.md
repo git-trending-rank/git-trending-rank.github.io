@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-06T09:30:36Z
+date: 2026-12-06T18:18:49Z
 categories:
 - monthly
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 35649</span>
-						<span>🔱 3528</span>
+						<span>⭐ 35809</span>
+						<span>🔱 3542</span>
 					</div>
 				<div class="stars-today">⭐ 30565 stars this month</div>
 				</div>
@@ -52,8 +52,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 16652</span>
-						<span>🔱 1439</span>
+						<span>⭐ 16700</span>
+						<span>🔱 1434</span>
 					</div>
 				<div class="stars-today">⭐ 6788 stars this month</div>
 				</div>
@@ -74,8 +74,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 16838</span>
-						<span>🔱 1931</span>
+						<span>⭐ 16934</span>
+						<span>🔱 1939</span>
 					</div>
 				<div class="stars-today">⭐ 8026 stars this month</div>
 				</div>
@@ -96,8 +96,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 204904</span>
-						<span>🔱 24023</span>
+						<span>⭐ 205056</span>
+						<span>🔱 24040</span>
 					</div>
 				<div class="stars-today">⭐ 17641 stars this month</div>
 				</div>
@@ -118,8 +118,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 81194</span>
-						<span>🔱 7543</span>
+						<span>⭐ 81362</span>
+						<span>🔱 7565</span>
 					</div>
 				<div class="stars-today">⭐ 14560 stars this month</div>
 				</div>
@@ -140,8 +140,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 71350</span>
-						<span>🔱 6732</span>
+						<span>⭐ 71436</span>
+						<span>🔱 6743</span>
 					</div>
 				<div class="stars-today">⭐ 13168 stars this month</div>
 				</div>
@@ -162,8 +162,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 45784</span>
-						<span>🔱 8805</span>
+						<span>⭐ 45926</span>
+						<span>🔱 8892</span>
 					</div>
 				<div class="stars-today">⭐ 6332 stars this month</div>
 				</div>
@@ -184,8 +184,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 90580</span>
-						<span>🔱 15618</span>
+						<span>⭐ 90949</span>
+						<span>🔱 15663</span>
 					</div>
 				<div class="stars-today">⭐ 43200 stars this month</div>
 				</div>
@@ -206,54 +206,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 14593</span>
-						<span>🔱 1133</span>
+						<span>⭐ 14690</span>
+						<span>🔱 1140</span>
 					</div>
 				<div class="stars-today">⭐ 9887 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/milind-soni/OpenMausBot" target="_blank">
-    
-
-
-      
-        milind-soni /
-
-      OpenMausBot</a></p>
-				<p>
-      Open-source Grok Bot alternative with a virtual machine that bots can use
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 30903</span>
-						<span>🔱 4395</span>
-					</div>
-				<div class="stars-today">⭐ 18546 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/sherlock-project/sherlock" target="_blank">
-    
-
-
-      
-        sherlock-project /
-
-      sherlock</a></p>
-				<p>
-      Hunt down social media accounts by username across social networks
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 121446</span>
-						<span>🔱 13765</span>
-					</div>
-				<div class="stars-today">⭐ 25862 stars this month</div>
 				</div>
 			</div>
 	
@@ -272,76 +228,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 9967</span>
-						<span>🔱 1551</span>
+						<span>⭐ 10033</span>
+						<span>🔱 1553</span>
 					</div>
 				<div class="stars-today">⭐ 6238 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/vercel-labs/agent-browser" target="_blank">
+				<p><a href="https://github.com/milind-soni/OpenMausBot" target="_blank">
     
 
 
       
-        vercel-labs /
+        milind-soni /
 
-      agent-browser</a></p>
+      OpenMausBot</a></p>
 				<p>
-      Browser automation CLI for AI agents
+      Open-source Grok Bot alternative with a virtual machine that bots can use
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 55695</span>
-						<span>🔱 3881</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 30986</span>
+						<span>🔱 4406</span>
 					</div>
-				<div class="stars-today">⭐ 10182 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/obra/superpowers" target="_blank">
-    
-
-
-      
-        obra /
-
-      superpowers</a></p>
-				<p>
-      An agentic skills framework & software development methodology that works.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 333492</span>
-						<span>🔱 29905</span>
-					</div>
-				<div class="stars-today">⭐ 24523 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/google/elephant-goldfish-model" target="_blank">
-    
-
-
-      
-        google /
-
-      elephant-goldfish-model</a></p>
-				<p>
-      Open-source plugin for designing and reviewing software with agents
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 25378</span>
-						<span>🔱 1881</span>
-					</div>
-				<div class="stars-today">⭐ 13183 stars this month</div>
+				<div class="stars-today">⭐ 18546 stars this month</div>
 				</div>
 			</div>
 	
@@ -360,32 +272,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 76256</span>
-						<span>🔱 59576</span>
+						<span>⭐ 76380</span>
+						<span>🔱 59622</span>
 					</div>
 				<div class="stars-today">⭐ 8847 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/NVIDIA/auto-ontology" target="_blank">
+				<p><a href="https://github.com/obra/superpowers" target="_blank">
     
 
 
       
-        NVIDIA /
+        obra /
 
-      auto-ontology</a></p>
+      superpowers</a></p>
 				<p>
-      Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.
+      An agentic skills framework & software development methodology that works.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Shell</span>
+						<span>⭐ 333769</span>
+						<span>🔱 29933</span>
+					</div>
+				<div class="stars-today">⭐ 24523 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/sherlock-project/sherlock" target="_blank">
+    
+
+
+      
+        sherlock-project /
+
+      sherlock</a></p>
+				<p>
+      Hunt down social media accounts by username across social networks
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 19423</span>
-						<span>🔱 1770</span>
+						<span>⭐ 121565</span>
+						<span>🔱 13769</span>
 					</div>
-				<div class="stars-today">⭐ 13148 stars this month</div>
+				<div class="stars-today">⭐ 25862 stars this month</div>
 				</div>
 			</div>
 	
@@ -404,10 +338,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 56560</span>
-						<span>🔱 3987</span>
+						<span>⭐ 56702</span>
+						<span>🔱 3997</span>
 					</div>
 				<div class="stars-today">⭐ 5713 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/LadybirdBrowser/ladybird" target="_blank">
+    
+
+
+      
+        LadybirdBrowser /
+
+      ladybird</a></p>
+				<p>
+      Truly independent web browser
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 70725</span>
+						<span>🔱 3416</span>
+					</div>
+				<div class="stars-today">⭐ 4018 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/Nutlope/hallmark" target="_blank">
+    
+
+
+      
+        Nutlope /
+
+      hallmark</a></p>
+				<p>
+      Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 CSS</span>
+						<span>⭐ 67696</span>
+						<span>🔱 3792</span>
+					</div>
+				<div class="stars-today">⭐ 18982 stars this month</div>
 				</div>
 			</div>
 	
