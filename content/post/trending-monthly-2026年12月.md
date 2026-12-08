@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-08T00:49:30Z
+date: 2026-12-08T12:24:54Z
 categories:
 - monthly
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 36345</span>
-						<span>🔱 3495</span>
+						<span>⭐ 36567</span>
+						<span>🔱 3456</span>
 					</div>
 				<div class="stars-today">⭐ 31033 stars this month</div>
 				</div>
@@ -52,8 +52,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 17187</span>
-						<span>🔱 1869</span>
+						<span>⭐ 17293</span>
+						<span>🔱 1815</span>
 					</div>
 				<div class="stars-today">⭐ 8521 stars this month</div>
 				</div>
@@ -74,32 +74,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 16860</span>
-						<span>🔱 1427</span>
+						<span>⭐ 16922</span>
+						<span>🔱 1403</span>
 					</div>
 				<div class="stars-today">⭐ 7015 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/anthropics/skills" target="_blank">
-    
-
-
-      
-        anthropics /
-
-      skills</a></p>
-				<p>
-      Public repository for Agent Skills
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 205533</span>
-						<span>🔱 24088</span>
-					</div>
-				<div class="stars-today">⭐ 17676 stars this month</div>
 				</div>
 			</div>
 	
@@ -118,10 +96,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 81933</span>
-						<span>🔱 7539</span>
+						<span>⭐ 82190</span>
+						<span>🔱 7499</span>
 					</div>
 				<div class="stars-today">⭐ 15187 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/anthropics/skills" target="_blank">
+    
+
+
+      
+        anthropics /
+
+      skills</a></p>
+				<p>
+      Public repository for Agent Skills
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 205747</span>
+						<span>🔱 24104</span>
+					</div>
+				<div class="stars-today">⭐ 17676 stars this month</div>
 				</div>
 			</div>
 	
@@ -140,8 +140,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 71766</span>
-						<span>🔱 6686</span>
+						<span>⭐ 71888</span>
+						<span>🔱 6642</span>
 					</div>
 				<div class="stars-today">⭐ 13558 stars this month</div>
 				</div>
@@ -162,10 +162,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 46283</span>
-						<span>🔱 9133</span>
+						<span>⭐ 46346</span>
+						<span>🔱 9196</span>
 					</div>
 				<div class="stars-today">⭐ 6560 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/meta/astryx" target="_blank">
+    
+
+
+      
+        meta /
+
+      astryx</a></p>
+				<p>
+      An open source design system that's fully customizable and agent ready
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 35475</span>
+						<span>🔱 2774</span>
+					</div>
+				<div class="stars-today">⭐ 20751 stars this month</div>
 				</div>
 			</div>
 	
@@ -184,8 +206,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 14999</span>
-						<span>🔱 1156</span>
+						<span>⭐ 15118</span>
+						<span>🔱 1155</span>
 					</div>
 				<div class="stars-today">⭐ 10248 stars this month</div>
 				</div>
@@ -206,8 +228,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 92410</span>
-						<span>🔱 15839</span>
+						<span>⭐ 93021</span>
+						<span>🔱 15914</span>
 					</div>
 				<div class="stars-today">⭐ 42034 stars this month</div>
 				</div>
@@ -228,10 +250,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 10181</span>
-						<span>🔱 1552</span>
+						<span>⭐ 10234</span>
+						<span>🔱 1538</span>
 					</div>
 				<div class="stars-today">⭐ 6495 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/ZhuLinsen/daily_stock_analysis" target="_blank">
+    
+
+
+      
+        ZhuLinsen /
+
+      daily_stock_analysis</a></p>
+				<p>
+      LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 76790</span>
+						<span>🔱 59740</span>
+					</div>
+				<div class="stars-today">⭐ 9253 stars this month</div>
 				</div>
 			</div>
 	
@@ -250,8 +294,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 57119</span>
-						<span>🔱 4018</span>
+						<span>⭐ 57284</span>
+						<span>🔱 4022</span>
 					</div>
 				<div class="stars-today">⭐ 6218 stars this month</div>
 				</div>
@@ -272,54 +316,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 334454</span>
-						<span>🔱 29942</span>
+						<span>⭐ 334752</span>
+						<span>🔱 29906</span>
 					</div>
 				<div class="stars-today">⭐ 24541 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/milind-soni/OpenMausBot" target="_blank">
-    
-
-
-      
-        milind-soni /
-
-      OpenMausBot</a></p>
-				<p>
-      Open-source Grok Bot alternative with a virtual machine that bots can use
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 31225</span>
-						<span>🔱 4444</span>
-					</div>
-				<div class="stars-today">⭐ 15264 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/ZhuLinsen/daily_stock_analysis" target="_blank">
-    
-
-
-      
-        ZhuLinsen /
-
-      daily_stock_analysis</a></p>
-				<p>
-      LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 76641</span>
-						<span>🔱 59708</span>
-					</div>
-				<div class="stars-today">⭐ 9253 stars this month</div>
 				</div>
 			</div>
 	
@@ -338,8 +338,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 70938</span>
-						<span>🔱 3428</span>
+						<span>⭐ 71000</span>
+						<span>🔱 3431</span>
 					</div>
 				<div class="stars-today">⭐ 4251 stars this month</div>
 				</div>
@@ -360,54 +360,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 75948</span>
-						<span>🔱 10017</span>
+						<span>⭐ 76045</span>
+						<span>🔱 9973</span>
 					</div>
 				<div class="stars-today">⭐ 11195 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/Nutlope/hallmark" target="_blank">
+				<p><a href="https://github.com/ggml-org/llama.cpp" target="_blank">
     
 
 
       
-        Nutlope /
+        ggml-org /
 
-      hallmark</a></p>
+      llama.cpp</a></p>
 				<p>
-      Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
+      LLM inference in C/C++
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 CSS</span>
-						<span>⭐ 68296</span>
-						<span>🔱 3827</span>
+						<span>🔠 C++</span>
+						<span>⭐ 138161</span>
+						<span>🔱 26833</span>
 					</div>
-				<div class="stars-today">⭐ 18533 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank">
-    
-
-
-      
-        nextlevelbuilder /
-
-      ui-ux-pro-max-skill</a></p>
-				<p>
-      An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 160546</span>
-						<span>🔱 16882</span>
-					</div>
-				<div class="stars-today">⭐ 14411 stars this month</div>
+				<div class="stars-today">⭐ 5764 stars this month</div>
 				</div>
 			</div>
 	

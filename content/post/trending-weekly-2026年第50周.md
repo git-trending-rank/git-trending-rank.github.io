@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年第50周
-date: 2026-12-08T00:49:31Z
+date: 2026-12-08T12:24:53Z
 categories:
 - weekly
 keywords:
@@ -14,26 +14,6 @@ keywords:
 	<main class="container">
         <div class="repo-list" id="repoList">
 
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/anthropics/formal-math" target="_blank">
-    
-
-
-      
-        anthropics /
-
-      formal-math</a></p>
-				<p></p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Lean</span>
-						<span>⭐ 2230</span>
-						<span>🔱 282</span>
-					</div>
-				<div class="stars-today">⭐ 1039 stars this week</div>
-				</div>
-			</div>
 	
 			<div class="repo-card">
 				<p><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">
@@ -50,54 +30,30 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 </span>
-						<span>⭐ 136821</span>
-						<span>🔱 14978</span>
+						<span>⭐ 137197</span>
+						<span>🔱 15005</span>
 					</div>
 				<div class="stars-today">⭐ 6680 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/thesysdev/openui" target="_blank">
+				<p><a href="https://github.com/anthropics/formal-math" target="_blank">
     
 
 
       
-        thesysdev /
+        anthropics /
 
-      openui</a></p>
-				<p>
-      The Open Standard for Generative UI
-    </p>
+      formal-math</a></p>
+				<p></p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 20589</span>
-						<span>🔱 1596</span>
+						<span>🔠 Lean</span>
+						<span>⭐ 2276</span>
+						<span>🔱 285</span>
 					</div>
-				<div class="stars-today">⭐ 4419 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/stablyai/orca" target="_blank">
-    
-
-
-      
-        stablyai /
-
-      orca</a></p>
-				<p>
-      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 163246</span>
-						<span>🔱 10494</span>
-					</div>
-				<div class="stars-today">⭐ 15894 stars this week</div>
+				<div class="stars-today">⭐ 1039 stars this week</div>
 				</div>
 			</div>
 	
@@ -116,10 +72,162 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 46283</span>
-						<span>🔱 9133</span>
+						<span>⭐ 46346</span>
+						<span>🔱 9196</span>
 					</div>
 				<div class="stars-today">⭐ 2245 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/jesdga95/basalt" target="_blank">
+    
+
+
+      
+        jesdga95 /
+
+      basalt</a></p>
+				<p>
+      Local inference engine optimized for NVIDIA Blackwell
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 C++</span>
+						<span>⭐ 4371</span>
+						<span>🔱 862</span>
+					</div>
+				<div class="stars-today">⭐ 1296 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/stablyai/orca" target="_blank">
+    
+
+
+      
+        stablyai /
+
+      orca</a></p>
+				<p>
+      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 165354</span>
+						<span>🔱 10620</span>
+					</div>
+				<div class="stars-today">⭐ 15894 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/andrewyng/openworker" target="_blank">
+    
+
+
+      
+        andrewyng /
+
+      openworker</a></p>
+				<p></p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 22012</span>
+						<span>🔱 3272</span>
+					</div>
+				<div class="stars-today">⭐ 2146 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/magnitudedev/magnitude" target="_blank">
+    
+
+
+      
+        magnitudedev /
+
+      magnitude</a></p>
+				<p>
+      Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 12413</span>
+						<span>🔱 1043</span>
+					</div>
+				<div class="stars-today">⭐ 2079 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/bitcoin/bitcoin" target="_blank">
+    
+
+
+      
+        bitcoin /
+
+      bitcoin</a></p>
+				<p>
+      Bitcoin Core integration/staging tree
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 C++</span>
+						<span>⭐ 92186</span>
+						<span>🔱 39894</span>
+					</div>
+				<div class="stars-today">⭐ 1243 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/jundot/omlx" target="_blank">
+    
+
+
+      
+        jundot /
+
+      omlx</a></p>
+				<p>
+      LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 25106</span>
+						<span>🔱 2595</span>
+					</div>
+				<div class="stars-today">⭐ 867 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/mvanhorn/last30days-skill" target="_blank">
+    
+
+
+      
+        mvanhorn /
+
+      last30days-skill</a></p>
+				<p>
+      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 82190</span>
+						<span>🔱 7499</span>
+					</div>
+				<div class="stars-today">⭐ 3959 stars this week</div>
 				</div>
 			</div>
 	
@@ -138,8 +246,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 12405</span>
-						<span>🔱 1376</span>
+						<span>⭐ 12636</span>
+						<span>🔱 1395</span>
 					</div>
 				<div class="stars-today">⭐ 2738 stars this week</div>
 				</div>
@@ -160,98 +268,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 23020</span>
-						<span>🔱 3067</span>
+						<span>⭐ 23218</span>
+						<span>🔱 3044</span>
 					</div>
 				<div class="stars-today">⭐ 3834 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/mvanhorn/last30days-skill" target="_blank">
-    
-
-
-      
-        mvanhorn /
-
-      last30days-skill</a></p>
-				<p>
-      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 81933</span>
-						<span>🔱 7539</span>
-					</div>
-				<div class="stars-today">⭐ 3959 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/cathrynlavery/diagram-design" target="_blank">
-    
-
-
-      
-        cathrynlavery /
-
-      diagram-design</a></p>
-				<p>
-      Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 HTML</span>
-						<span>⭐ 80354</span>
-						<span>🔱 5561</span>
-					</div>
-				<div class="stars-today">⭐ 4403 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/jesdga95/basalt" target="_blank">
-    
-
-
-      
-        jesdga95 /
-
-      basalt</a></p>
-				<p>
-      Local inference engine optimized for NVIDIA Blackwell
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 C++</span>
-						<span>⭐ 4022</span>
-						<span>🔱 777</span>
-					</div>
-				<div class="stars-today">⭐ 1296 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank">
-    
-
-
-      
-        elementalsouls /
-
-      Claude-BugHunter</a></p>
-				<p>
-      A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 36345</span>
-						<span>🔱 3495</span>
-					</div>
-				<div class="stars-today">⭐ 6959 stars this week</div>
 				</div>
 			</div>
 	
@@ -270,54 +290,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 22310</span>
-						<span>🔱 2726</span>
+						<span>⭐ 22467</span>
+						<span>🔱 2693</span>
 					</div>
 				<div class="stars-today">⭐ 1750 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/google-labs-code/stitch-skills" target="_blank">
+				<p><a href="https://github.com/cathrynlavery/diagram-design" target="_blank">
     
 
 
       
-        google-labs-code /
+        cathrynlavery /
 
-      stitch-skills</a></p>
+      diagram-design</a></p>
 				<p>
-      A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+      Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 17187</span>
-						<span>🔱 1869</span>
+						<span>🔠 HTML</span>
+						<span>⭐ 80637</span>
+						<span>🔱 5557</span>
 					</div>
-				<div class="stars-today">⭐ 2534 stars this week</div>
+				<div class="stars-today">⭐ 4403 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/obra/superpowers" target="_blank">
+				<p><a href="https://github.com/Infisical/infisical" target="_blank">
     
 
 
       
-        obra /
+        Infisical /
 
-      superpowers</a></p>
+      infisical</a></p>
 				<p>
-      An agentic skills framework & software development methodology that works.
+      Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 334454</span>
-						<span>🔱 29942</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 33291</span>
+						<span>🔱 2951</span>
 					</div>
-				<div class="stars-today">⭐ 5405 stars this week</div>
+				<div class="stars-today">⭐ 1977 stars this week</div>
 				</div>
 			</div>
 	

@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026-12-08
-date: 2026-12-08T00:49:29Z
+date: 2026-12-08T12:24:54Z
 categories:
 - daily
 keywords:
@@ -14,6 +14,50 @@ keywords:
 	<main class="container">
         <div class="repo-list" id="repoList">
 
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank">
+    
+
+
+      
+        ChromeDevTools /
+
+      chrome-devtools-mcp</a></p>
+				<p>
+      Chrome DevTools for coding agents
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 62000</span>
+						<span>🔱 5250</span>
+					</div>
+				<div class="stars-today">⭐ 400 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/helm/helm" target="_blank">
+    
+
+
+      
+        helm /
+
+      helm</a></p>
+				<p>
+      The Kubernetes Package Manager
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Go</span>
+						<span>⭐ 30650</span>
+						<span>🔱 7974</span>
+					</div>
+				<div class="stars-today">⭐ 17 stars today</div>
+				</div>
+			</div>
 	
 			<div class="repo-card">
 				<p><a href="https://github.com/RinDig/icm-architect" target="_blank">
@@ -30,54 +74,98 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 8807</span>
-						<span>🔱 817</span>
+						<span>⭐ 9593</span>
+						<span>🔱 914</span>
 					</div>
-				<div class="stars-today">⭐ 1293 stars today</div>
+				<div class="stars-today">⭐ 1704 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/Niko1221/Strata" target="_blank">
+				<p><a href="https://github.com/ruvnet/ruflo" target="_blank">
     
 
 
       
-        Niko1221 /
+        ruvnet /
 
-      Strata</a></p>
+      ruflo</a></p>
 				<p>
-      Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+      🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 C++</span>
-						<span>⭐ 56207</span>
-						<span>🔱 6522</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 83191</span>
+						<span>🔱 9826</span>
 					</div>
-				<div class="stars-today">⭐ 2852 stars today</div>
+				<div class="stars-today">⭐ 135 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/bitcoin/bitcoin" target="_blank">
+				<p><a href="https://github.com/prettier/prettier" target="_blank">
     
 
 
       
-        bitcoin /
+        prettier /
 
-      bitcoin</a></p>
+      prettier</a></p>
 				<p>
-      Bitcoin Core integration/staging tree
+      Prettier is an opinionated code formatter.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 C++</span>
-						<span>⭐ 92062</span>
-						<span>🔱 39851</span>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 52539</span>
+						<span>🔱 5086</span>
 					</div>
-				<div class="stars-today">⭐ 573 stars today</div>
+				<div class="stars-today">⭐ 17 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/fluxcd/flux2" target="_blank">
+    
+
+
+      
+        fluxcd /
+
+      flux2</a></p>
+				<p>
+      Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Go</span>
+						<span>⭐ 8603</span>
+						<span>🔱 846</span>
+					</div>
+				<div class="stars-today">⭐ 5 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/rohitg00/ai-engineering-from-scratch" target="_blank">
+    
+
+
+      
+        rohitg00 /
+
+      ai-engineering-from-scratch</a></p>
+				<p>
+      Learn AI Engineering! Learn it. Build it. Ship it for others.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 82156</span>
+						<span>🔱 14843</span>
+					</div>
+				<div class="stars-today">⭐ 219 stars today</div>
 				</div>
 			</div>
 	
@@ -96,54 +184,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 20588</span>
-						<span>🔱 1596</span>
+						<span>⭐ 21172</span>
+						<span>🔱 1671</span>
 					</div>
-				<div class="stars-today">⭐ 1306 stars today</div>
+				<div class="stars-today">⭐ 1182 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/Infisical/infisical" target="_blank">
+				<p><a href="https://github.com/elastic/elasticsearch" target="_blank">
     
 
 
       
-        Infisical /
+        elastic /
 
-      infisical</a></p>
+      elasticsearch</a></p>
 				<p>
-      Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+      Free and Open Source, Distributed, RESTful Search Engine
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 33075</span>
-						<span>🔱 2915</span>
+						<span>🔠 Java</span>
+						<span>⭐ 79005</span>
+						<span>🔱 26146</span>
 					</div>
-				<div class="stars-today">⭐ 582 stars today</div>
+				<div class="stars-today">⭐ 40 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/jesdga95/basalt" target="_blank">
+				<p><a href="https://github.com/nodejs/node" target="_blank">
     
 
 
       
-        jesdga95 /
+        nodejs /
 
-      basalt</a></p>
+      node</a></p>
 				<p>
-      Local inference engine optimized for NVIDIA Blackwell
+      Node.js JavaScript runtime ✨🐢🚀✨
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 C++</span>
-						<span>⭐ 4022</span>
-						<span>🔱 777</span>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 123676</span>
+						<span>🔱 37972</span>
 					</div>
-				<div class="stars-today">⭐ 523 stars today</div>
+				<div class="stars-today">⭐ 79 stars today</div>
 				</div>
 			</div>
 	
@@ -162,186 +250,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 11766</span>
-						<span>🔱 938</span>
+						<span>⭐ 12413</span>
+						<span>🔱 1043</span>
 					</div>
-				<div class="stars-today">⭐ 1026 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/unslothai/unsloth" target="_blank">
-    
-
-
-      
-        unslothai /
-
-      unsloth</a></p>
-				<p>
-      Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 82122</span>
-						<span>🔱 7852</span>
-					</div>
-				<div class="stars-today">⭐ 483 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/jundot/omlx" target="_blank">
-    
-
-
-      
-        jundot /
-
-      omlx</a></p>
-				<p>
-      LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 25016</span>
-						<span>🔱 2542</span>
-					</div>
-				<div class="stars-today">⭐ 305 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/lukasz-madon/awesome-remote-job" target="_blank">
-    
-
-
-      
-        lukasz-madon /
-
-      awesome-remote-job</a></p>
-				<p>
-      A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 </span>
-						<span>⭐ 54262</span>
-						<span>🔱 5251</span>
-					</div>
-				<div class="stars-today">⭐ 1780 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/flectar/mail" target="_blank">
-    
-
-
-      
-        flectar /
-
-      mail</a></p>
-				<p>
-      Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 3001</span>
-						<span>🔱 246</span>
-					</div>
-				<div class="stars-today">⭐ 270 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/jackwener/OpenCLI" target="_blank">
-    
-
-
-      
-        jackwener /
-
-      OpenCLI</a></p>
-				<p>
-      Make Any Website into CLI & Use your logged-in browser by AI agent. 
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 32192</span>
-						<span>🔱 3196</span>
-					</div>
-				<div class="stars-today">⭐ 124 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank">
-    
-
-
-      
-        ChromeDevTools /
-
-      chrome-devtools-mcp</a></p>
-				<p>
-      Chrome DevTools for coding agents
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 61763</span>
-						<span>🔱 5195</span>
-					</div>
-				<div class="stars-today">⭐ 432 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/avelino/awesome-go" target="_blank">
-    
-
-
-      
-        avelino /
-
-      awesome-go</a></p>
-				<p>
-      A curated list of awesome Go frameworks, libraries and software
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 198202</span>
-						<span>🔱 13882</span>
-					</div>
-				<div class="stars-today">⭐ 219 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/tt-a1i/archify" target="_blank">
-    
-
-
-      
-        tt-a1i /
-
-      archify</a></p>
-				<p>
-      Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 105435</span>
-						<span>🔱 7260</span>
-					</div>
-				<div class="stars-today">⭐ 712 stars today</div>
+				<div class="stars-today">⭐ 1416 stars today</div>
 				</div>
 			</div>
 	
@@ -360,10 +272,206 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 8522</span>
-						<span>🔱 1718</span>
+						<span>⭐ 8910</span>
+						<span>🔱 1796</span>
 					</div>
-				<div class="stars-today">⭐ 684 stars today</div>
+				<div class="stars-today">⭐ 713 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/unslothai/unsloth" target="_blank">
+    
+
+
+      
+        unslothai /
+
+      unsloth</a></p>
+				<p>
+      Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 82355</span>
+						<span>🔱 7931</span>
+					</div>
+				<div class="stars-today">⭐ 464 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/rancher/rancher" target="_blank">
+    
+
+
+      
+        rancher /
+
+      rancher</a></p>
+				<p>
+      Complete container management platform
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Go</span>
+						<span>⭐ 26138</span>
+						<span>🔱 3261</span>
+					</div>
+				<div class="stars-today">⭐ 2 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/goharbor/harbor" target="_blank">
+    
+
+
+      
+        goharbor /
+
+      harbor</a></p>
+				<p>
+      Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Go</span>
+						<span>⭐ 29897</span>
+						<span>🔱 5471</span>
+					</div>
+				<div class="stars-today">⭐ 22 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/zeux/meshoptimizer" target="_blank">
+    
+
+
+      
+        zeux /
+
+      meshoptimizer</a></p>
+				<p>
+      Mesh optimization library that makes meshes smaller and faster to render
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 C++</span>
+						<span>⭐ 9227</span>
+						<span>🔱 803</span>
+					</div>
+				<div class="stars-today">⭐ 60 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/jesdga95/basalt" target="_blank">
+    
+
+
+      
+        jesdga95 /
+
+      basalt</a></p>
+				<p>
+      Local inference engine optimized for NVIDIA Blackwell
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 C++</span>
+						<span>⭐ 4371</span>
+						<span>🔱 862</span>
+					</div>
+				<div class="stars-today">⭐ 616 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/prometheus/prometheus" target="_blank">
+    
+
+
+      
+        prometheus /
+
+      prometheus</a></p>
+				<p>
+      The Prometheus monitoring system and time series database.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Go</span>
+						<span>⭐ 68314</span>
+						<span>🔱 11129</span>
+					</div>
+				<div class="stars-today">⭐ 42 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/grafana/loki" target="_blank">
+    
+
+
+      
+        grafana /
+
+      loki</a></p>
+				<p>
+      Like Prometheus, but for logs.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Go</span>
+						<span>⭐ 29421</span>
+						<span>🔱 4250</span>
+					</div>
+				<div class="stars-today">⭐ 28 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/jackwener/OpenCLI" target="_blank">
+    
+
+
+      
+        jackwener /
+
+      OpenCLI</a></p>
+				<p>
+      Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 32548</span>
+						<span>🔱 3268</span>
+					</div>
+				<div class="stars-today">⭐ 576 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/andrewyng/openworker" target="_blank">
+    
+
+
+      
+        andrewyng /
+
+      openworker</a></p>
+				<p></p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 22012</span>
+						<span>🔱 3272</span>
+					</div>
+				<div class="stars-today">⭐ 241 stars today</div>
 				</div>
 			</div>
 	
