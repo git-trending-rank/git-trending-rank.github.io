@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-07T10:34:15Z
+date: 2026-12-08T00:49:30Z
 categories:
 - monthly
 keywords:
@@ -30,32 +30,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 36095</span>
-						<span>🔱 3531</span>
+						<span>⭐ 36345</span>
+						<span>🔱 3495</span>
 					</div>
-				<div class="stars-today">⭐ 30664 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/backnotprop/plannotator" target="_blank">
-    
-
-
-      
-        backnotprop /
-
-      plannotator</a></p>
-				<p>
-      The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 16784</span>
-						<span>🔱 1442</span>
-					</div>
-				<div class="stars-today">⭐ 6904 stars this month</div>
+				<div class="stars-today">⭐ 31033 stars this month</div>
 				</div>
 			</div>
 	
@@ -74,10 +52,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 17079</span>
-						<span>🔱 1916</span>
+						<span>⭐ 17187</span>
+						<span>🔱 1869</span>
 					</div>
-				<div class="stars-today">⭐ 8309 stars this month</div>
+				<div class="stars-today">⭐ 8521 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/backnotprop/plannotator" target="_blank">
+    
+
+
+      
+        backnotprop /
+
+      plannotator</a></p>
+				<p>
+      The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 16860</span>
+						<span>🔱 1427</span>
+					</div>
+				<div class="stars-today">⭐ 7015 stars this month</div>
 				</div>
 			</div>
 	
@@ -96,10 +96,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 205326</span>
-						<span>🔱 24066</span>
+						<span>⭐ 205533</span>
+						<span>🔱 24088</span>
 					</div>
-				<div class="stars-today">⭐ 17647 stars this month</div>
+				<div class="stars-today">⭐ 17676 stars this month</div>
 				</div>
 			</div>
 	
@@ -118,10 +118,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 81664</span>
-						<span>🔱 7568</span>
+						<span>⭐ 81933</span>
+						<span>🔱 7539</span>
 					</div>
-				<div class="stars-today">⭐ 14858 stars this month</div>
+				<div class="stars-today">⭐ 15187 stars this month</div>
 				</div>
 			</div>
 	
@@ -140,10 +140,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 71618</span>
-						<span>🔱 6724</span>
+						<span>⭐ 71766</span>
+						<span>🔱 6686</span>
 					</div>
-				<div class="stars-today">⭐ 13363 stars this month</div>
+				<div class="stars-today">⭐ 13558 stars this month</div>
 				</div>
 			</div>
 	
@@ -162,32 +162,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 46174</span>
-						<span>🔱 9049</span>
+						<span>⭐ 46283</span>
+						<span>🔱 9133</span>
 					</div>
-				<div class="stars-today">⭐ 6385 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/pingdotgg/t3code" target="_blank">
-    
-
-
-      
-        pingdotgg /
-
-      t3code</a></p>
-				<p>
-      The best way to control Claude Code, Codex and more from any computer or phone
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 91732</span>
-						<span>🔱 15747</span>
-					</div>
-				<div class="stars-today">⭐ 42374 stars this month</div>
+				<div class="stars-today">⭐ 6560 stars this month</div>
 				</div>
 			</div>
 	
@@ -206,10 +184,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 14869</span>
-						<span>🔱 1149</span>
+						<span>⭐ 14999</span>
+						<span>🔱 1156</span>
 					</div>
-				<div class="stars-today">⭐ 10064 stars this month</div>
+				<div class="stars-today">⭐ 10248 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/pingdotgg/t3code" target="_blank">
+    
+
+
+      
+        pingdotgg /
+
+      t3code</a></p>
+				<p>
+      The best way to control Claude Code, Codex and more from any computer or phone
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 92410</span>
+						<span>🔱 15839</span>
+					</div>
+				<div class="stars-today">⭐ 42034 stars this month</div>
 				</div>
 			</div>
 	
@@ -228,98 +228,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 10117</span>
-						<span>🔱 1562</span>
+						<span>⭐ 10181</span>
+						<span>🔱 1552</span>
 					</div>
-				<div class="stars-today">⭐ 6372 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/milind-soni/OpenMausBot" target="_blank">
-    
-
-
-      
-        milind-soni /
-
-      OpenMausBot</a></p>
-				<p>
-      Open-source Grok Bot alternative with a virtual machine that bots can use
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 31114</span>
-						<span>🔱 4427</span>
-					</div>
-				<div class="stars-today">⭐ 16838 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/ZhuLinsen/daily_stock_analysis" target="_blank">
-    
-
-
-      
-        ZhuLinsen /
-
-      daily_stock_analysis</a></p>
-				<p>
-      LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 76535</span>
-						<span>🔱 59683</span>
-					</div>
-				<div class="stars-today">⭐ 9048 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/obra/superpowers" target="_blank">
-    
-
-
-      
-        obra /
-
-      superpowers</a></p>
-				<p>
-      An agentic skills framework & software development methodology that works.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 334172</span>
-						<span>🔱 29942</span>
-					</div>
-				<div class="stars-today">⭐ 24444 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/sherlock-project/sherlock" target="_blank">
-    
-
-
-      
-        sherlock-project /
-
-      sherlock</a></p>
-				<p>
-      Hunt down social media accounts by username across social networks
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 121770</span>
-						<span>🔱 13784</span>
-					</div>
-				<div class="stars-today">⭐ 24249 stars this month</div>
+				<div class="stars-today">⭐ 6495 stars this month</div>
 				</div>
 			</div>
 	
@@ -338,10 +250,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 56956</span>
-						<span>🔱 4013</span>
+						<span>⭐ 57119</span>
+						<span>🔱 4018</span>
 					</div>
-				<div class="stars-today">⭐ 5952 stars this month</div>
+				<div class="stars-today">⭐ 6218 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/obra/superpowers" target="_blank">
+    
+
+
+      
+        obra /
+
+      superpowers</a></p>
+				<p>
+      An agentic skills framework & software development methodology that works.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Shell</span>
+						<span>⭐ 334454</span>
+						<span>🔱 29942</span>
+					</div>
+				<div class="stars-today">⭐ 24541 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/milind-soni/OpenMausBot" target="_blank">
+    
+
+
+      
+        milind-soni /
+
+      OpenMausBot</a></p>
+				<p>
+      Open-source Grok Bot alternative with a virtual machine that bots can use
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 31225</span>
+						<span>🔱 4444</span>
+					</div>
+				<div class="stars-today">⭐ 15264 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/ZhuLinsen/daily_stock_analysis" target="_blank">
+    
+
+
+      
+        ZhuLinsen /
+
+      daily_stock_analysis</a></p>
+				<p>
+      LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 76641</span>
+						<span>🔱 59708</span>
+					</div>
+				<div class="stars-today">⭐ 9253 stars this month</div>
 				</div>
 			</div>
 	
@@ -360,10 +338,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 70851</span>
-						<span>🔱 3426</span>
+						<span>⭐ 70938</span>
+						<span>🔱 3428</span>
 					</div>
-				<div class="stars-today">⭐ 4100 stars this month</div>
+				<div class="stars-today">⭐ 4251 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/jingyaogong/minimind" target="_blank">
+    
+
+
+      
+        jingyaogong /
+
+      minimind</a></p>
+				<p>
+      🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 75948</span>
+						<span>🔱 10017</span>
+					</div>
+				<div class="stars-today">⭐ 11195 stars this month</div>
 				</div>
 			</div>
 	
@@ -382,10 +382,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 CSS</span>
-						<span>⭐ 68021</span>
-						<span>🔱 3803</span>
+						<span>⭐ 68296</span>
+						<span>🔱 3827</span>
 					</div>
-				<div class="stars-today">⭐ 18721 stars this month</div>
+				<div class="stars-today">⭐ 18533 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank">
+    
+
+
+      
+        nextlevelbuilder /
+
+      ui-ux-pro-max-skill</a></p>
+				<p>
+      An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 160546</span>
+						<span>🔱 16882</span>
+					</div>
+				<div class="stars-today">⭐ 14411 stars this month</div>
 				</div>
 			</div>
 	
