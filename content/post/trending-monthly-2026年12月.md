@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-09T00:21:54Z
+date: 2026-12-09T13:44:31Z
 categories:
 - monthly
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 36732</span>
-						<span>🔱 3447</span>
+						<span>⭐ 36904</span>
+						<span>🔱 3455</span>
 					</div>
 				<div class="stars-today">⭐ 31462 stars this month</div>
 				</div>
@@ -52,7 +52,7 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 17403</span>
+						<span>⭐ 17509</span>
 						<span>🔱 1811</span>
 					</div>
 				<div class="stars-today">⭐ 8707 stars this month</div>
@@ -74,8 +74,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 16971</span>
-						<span>🔱 1392</span>
+						<span>⭐ 17018</span>
+						<span>🔱 1390</span>
 					</div>
 				<div class="stars-today">⭐ 7132 stars this month</div>
 				</div>
@@ -96,32 +96,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 82394</span>
-						<span>🔱 7488</span>
+						<span>⭐ 82647</span>
+						<span>🔱 7505</span>
 					</div>
 				<div class="stars-today">⭐ 15596 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/anthropics/skills" target="_blank">
-    
-
-
-      
-        anthropics /
-
-      skills</a></p>
-				<p>
-      Public repository for Agent Skills
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 205920</span>
-						<span>🔱 24123</span>
-					</div>
-				<div class="stars-today">⭐ 17301 stars this month</div>
 				</div>
 			</div>
 	
@@ -140,8 +118,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 71999</span>
-						<span>🔱 6645</span>
+						<span>⭐ 72145</span>
+						<span>🔱 6654</span>
 					</div>
 				<div class="stars-today">⭐ 13760 stars this month</div>
 				</div>
@@ -162,32 +140,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 46439</span>
-						<span>🔱 9250</span>
+						<span>⭐ 46518</span>
+						<span>🔱 9308</span>
 					</div>
 				<div class="stars-today">⭐ 6583 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/meta/astryx" target="_blank">
-    
-
-
-      
-        meta /
-
-      astryx</a></p>
-				<p>
-      An open source design system that's fully customizable and agent ready
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 35570</span>
-						<span>🔱 2783</span>
-					</div>
-				<div class="stars-today">⭐ 20739 stars this month</div>
 				</div>
 			</div>
 	
@@ -206,10 +162,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 15224</span>
-						<span>🔱 1160</span>
+						<span>⭐ 15358</span>
+						<span>🔱 1167</span>
 					</div>
 				<div class="stars-today">⭐ 10400 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/anthropics/skills" target="_blank">
+    
+
+
+      
+        anthropics /
+
+      skills</a></p>
+				<p>
+      Public repository for Agent Skills
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 206189</span>
+						<span>🔱 24146</span>
+					</div>
+				<div class="stars-today">⭐ 17301 stars this month</div>
 				</div>
 			</div>
 	
@@ -228,8 +206,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 93549</span>
-						<span>🔱 16001</span>
+						<span>⭐ 94235</span>
+						<span>🔱 16092</span>
 					</div>
 				<div class="stars-today">⭐ 41921 stars this month</div>
 				</div>
@@ -250,54 +228,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 10291</span>
-						<span>🔱 1540</span>
+						<span>⭐ 10357</span>
+						<span>🔱 1541</span>
 					</div>
 				<div class="stars-today">⭐ 6588 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/ZhuLinsen/daily_stock_analysis" target="_blank">
+				<p><a href="https://github.com/meta/astryx" target="_blank">
     
 
 
       
-        ZhuLinsen /
+        meta /
 
-      daily_stock_analysis</a></p>
+      astryx</a></p>
 				<p>
-      LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
+      An open source design system that's fully customizable and agent ready
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 76885</span>
-						<span>🔱 59775</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 35691</span>
+						<span>🔱 2788</span>
 					</div>
-				<div class="stars-today">⭐ 9209 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/obsidianmd/obsidian-skills" target="_blank">
-    
-
-
-      
-        obsidianmd /
-
-      obsidian-skills</a></p>
-				<p>
-      Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 57403</span>
-						<span>🔱 4025</span>
-					</div>
-				<div class="stars-today">⭐ 6464 stars this month</div>
+				<div class="stars-today">⭐ 20739 stars this month</div>
 				</div>
 			</div>
 	
@@ -316,32 +272,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 335030</span>
-						<span>🔱 29917</span>
+						<span>⭐ 335289</span>
+						<span>🔱 29937</span>
 					</div>
 				<div class="stars-today">⭐ 24572 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/LadybirdBrowser/ladybird" target="_blank">
+				<p><a href="https://github.com/obsidianmd/obsidian-skills" target="_blank">
     
 
 
       
-        LadybirdBrowser /
+        obsidianmd /
 
-      ladybird</a></p>
+      obsidian-skills</a></p>
 				<p>
-      Truly independent web browser
+      Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 71087</span>
-						<span>🔱 3439</span>
+						<span>🔠 Shell</span>
+						<span>⭐ 57551</span>
+						<span>🔱 4032</span>
 					</div>
-				<div class="stars-today">⭐ 4369 stars this month</div>
+				<div class="stars-today">⭐ 6464 stars this month</div>
 				</div>
 			</div>
 	
@@ -360,10 +316,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 76107</span>
-						<span>🔱 9953</span>
+						<span>⭐ 76224</span>
+						<span>🔱 9960</span>
 					</div>
 				<div class="stars-today">⭐ 11339 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/LadybirdBrowser/ladybird" target="_blank">
+    
+
+
+      
+        LadybirdBrowser /
+
+      ladybird</a></p>
+				<p>
+      Truly independent web browser
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 71158</span>
+						<span>🔱 3447</span>
+					</div>
+				<div class="stars-today">⭐ 4369 stars this month</div>
 				</div>
 			</div>
 	
@@ -382,10 +360,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 138296</span>
-						<span>🔱 26857</span>
+						<span>⭐ 138435</span>
+						<span>🔱 26897</span>
 					</div>
 				<div class="stars-today">⭐ 5822 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/nightly-labs/openbot" target="_blank">
+    
+
+
+      
+        nightly-labs /
+
+      openbot</a></p>
+				<p>
+      A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 15569</span>
+						<span>🔱 1524</span>
+					</div>
+				<div class="stars-today">⭐ 9048 stars this month</div>
 				</div>
 			</div>
 	
