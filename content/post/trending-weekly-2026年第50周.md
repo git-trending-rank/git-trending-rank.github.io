@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年第50周
-date: 2026-12-10T04:42:25Z
+date: 2026-12-10T21:26:31Z
 categories:
 - weekly
 keywords:
@@ -30,32 +30,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 22152</span>
-						<span>🔱 1731</span>
+						<span>⭐ 22406</span>
+						<span>🔱 1745</span>
 					</div>
 				<div class="stars-today">⭐ 6157 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">
-    
-
-
-      
-        VoltAgent /
-
-      awesome-design-md</a></p>
-				<p>
-      A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 </span>
-						<span>⭐ 138260</span>
-						<span>🔱 15088</span>
-					</div>
-				<div class="stars-today">⭐ 7360 stars this week</div>
 				</div>
 			</div>
 	
@@ -74,8 +52,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 15118</span>
-						<span>🔱 1267</span>
+						<span>⭐ 16285</span>
+						<span>🔱 1371</span>
 					</div>
 				<div class="stars-today">⭐ 4609 stars this week</div>
 				</div>
@@ -96,8 +74,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 5207</span>
-						<span>🔱 995</span>
+						<span>⭐ 5611</span>
+						<span>🔱 1044</span>
 					</div>
 				<div class="stars-today">⭐ 2308 stars this week</div>
 				</div>
@@ -116,10 +94,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 22623</span>
-						<span>🔱 3330</span>
+						<span>⭐ 22866</span>
+						<span>🔱 3362</span>
 					</div>
 				<div class="stars-today">⭐ 2660 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">
+    
+
+
+      
+        VoltAgent /
+
+      awesome-design-md</a></p>
+				<p>
+      A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 </span>
+						<span>⭐ 138651</span>
+						<span>🔱 15117</span>
+					</div>
+				<div class="stars-today">⭐ 7360 stars this week</div>
 				</div>
 			</div>
 	
@@ -138,10 +138,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 59059</span>
-						<span>🔱 6825</span>
+						<span>⭐ 59715</span>
+						<span>🔱 6899</span>
 					</div>
 				<div class="stars-today">⭐ 8593 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/bitcoin/bitcoin" target="_blank">
+    
+
+
+      
+        bitcoin /
+
+      bitcoin</a></p>
+				<p>
+      Bitcoin Core integration/staging tree
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 C++</span>
+						<span>⭐ 92317</span>
+						<span>🔱 39878</span>
+					</div>
+				<div class="stars-today">⭐ 1541 stars this week</div>
 				</div>
 			</div>
 	
@@ -160,8 +182,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 170139</span>
-						<span>🔱 10923</span>
+						<span>⭐ 172514</span>
+						<span>🔱 11075</span>
 					</div>
 				<div class="stars-today">⭐ 17969 stars this week</div>
 				</div>
@@ -182,32 +204,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 25301</span>
-						<span>🔱 2619</span>
+						<span>⭐ 25365</span>
+						<span>🔱 2627</span>
 					</div>
 				<div class="stars-today">⭐ 1097 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/bitcoin/bitcoin" target="_blank">
-    
-
-
-      
-        bitcoin /
-
-      bitcoin</a></p>
-				<p>
-      Bitcoin Core integration/staging tree
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 C++</span>
-						<span>⭐ 92283</span>
-						<span>🔱 39870</span>
-					</div>
-				<div class="stars-today">⭐ 1541 stars this week</div>
 				</div>
 			</div>
 	
@@ -226,52 +226,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 33546</span>
-						<span>🔱 2923</span>
+						<span>⭐ 33631</span>
+						<span>🔱 2929</span>
 					</div>
 				<div class="stars-today">⭐ 2562 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/anthropics/formal-math" target="_blank">
+				<p><a href="https://github.com/laravel/rust" target="_blank">
     
 
 
       
-        anthropics /
+        laravel /
 
-      formal-math</a></p>
-				<p></p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Lean</span>
-						<span>⭐ 2395</span>
-						<span>🔱 293</span>
-					</div>
-				<div class="stars-today">⭐ 750 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/cursor/plugins" target="_blank">
-    
-
-
-      
-        cursor /
-
-      plugins</a></p>
+      rust</a></p>
 				<p>
-      Cursor plugin specification and official plugins
+      Laravel Rust is a full-stack web framework for ambitious applications.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 22834</span>
-						<span>🔱 2682</span>
+						<span>⭐ 3109</span>
+						<span>🔱 166</span>
 					</div>
-				<div class="stars-today">⭐ 1758 stars this week</div>
+				<div class="stars-today">⭐ 987 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/laravel/rust-framework" target="_blank">
+    
+
+
+      
+        laravel /
+
+      rust-framework</a></p>
+				<p>
+      Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 1214</span>
+						<span>🔱 274</span>
+					</div>
+				<div class="stars-today">⭐ 366 stars this week</div>
 				</div>
 			</div>
 	
@@ -290,10 +292,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 4149</span>
-						<span>🔱 7766</span>
+						<span>⭐ 4305</span>
+						<span>🔱 7837</span>
 					</div>
 				<div class="stars-today">⭐ 1118 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/BitterSecurity/Decepticon" target="_blank">
+    
+
+
+      
+        BitterSecurity /
+
+      Decepticon</a></p>
+				<p>
+      Autonomous Hacking Agent for Red Team
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 10576</span>
+						<span>🔱 1951</span>
+					</div>
+				<div class="stars-today">⭐ 2642 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/cursor/plugins" target="_blank">
+    
+
+
+      
+        cursor /
+
+      plugins</a></p>
+				<p>
+      Cursor plugin specification and official plugins
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 23053</span>
+						<span>🔱 2719</span>
+					</div>
+				<div class="stars-today">⭐ 1758 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/unslothai/unsloth" target="_blank">
+    
+
+
+      
+        unslothai /
+
+      unsloth</a></p>
+				<p>
+      Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 83161</span>
+						<span>🔱 7999</span>
+					</div>
+				<div class="stars-today">⭐ 2189 stars this week</div>
 				</div>
 			</div>
 	
@@ -312,32 +380,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 107006</span>
-						<span>🔱 7406</span>
+						<span>⭐ 107402</span>
+						<span>🔱 7434</span>
 					</div>
 				<div class="stars-today">⭐ 4378 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/mvanhorn/last30days-skill" target="_blank">
-    
-
-
-      
-        mvanhorn /
-
-      last30days-skill</a></p>
-				<p>
-      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 82906</span>
-						<span>🔱 7531</span>
-					</div>
-				<div class="stars-today">⭐ 3451 stars this week</div>
 				</div>
 			</div>
 	
@@ -356,7 +402,7 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 2536</span>
+						<span>⭐ 2565</span>
 						<span>🔱 299</span>
 					</div>
 				<div class="stars-today">⭐ 268 stars this week</div>
@@ -364,46 +410,24 @@ keywords:
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/Asymptote-Labs/agent-beacon" target="_blank">
+				<p><a href="https://github.com/langbot-app/LangBot" target="_blank">
     
 
 
       
-        Asymptote-Labs /
+        langbot-app /
 
-      agent-beacon</a></p>
+      LangBot</a></p>
 				<p>
-      The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu
+      AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 4370</span>
-						<span>🔱 396</span>
+						<span>🔠 Python</span>
+						<span>⭐ 21625</span>
+						<span>🔱 2031</span>
 					</div>
-				<div class="stars-today">⭐ 654 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/kunkundi/crossdesk" target="_blank">
-    
-
-
-      
-        kunkundi /
-
-      crossdesk</a></p>
-				<p>
-      A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 C++</span>
-						<span>⭐ 13151</span>
-						<span>🔱 1441</span>
-					</div>
-				<div class="stars-today">⭐ 2241 stars this week</div>
+				<div class="stars-today">⭐ 1119 stars this week</div>
 				</div>
 			</div>
 	

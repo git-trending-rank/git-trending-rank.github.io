@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026-12-10
-date: 2026-12-10T04:42:24Z
+date: 2026-12-10T21:26:31Z
 categories:
 - daily
 keywords:
@@ -14,6 +14,28 @@ keywords:
 	<main class="container">
         <div class="repo-list" id="repoList">
 
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/langbot-app/LangBot" target="_blank">
+    
+
+
+      
+        langbot-app /
+
+      LangBot</a></p>
+				<p>
+      AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 21625</span>
+						<span>🔱 2031</span>
+					</div>
+				<div class="stars-today">⭐ 845 stars today</div>
+				</div>
+			</div>
 	
 			<div class="repo-card">
 				<p><a href="https://github.com/magnitudedev/magnitude" target="_blank">
@@ -30,98 +52,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 15118</span>
-						<span>🔱 1267</span>
+						<span>⭐ 16285</span>
+						<span>🔱 1371</span>
 					</div>
-				<div class="stars-today">⭐ 1598 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/BitterSecurity/Decepticon" target="_blank">
-    
-
-
-      
-        BitterSecurity /
-
-      Decepticon</a></p>
-				<p>
-      Autonomous Hacking Agent for Red Team
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 10106</span>
-						<span>🔱 1905</span>
-					</div>
-				<div class="stars-today">⭐ 601 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/unslothai/unsloth" target="_blank">
-    
-
-
-      
-        unslothai /
-
-      unsloth</a></p>
-				<p>
-      Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 82951</span>
-						<span>🔱 7978</span>
-					</div>
-				<div class="stars-today">⭐ 344 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/hindsightai/hindsight" target="_blank">
-    
-
-
-      
-        hindsightai /
-
-      hindsight</a></p>
-				<p>
-      Hindsight: Agent Memory That Learns
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 68586</span>
-						<span>🔱 8236</span>
-					</div>
-				<div class="stars-today">⭐ 1573 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/ruvnet/ruflo" target="_blank">
-    
-
-
-      
-        ruvnet /
-
-      ruflo</a></p>
-				<p>
-      🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 83876</span>
-						<span>🔱 9890</span>
-					</div>
-				<div class="stars-today">⭐ 465 stars today</div>
+				<div class="stars-today">⭐ 1750 stars today</div>
 				</div>
 			</div>
 	
@@ -140,98 +74,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 35478</span>
-						<span>🔱 2445</span>
+						<span>⭐ 35813</span>
+						<span>🔱 2451</span>
 					</div>
-				<div class="stars-today">⭐ 114 stars today</div>
+				<div class="stars-today">⭐ 438 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/PurpleDoubleD/locally-uncensored" target="_blank">
+				<p><a href="https://github.com/forcedotcom/sf-skills" target="_blank">
     
 
 
       
-        PurpleDoubleD /
+        forcedotcom /
 
-      locally-uncensored</a></p>
+      sf-skills</a></p>
 				<p>
-      The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 6518</span>
-						<span>🔱 961</span>
-					</div>
-				<div class="stars-today">⭐ 504 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/langbot-app/LangBot" target="_blank">
-    
-
-
-      
-        langbot-app /
-
-      LangBot</a></p>
-				<p>
-      Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+      Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 20788</span>
-						<span>🔱 1955</span>
+						<span>⭐ 1318</span>
+						<span>🔱 454</span>
 					</div>
-				<div class="stars-today">⭐ 265 stars today</div>
+				<div class="stars-today">⭐ 4 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/ethanplusai/sellbird" target="_blank">
+				<p><a href="https://github.com/NousResearch/hermes-agent" target="_blank">
     
 
 
       
-        ethanplusai /
+        NousResearch /
 
-      sellbird</a></p>
+      hermes-agent</a></p>
 				<p>
-      Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
+      The agent that grows with you
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 9938</span>
-						<span>🔱 2020</span>
+						<span>⭐ 270160</span>
+						<span>🔱 61696</span>
 					</div>
-				<div class="stars-today">⭐ 264 stars today</div>
+				<div class="stars-today">⭐ 376 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/rancher/rancher" target="_blank">
+				<p><a href="https://github.com/hindsightai/hindsight" target="_blank">
     
 
 
       
-        rancher /
+        hindsightai /
 
-      rancher</a></p>
+      hindsight</a></p>
 				<p>
-      Complete container management platform
+      Hindsight: Agent Memory That Learns
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 26400</span>
-						<span>🔱 3279</span>
+						<span>🔠 Python</span>
+						<span>⭐ 69594</span>
+						<span>🔱 8435</span>
 					</div>
-				<div class="stars-today">⭐ 169 stars today</div>
+				<div class="stars-today">⭐ 2236 stars today</div>
 				</div>
 			</div>
 	
@@ -250,10 +162,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 CSS</span>
-						<span>⭐ 10010</span>
-						<span>🔱 929</span>
+						<span>⭐ 10884</span>
+						<span>🔱 1001</span>
 					</div>
-				<div class="stars-today">⭐ 232 stars today</div>
+				<div class="stars-today">⭐ 1193 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/zed-industries/gpui" target="_blank">
+    
+
+
+      
+        zed-industries /
+
+      gpui</a></p>
+				<p>
+      A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 4431</span>
+						<span>🔱 141</span>
+					</div>
+				<div class="stars-today">⭐ 918 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/koala73/worldmonitor" target="_blank">
+    
+
+
+      
+        koala73 /
+
+      worldmonitor</a></p>
+				<p>
+      Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 92207</span>
+						<span>🔱 14466</span>
+					</div>
+				<div class="stars-today">⭐ 357 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/MiniMax-AI/minimax-code" target="_blank">
+    
+
+
+      
+        MiniMax-AI /
+
+      minimax-code</a></p>
+				<p>
+      MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 2949</span>
+						<span>🔱 389</span>
+					</div>
+				<div class="stars-today">⭐ 200 stars today</div>
 				</div>
 			</div>
 	
@@ -272,10 +250,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Java</span>
-						<span>⭐ 79265</span>
-						<span>🔱 26188</span>
+						<span>⭐ 79408</span>
+						<span>🔱 26219</span>
 					</div>
-				<div class="stars-today">⭐ 202 stars today</div>
+				<div class="stars-today">⭐ 233 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/PurpleDoubleD/locally-uncensored" target="_blank">
+    
+
+
+      
+        PurpleDoubleD /
+
+      locally-uncensored</a></p>
+				<p>
+      The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 7218</span>
+						<span>🔱 1038</span>
+					</div>
+				<div class="stars-today">⭐ 1094 stars today</div>
 				</div>
 			</div>
 	

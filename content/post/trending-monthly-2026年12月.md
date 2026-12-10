@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-10T04:42:25Z
+date: 2026-12-10T21:26:31Z
 categories:
 - monthly
 keywords:
@@ -14,6 +14,28 @@ keywords:
 	<main class="container">
         <div class="repo-list" id="repoList">
 
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/BaaRai/ARTEX" target="_blank">
+    
+
+
+      
+        BaaRai /
+
+      ARTEX</a></p>
+				<p>
+      ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Go</span>
+						<span>⭐ 36416</span>
+						<span>🔱 13216</span>
+					</div>
+				<div class="stars-today">⭐ 33995 stars this month</div>
+				</div>
+			</div>
 	
 			<div class="repo-card">
 				<p><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank">
@@ -30,8 +52,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 37102</span>
-						<span>🔱 3469</span>
+						<span>⭐ 37333</span>
+						<span>🔱 3489</span>
 					</div>
 				<div class="stars-today">⭐ 31784 stars this month</div>
 				</div>
@@ -52,8 +74,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 17602</span>
-						<span>🔱 1816</span>
+						<span>⭐ 17718</span>
+						<span>🔱 1824</span>
 					</div>
 				<div class="stars-today">⭐ 8912 stars this month</div>
 				</div>
@@ -74,8 +96,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 17078</span>
-						<span>🔱 1393</span>
+						<span>⭐ 17146</span>
+						<span>🔱 1399</span>
 					</div>
 				<div class="stars-today">⭐ 7184 stars this month</div>
 				</div>
@@ -96,32 +118,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 82906</span>
-						<span>🔱 7531</span>
+						<span>⭐ 83202</span>
+						<span>🔱 7551</span>
 					</div>
 				<div class="stars-today">⭐ 15941 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/HKUDS/CLI-Anything" target="_blank">
-    
-
-
-      
-        HKUDS /
-
-      CLI-Anything</a></p>
-				<p>
-      "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 72268</span>
-						<span>🔱 6671</span>
-					</div>
-				<div class="stars-today">⭐ 13954 stars this month</div>
 				</div>
 			</div>
 	
@@ -140,10 +140,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 46586</span>
-						<span>🔱 9366</span>
+						<span>⭐ 46672</span>
+						<span>🔱 9449</span>
 					</div>
 				<div class="stars-today">⭐ 6628 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/lemomo-ai/lemo-opuscar" target="_blank">
+    
+
+
+      
+        lemomo-ai /
+
+      lemo-opuscar</a></p>
+				<p>
+      A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 27876</span>
+						<span>🔱 3718</span>
+					</div>
+				<div class="stars-today">⭐ 13551 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/HKUDS/CLI-Anything" target="_blank">
+    
+
+
+      
+        HKUDS /
+
+      CLI-Anything</a></p>
+				<p>
+      "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 72485</span>
+						<span>🔱 6687</span>
+					</div>
+				<div class="stars-today">⭐ 13954 stars this month</div>
 				</div>
 			</div>
 	
@@ -162,32 +206,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 15548</span>
-						<span>🔱 1179</span>
+						<span>⭐ 15736</span>
+						<span>🔱 1201</span>
 					</div>
 				<div class="stars-today">⭐ 10563 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/anthropics/skills" target="_blank">
-    
-
-
-      
-        anthropics /
-
-      skills</a></p>
-				<p>
-      Public repository for Agent Skills
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 206450</span>
-						<span>🔱 24168</span>
-					</div>
-				<div class="stars-today">⭐ 16651 stars this month</div>
 				</div>
 			</div>
 	
@@ -206,10 +228,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 94889</span>
-						<span>🔱 16197</span>
+						<span>⭐ 95764</span>
+						<span>🔱 16314</span>
 					</div>
 				<div class="stars-today">⭐ 41588 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/anthropics/skills" target="_blank">
+    
+
+
+      
+        anthropics /
+
+      skills</a></p>
+				<p>
+      Public repository for Agent Skills
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 206710</span>
+						<span>🔱 24201</span>
+					</div>
+				<div class="stars-today">⭐ 16651 stars this month</div>
 				</div>
 			</div>
 	
@@ -228,54 +272,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 10436</span>
-						<span>🔱 1548</span>
+						<span>⭐ 10523</span>
+						<span>🔱 1556</span>
 					</div>
 				<div class="stars-today">⭐ 6700 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/meta/astryx" target="_blank">
-    
-
-
-      
-        meta /
-
-      astryx</a></p>
-				<p>
-      An open source design system that's fully customizable and agent ready
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 35789</span>
-						<span>🔱 2794</span>
-					</div>
-				<div class="stars-today">⭐ 17557 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/obra/superpowers" target="_blank">
-    
-
-
-      
-        obra /
-
-      superpowers</a></p>
-				<p>
-      An agentic skills framework & software development methodology that works.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 335588</span>
-						<span>🔱 29958</span>
-					</div>
-				<div class="stars-today">⭐ 24598 stars this month</div>
 				</div>
 			</div>
 	
@@ -294,10 +294,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 57716</span>
-						<span>🔱 4037</span>
+						<span>⭐ 57893</span>
+						<span>🔱 4046</span>
 					</div>
 				<div class="stars-today">⭐ 6518 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/obra/superpowers" target="_blank">
+    
+
+
+      
+        obra /
+
+      superpowers</a></p>
+				<p>
+      An agentic skills framework & software development methodology that works.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Shell</span>
+						<span>⭐ 335965</span>
+						<span>🔱 30002</span>
+					</div>
+				<div class="stars-today">⭐ 24598 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/arjun988/blender-skills" target="_blank">
+    
+
+
+      
+        arjun988 /
+
+      blender-skills</a></p>
+				<p>
+      94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 6642</span>
+						<span>🔱 602</span>
+					</div>
+				<div class="stars-today">⭐ 4221 stars this month</div>
 				</div>
 			</div>
 	
@@ -316,8 +360,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 76324</span>
-						<span>🔱 9970</span>
+						<span>⭐ 76437</span>
+						<span>🔱 9988</span>
 					</div>
 				<div class="stars-today">⭐ 11466 stars this month</div>
 				</div>
@@ -338,8 +382,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 71229</span>
-						<span>🔱 3446</span>
+						<span>⭐ 71291</span>
+						<span>🔱 3451</span>
 					</div>
 				<div class="stars-today">⭐ 4509 stars this month</div>
 				</div>
@@ -360,32 +404,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 138468</span>
-						<span>🔱 26932</span>
+						<span>⭐ 138622</span>
+						<span>🔱 26970</span>
 					</div>
 				<div class="stars-today">⭐ 5979 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/nightly-labs/openbot" target="_blank">
-    
-
-
-      
-        nightly-labs /
-
-      openbot</a></p>
-				<p>
-      A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 15817</span>
-						<span>🔱 1545</span>
-					</div>
-				<div class="stars-today">⭐ 9066 stars this month</div>
 				</div>
 			</div>
 	
