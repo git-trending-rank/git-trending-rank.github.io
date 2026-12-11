@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年第50周
-date: 2026-12-10T21:26:31Z
+date: 2026-12-11T11:11:22Z
 categories:
 - weekly
 keywords:
@@ -14,28 +14,6 @@ keywords:
 	<main class="container">
         <div class="repo-list" id="repoList">
 
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/thesysdev/openui" target="_blank">
-    
-
-
-      
-        thesysdev /
-
-      openui</a></p>
-				<p>
-      The Open Standard for Generative UI
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 22406</span>
-						<span>🔱 1745</span>
-					</div>
-				<div class="stars-today">⭐ 6157 stars this week</div>
-				</div>
-			</div>
 	
 			<div class="repo-card">
 				<p><a href="https://github.com/magnitudedev/magnitude" target="_blank">
@@ -52,10 +30,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 16285</span>
-						<span>🔱 1371</span>
+						<span>⭐ 17099</span>
+						<span>🔱 1455</span>
 					</div>
-				<div class="stars-today">⭐ 4609 stars this week</div>
+				<div class="stars-today">⭐ 6347 stars this week</div>
 				</div>
 			</div>
 	
@@ -74,52 +52,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 5611</span>
-						<span>🔱 1044</span>
+						<span>⭐ 5891</span>
+						<span>🔱 1073</span>
 					</div>
-				<div class="stars-today">⭐ 2308 stars this week</div>
+				<div class="stars-today">⭐ 2859 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/andrewyng/openworker" target="_blank">
+				<p><a href="https://github.com/thesysdev/openui" target="_blank">
     
 
 
       
-        andrewyng /
+        thesysdev /
 
-      openworker</a></p>
-				<p></p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 22866</span>
-						<span>🔱 3362</span>
-					</div>
-				<div class="stars-today">⭐ 2660 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">
-    
-
-
-      
-        VoltAgent /
-
-      awesome-design-md</a></p>
+      openui</a></p>
 				<p>
-      A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+      The Open Standard for Generative UI
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 </span>
-						<span>⭐ 138651</span>
-						<span>🔱 15117</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 22612</span>
+						<span>🔱 1758</span>
 					</div>
-				<div class="stars-today">⭐ 7360 stars this week</div>
+				<div class="stars-today">⭐ 5893 stars this week</div>
 				</div>
 			</div>
 	
@@ -138,164 +96,52 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 59715</span>
-						<span>🔱 6899</span>
+						<span>⭐ 60235</span>
+						<span>🔱 6951</span>
 					</div>
-				<div class="stars-today">⭐ 8593 stars this week</div>
+				<div class="stars-today">⭐ 9398 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/bitcoin/bitcoin" target="_blank">
+				<p><a href="https://github.com/andrewyng/openworker" target="_blank">
     
 
 
       
-        bitcoin /
+        andrewyng /
 
-      bitcoin</a></p>
-				<p>
-      Bitcoin Core integration/staging tree
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 C++</span>
-						<span>⭐ 92317</span>
-						<span>🔱 39878</span>
-					</div>
-				<div class="stars-today">⭐ 1541 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/stablyai/orca" target="_blank">
-    
-
-
-      
-        stablyai /
-
-      orca</a></p>
-				<p>
-      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 172514</span>
-						<span>🔱 11075</span>
-					</div>
-				<div class="stars-today">⭐ 17969 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/jundot/omlx" target="_blank">
-    
-
-
-      
-        jundot /
-
-      omlx</a></p>
-				<p>
-      LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
-    </p>
+      openworker</a></p>
+				<p></p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 25365</span>
-						<span>🔱 2627</span>
+						<span>⭐ 23044</span>
+						<span>🔱 3400</span>
 					</div>
-				<div class="stars-today">⭐ 1097 stars this week</div>
+				<div class="stars-today">⭐ 2909 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/Infisical/infisical" target="_blank">
+				<p><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">
     
 
 
       
-        Infisical /
+        VoltAgent /
 
-      infisical</a></p>
+      awesome-design-md</a></p>
 				<p>
-      Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+      A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 33631</span>
-						<span>🔱 2929</span>
+						<span>🔠 </span>
+						<span>⭐ 138948</span>
+						<span>🔱 15137</span>
 					</div>
-				<div class="stars-today">⭐ 2562 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/laravel/rust" target="_blank">
-    
-
-
-      
-        laravel /
-
-      rust</a></p>
-				<p>
-      Laravel Rust is a full-stack web framework for ambitious applications.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 3109</span>
-						<span>🔱 166</span>
-					</div>
-				<div class="stars-today">⭐ 987 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/laravel/rust-framework" target="_blank">
-    
-
-
-      
-        laravel /
-
-      rust-framework</a></p>
-				<p>
-      Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 1214</span>
-						<span>🔱 274</span>
-					</div>
-				<div class="stars-today">⭐ 366 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/ArnasDon/wacrm" target="_blank">
-    
-
-
-      
-        ArnasDon /
-
-      wacrm</a></p>
-				<p>
-      Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 4305</span>
-						<span>🔱 7837</span>
-					</div>
-				<div class="stars-today">⭐ 1118 stars this week</div>
+				<div class="stars-today">⭐ 6790 stars this week</div>
 				</div>
 			</div>
 	
@@ -314,98 +160,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 10576</span>
-						<span>🔱 1951</span>
+						<span>⭐ 10843</span>
+						<span>🔱 1987</span>
 					</div>
-				<div class="stars-today">⭐ 2642 stars this week</div>
+				<div class="stars-today">⭐ 3337 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/cursor/plugins" target="_blank">
+				<p><a href="https://github.com/jundot/omlx" target="_blank">
     
 
 
       
-        cursor /
+        jundot /
 
-      plugins</a></p>
+      omlx</a></p>
 				<p>
-      Cursor plugin specification and official plugins
+      LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 25432</span>
+						<span>🔱 2633</span>
+					</div>
+				<div class="stars-today">⭐ 1179 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/Infisical/infisical" target="_blank">
+    
+
+
+      
+        Infisical /
+
+      infisical</a></p>
+				<p>
+      Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 23053</span>
-						<span>🔱 2719</span>
+						<span>⭐ 33709</span>
+						<span>🔱 2931</span>
 					</div>
-				<div class="stars-today">⭐ 1758 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/unslothai/unsloth" target="_blank">
-    
-
-
-      
-        unslothai /
-
-      unsloth</a></p>
-				<p>
-      Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 83161</span>
-						<span>🔱 7999</span>
-					</div>
-				<div class="stars-today">⭐ 2189 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/tt-a1i/archify" target="_blank">
-    
-
-
-      
-        tt-a1i /
-
-      archify</a></p>
-				<p>
-      Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 107402</span>
-						<span>🔱 7434</span>
-					</div>
-				<div class="stars-today">⭐ 4378 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/figma/mcp-server-guide" target="_blank">
-    
-
-
-      
-        figma /
-
-      mcp-server-guide</a></p>
-				<p>
-      A guide on how to use the Figma MCP server
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 2565</span>
-						<span>🔱 299</span>
-					</div>
-				<div class="stars-today">⭐ 268 stars this week</div>
+				<div class="stars-today">⭐ 2610 stars this week</div>
 				</div>
 			</div>
 	
@@ -424,10 +226,186 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 21625</span>
-						<span>🔱 2031</span>
+						<span>⭐ 22584</span>
+						<span>🔱 2140</span>
 					</div>
-				<div class="stars-today">⭐ 1119 stars this week</div>
+				<div class="stars-today">⭐ 1916 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/ArnasDon/wacrm" target="_blank">
+    
+
+
+      
+        ArnasDon /
+
+      wacrm</a></p>
+				<p>
+      Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 4353</span>
+						<span>🔱 7868</span>
+					</div>
+				<div class="stars-today">⭐ 1372 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/stablyai/orca" target="_blank">
+    
+
+
+      
+        stablyai /
+
+      orca</a></p>
+				<p>
+      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 174623</span>
+						<span>🔱 11231</span>
+					</div>
+				<div class="stars-today">⭐ 18651 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/bitcoin/bitcoin" target="_blank">
+    
+
+
+      
+        bitcoin /
+
+      bitcoin</a></p>
+				<p>
+      Bitcoin Core integration/staging tree
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 C++</span>
+						<span>⭐ 92343</span>
+						<span>🔱 39882</span>
+					</div>
+				<div class="stars-today">⭐ 1566 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/jackwener/OpenCLI" target="_blank">
+    
+
+
+      
+        jackwener /
+
+      OpenCLI</a></p>
+				<p>
+      Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 33110</span>
+						<span>🔱 3325</span>
+					</div>
+				<div class="stars-today">⭐ 1540 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/unslothai/unsloth" target="_blank">
+    
+
+
+      
+        unslothai /
+
+      unsloth</a></p>
+				<p>
+      Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 83245</span>
+						<span>🔱 8010</span>
+					</div>
+				<div class="stars-today">⭐ 2496 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/ethanplusai/sellbird" target="_blank">
+    
+
+
+      
+        ethanplusai /
+
+      sellbird</a></p>
+				<p>
+      Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 10450</span>
+						<span>🔱 2085</span>
+					</div>
+				<div class="stars-today">⭐ 2255 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/dmtrKovalenko/fframes" target="_blank">
+    
+
+
+      
+        dmtrKovalenko /
+
+      fframes</a></p>
+				<p>
+      programmatic video rendering framework that is actually fast
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 6663</span>
+						<span>🔱 219</span>
+					</div>
+				<div class="stars-today">⭐ 1789 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/figma/mcp-server-guide" target="_blank">
+    
+
+
+      
+        figma /
+
+      mcp-server-guide</a></p>
+				<p>
+      A guide on how to use the Figma MCP server
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 2587</span>
+						<span>🔱 300</span>
+					</div>
+				<div class="stars-today">⭐ 304 stars this week</div>
 				</div>
 			</div>
 	
