@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年第50周
-date: 2026-12-12T04:34:56Z
+date: 2026-12-12T21:05:21Z
 categories:
 - weekly
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 17711</span>
-						<span>🔱 1521</span>
+						<span>⭐ 18315</span>
+						<span>🔱 1557</span>
 					</div>
 				<div class="stars-today">⭐ 7587 stars this week</div>
 				</div>
@@ -52,10 +52,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 6173</span>
-						<span>🔱 1131</span>
+						<span>⭐ 6413</span>
+						<span>🔱 1129</span>
 					</div>
 				<div class="stars-today">⭐ 3232 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/BitterSecurity/Decepticon" target="_blank">
+    
+
+
+      
+        BitterSecurity /
+
+      Decepticon</a></p>
+				<p>
+      Autonomous Hacking Agent for Red Team
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 11256</span>
+						<span>🔱 2011</span>
+					</div>
+				<div class="stars-today">⭐ 3748 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/langbot-app/LangBot" target="_blank">
+    
+
+
+      
+        langbot-app /
+
+      LangBot</a></p>
+				<p>
+      AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 23837</span>
+						<span>🔱 2526</span>
+					</div>
+				<div class="stars-today">⭐ 3346 stars this week</div>
 				</div>
 			</div>
 	
@@ -74,8 +118,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 22832</span>
-						<span>🔱 1768</span>
+						<span>⭐ 23083</span>
+						<span>🔱 1701</span>
 					</div>
 				<div class="stars-today">⭐ 5928 stars this week</div>
 				</div>
@@ -96,8 +140,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 60820</span>
-						<span>🔱 7015</span>
+						<span>⭐ 61460</span>
+						<span>🔱 7017</span>
 					</div>
 				<div class="stars-today">⭐ 9831 stars this week</div>
 				</div>
@@ -116,76 +160,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 23221</span>
-						<span>🔱 3436</span>
+						<span>⭐ 23322</span>
+						<span>🔱 3415</span>
 					</div>
 				<div class="stars-today">⭐ 2919 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">
-    
-
-
-      
-        VoltAgent /
-
-      awesome-design-md</a></p>
-				<p>
-      A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 </span>
-						<span>⭐ 139264</span>
-						<span>🔱 15169</span>
-					</div>
-				<div class="stars-today">⭐ 6685 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/BitterSecurity/Decepticon" target="_blank">
-    
-
-
-      
-        BitterSecurity /
-
-      Decepticon</a></p>
-				<p>
-      Autonomous Hacking Agent for Red Team
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 11078</span>
-						<span>🔱 2032</span>
-					</div>
-				<div class="stars-today">⭐ 3748 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/jundot/omlx" target="_blank">
-    
-
-
-      
-        jundot /
-
-      omlx</a></p>
-				<p>
-      LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 25500</span>
-						<span>🔱 2640</span>
-					</div>
-				<div class="stars-today">⭐ 1236 stars this week</div>
 				</div>
 			</div>
 	
@@ -204,54 +182,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 33788</span>
-						<span>🔱 2942</span>
+						<span>⭐ 33868</span>
+						<span>🔱 2877</span>
 					</div>
 				<div class="stars-today">⭐ 2684 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/langbot-app/LangBot" target="_blank">
-    
-
-
-      
-        langbot-app /
-
-      LangBot</a></p>
-				<p>
-      AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 23195</span>
-						<span>🔱 2236</span>
-					</div>
-				<div class="stars-today">⭐ 3346 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/ArnasDon/wacrm" target="_blank">
-    
-
-
-      
-        ArnasDon /
-
-      wacrm</a></p>
-				<p>
-      Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 4413</span>
-						<span>🔱 7907</span>
-					</div>
-				<div class="stars-today">⭐ 1497 stars this week</div>
 				</div>
 			</div>
 	
@@ -270,54 +204,98 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 176122</span>
-						<span>🔱 11349</span>
+						<span>⭐ 177594</span>
+						<span>🔱 11459</span>
 					</div>
 				<div class="stars-today">⭐ 19578 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/bitcoin/bitcoin" target="_blank">
+				<p><a href="https://github.com/mksglu/context-mode" target="_blank">
     
 
 
       
-        bitcoin /
+        mksglu /
 
-      bitcoin</a></p>
+      context-mode</a></p>
 				<p>
-      Bitcoin Core integration/staging tree
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 C++</span>
-						<span>⭐ 92366</span>
-						<span>🔱 39884</span>
-					</div>
-				<div class="stars-today">⭐ 1547 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/jackwener/OpenCLI" target="_blank">
-    
-
-
-      
-        jackwener /
-
-      OpenCLI</a></p>
-				<p>
-      Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
+      Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 33184</span>
-						<span>🔱 3331</span>
+						<span>⭐ 37800</span>
+						<span>🔱 2756</span>
 					</div>
-				<div class="stars-today">⭐ 1558 stars this week</div>
+				<div class="stars-today">⭐ 1630 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/jundot/omlx" target="_blank">
+    
+
+
+      
+        jundot /
+
+      omlx</a></p>
+				<p>
+      LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 25574</span>
+						<span>🔱 2584</span>
+					</div>
+				<div class="stars-today">⭐ 1236 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">
+    
+
+
+      
+        VoltAgent /
+
+      awesome-design-md</a></p>
+				<p>
+      A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 </span>
+						<span>⭐ 139607</span>
+						<span>🔱 15181</span>
+					</div>
+				<div class="stars-today">⭐ 6685 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/PurpleDoubleD/locally-uncensored" target="_blank">
+    
+
+
+      
+        PurpleDoubleD /
+
+      locally-uncensored</a></p>
+				<p>
+      The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 8173</span>
+						<span>🔱 1140</span>
+					</div>
+				<div class="stars-today">⭐ 3083 stars this week</div>
 				</div>
 			</div>
 	
@@ -336,76 +314,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 83473</span>
-						<span>🔱 8034</span>
+						<span>⭐ 83631</span>
+						<span>🔱 7990</span>
 					</div>
 				<div class="stars-today">⭐ 2539 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/ethanplusai/sellbird" target="_blank">
+				<p><a href="https://github.com/bitcoin/bitcoin" target="_blank">
     
 
 
       
-        ethanplusai /
+        bitcoin /
 
-      sellbird</a></p>
+      bitcoin</a></p>
 				<p>
-      Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
+      Bitcoin Core integration/staging tree
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 10647</span>
-						<span>🔱 2122</span>
+						<span>🔠 C++</span>
+						<span>⭐ 92387</span>
+						<span>🔱 39804</span>
 					</div>
-				<div class="stars-today">⭐ 2247 stars this week</div>
+				<div class="stars-today">⭐ 1547 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/dmtrKovalenko/fframes" target="_blank">
+				<p><a href="https://github.com/koala73/worldmonitor" target="_blank">
     
 
 
       
-        dmtrKovalenko /
+        koala73 /
 
-      fframes</a></p>
+      worldmonitor</a></p>
 				<p>
-      programmatic video rendering framework that is actually fast
+      Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 6815</span>
-						<span>🔱 227</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 93443</span>
+						<span>🔱 14880</span>
 					</div>
-				<div class="stars-today">⭐ 1748 stars this week</div>
+				<div class="stars-today">⭐ 1372 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/figma/mcp-server-guide" target="_blank">
+				<p><a href="https://github.com/ArnasDon/wacrm" target="_blank">
     
 
 
       
-        figma /
+        ArnasDon /
 
-      mcp-server-guide</a></p>
+      wacrm</a></p>
 				<p>
-      A guide on how to use the Figma MCP server
+      Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 2607</span>
-						<span>🔱 302</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 4529</span>
+						<span>🔱 7914</span>
 					</div>
-				<div class="stars-today">⭐ 336 stars this week</div>
+				<div class="stars-today">⭐ 1497 stars this week</div>
 				</div>
 			</div>
 	

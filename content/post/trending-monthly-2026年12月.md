@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-12T04:34:56Z
+date: 2026-12-12T21:05:21Z
 categories:
 - monthly
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 38250</span>
-						<span>🔱 13800</span>
+						<span>⭐ 39019</span>
+						<span>🔱 14292</span>
 					</div>
 				<div class="stars-today">⭐ 35721 stars this month</div>
 				</div>
@@ -52,8 +52,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 37662</span>
-						<span>🔱 3524</span>
+						<span>⭐ 37829</span>
+						<span>🔱 3538</span>
 					</div>
 				<div class="stars-today">⭐ 32361 stars this month</div>
 				</div>
@@ -74,32 +74,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 17866</span>
-						<span>🔱 1835</span>
+						<span>⭐ 17906</span>
+						<span>🔱 1815</span>
 					</div>
 				<div class="stars-today">⭐ 9195 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/backnotprop/plannotator" target="_blank">
-    
-
-
-      
-        backnotprop /
-
-      plannotator</a></p>
-				<p>
-      The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 17214</span>
-						<span>🔱 1405</span>
-					</div>
-				<div class="stars-today">⭐ 7258 stars this month</div>
 				</div>
 			</div>
 	
@@ -118,10 +96,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 83605</span>
-						<span>🔱 7593</span>
+						<span>⭐ 83806</span>
+						<span>🔱 7588</span>
 					</div>
 				<div class="stars-today">⭐ 16529 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/backnotprop/plannotator" target="_blank">
+    
+
+
+      
+        backnotprop /
+
+      plannotator</a></p>
+				<p>
+      The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 17259</span>
+						<span>🔱 1402</span>
+					</div>
+				<div class="stars-today">⭐ 7258 stars this month</div>
 				</div>
 			</div>
 	
@@ -140,8 +140,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 46828</span>
-						<span>🔱 9589</span>
+						<span>⭐ 46899</span>
+						<span>🔱 9641</span>
 					</div>
 				<div class="stars-today">⭐ 6681 stars this month</div>
 				</div>
@@ -162,8 +162,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 72792</span>
-						<span>🔱 6715</span>
+						<span>⭐ 72939</span>
+						<span>🔱 6733</span>
 					</div>
 				<div class="stars-today">⭐ 14377 stars this month</div>
 				</div>
@@ -184,8 +184,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 28541</span>
-						<span>🔱 3798</span>
+						<span>⭐ 28907</span>
+						<span>🔱 3843</span>
 					</div>
 				<div class="stars-today">⭐ 13685 stars this month</div>
 				</div>
@@ -206,10 +206,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 16033</span>
-						<span>🔱 1226</span>
+						<span>⭐ 16195</span>
+						<span>🔱 1237</span>
 					</div>
 				<div class="stars-today">⭐ 10912 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/anthropics/skills" target="_blank">
+    
+
+
+      
+        anthropics /
+
+      skills</a></p>
+				<p>
+      Public repository for Agent Skills
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 207389</span>
+						<span>🔱 24292</span>
+					</div>
+				<div class="stars-today">⭐ 14784 stars this month</div>
 				</div>
 			</div>
 	
@@ -228,8 +250,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 97246</span>
-						<span>🔱 16524</span>
+						<span>⭐ 98027</span>
+						<span>🔱 16635</span>
 					</div>
 				<div class="stars-today">⭐ 40904 stars this month</div>
 				</div>
@@ -250,32 +272,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 10673</span>
-						<span>🔱 1570</span>
+						<span>⭐ 10741</span>
+						<span>🔱 1577</span>
 					</div>
 				<div class="stars-today">⭐ 6873 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/anthropics/skills" target="_blank">
+				<p><a href="https://github.com/jingyaogong/minimind" target="_blank">
     
 
 
       
-        anthropics /
+        jingyaogong /
 
-      skills</a></p>
+      minimind</a></p>
 				<p>
-      Public repository for Agent Skills
+      🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 207153</span>
-						<span>🔱 24268</span>
+						<span>⭐ 76710</span>
+						<span>🔱 10018</span>
 					</div>
-				<div class="stars-today">⭐ 14784 stars this month</div>
+				<div class="stars-today">⭐ 11710 stars this month</div>
 				</div>
 			</div>
 	
@@ -294,8 +316,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 6922</span>
-						<span>🔱 618</span>
+						<span>⭐ 7114</span>
+						<span>🔱 627</span>
 					</div>
 				<div class="stars-today">⭐ 4330 stars this month</div>
 				</div>
@@ -316,32 +338,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 58215</span>
-						<span>🔱 4060</span>
+						<span>⭐ 58342</span>
+						<span>🔱 4065</span>
 					</div>
 				<div class="stars-today">⭐ 6611 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/jingyaogong/minimind" target="_blank">
-    
-
-
-      
-        jingyaogong /
-
-      minimind</a></p>
-				<p>
-      🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 76624</span>
-						<span>🔱 10003</span>
-					</div>
-				<div class="stars-today">⭐ 11710 stars this month</div>
 				</div>
 			</div>
 	
@@ -360,32 +360,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 336514</span>
-						<span>🔱 30053</span>
+						<span>⭐ 336825</span>
+						<span>🔱 30066</span>
 					</div>
 				<div class="stars-today">⭐ 24376 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/LadybirdBrowser/ladybird" target="_blank">
-    
-
-
-      
-        LadybirdBrowser /
-
-      ladybird</a></p>
-				<p>
-      Truly independent web browser
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 71424</span>
-						<span>🔱 3457</span>
-					</div>
-				<div class="stars-today">⭐ 4614 stars this month</div>
 				</div>
 			</div>
 	
@@ -404,10 +382,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 23365</span>
-						<span>🔱 2763</span>
+						<span>⭐ 23619</span>
+						<span>🔱 2782</span>
 					</div>
 				<div class="stars-today">⭐ 7384 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/LadybirdBrowser/ladybird" target="_blank">
+    
+
+
+      
+        LadybirdBrowser /
+
+      ladybird</a></p>
+				<p>
+      Truly independent web browser
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 71486</span>
+						<span>🔱 3465</span>
+					</div>
+				<div class="stars-today">⭐ 4614 stars this month</div>
 				</div>
 			</div>
 	
