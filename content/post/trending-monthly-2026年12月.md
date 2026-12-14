@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-13T09:17:52Z
+date: 2026-12-14T01:24:10Z
 categories:
 - monthly
 keywords:
@@ -30,10 +30,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 39633</span>
-						<span>🔱 14453</span>
+						<span>⭐ 40365</span>
+						<span>🔱 14713</span>
 					</div>
-				<div class="stars-today">⭐ 36633 stars this month</div>
+				<div class="stars-today">⭐ 37476 stars this month</div>
 				</div>
 			</div>
 	
@@ -52,10 +52,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 37975</span>
-						<span>🔱 3549</span>
+						<span>⭐ 38149</span>
+						<span>🔱 3569</span>
 					</div>
-				<div class="stars-today">⭐ 32560 stars this month</div>
+				<div class="stars-today">⭐ 32751 stars this month</div>
 				</div>
 			</div>
 	
@@ -74,54 +74,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 17947</span>
-						<span>🔱 1817</span>
+						<span>⭐ 17994</span>
+						<span>🔱 1820</span>
 					</div>
-				<div class="stars-today">⭐ 9275 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/mvanhorn/last30days-skill" target="_blank">
-    
-
-
-      
-        mvanhorn /
-
-      last30days-skill</a></p>
-				<p>
-      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 83969</span>
-						<span>🔱 7599</span>
-					</div>
-				<div class="stars-today">⭐ 16702 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/backnotprop/plannotator" target="_blank">
-    
-
-
-      
-        backnotprop /
-
-      plannotator</a></p>
-				<p>
-      The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 17291</span>
-						<span>🔱 1400</span>
-					</div>
-				<div class="stars-today">⭐ 7196 stars this month</div>
+				<div class="stars-today">⭐ 9345 stars this month</div>
 				</div>
 			</div>
 	
@@ -140,10 +96,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 46956</span>
-						<span>🔱 9682</span>
+						<span>⭐ 47028</span>
+						<span>🔱 9747</span>
 					</div>
-				<div class="stars-today">⭐ 6722 stars this month</div>
+				<div class="stars-today">⭐ 6723 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/mvanhorn/last30days-skill" target="_blank">
+    
+
+
+      
+        mvanhorn /
+
+      last30days-skill</a></p>
+				<p>
+      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 84140</span>
+						<span>🔱 7614</span>
+					</div>
+				<div class="stars-today">⭐ 16915 stars this month</div>
 				</div>
 			</div>
 	
@@ -162,54 +140,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 73042</span>
-						<span>🔱 6747</span>
+						<span>⭐ 73254</span>
+						<span>🔱 6760</span>
 					</div>
-				<div class="stars-today">⭐ 14533 stars this month</div>
+				<div class="stars-today">⭐ 14691 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/kajisho5/ffmpeg-skill" target="_blank">
+				<p><a href="https://github.com/lemomo-ai/lemo-opuscar" target="_blank">
     
 
 
       
-        kajisho5 /
+        lemomo-ai /
 
-      ffmpeg-skill</a></p>
+      lemo-opuscar</a></p>
 				<p>
-      Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+      A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 16304</span>
-						<span>🔱 1246</span>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 29410</span>
+						<span>🔱 3907</span>
 					</div>
-				<div class="stars-today">⭐ 11021 stars this month</div>
+				<div class="stars-today">⭐ 13772 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/anthropics/skills" target="_blank">
+				<p><a href="https://github.com/backnotprop/plannotator" target="_blank">
     
 
 
       
-        anthropics /
+        backnotprop /
 
-      skills</a></p>
+      plannotator</a></p>
 				<p>
-      Public repository for Agent Skills
+      The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 207564</span>
-						<span>🔱 24311</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 17339</span>
+						<span>🔱 1406</span>
 					</div>
-				<div class="stars-today">⭐ 14417 stars this month</div>
+				<div class="stars-today">⭐ 7153 stars this month</div>
 				</div>
 			</div>
 	
@@ -228,120 +206,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 98521</span>
-						<span>🔱 16708</span>
+						<span>⭐ 99350</span>
+						<span>🔱 16797</span>
 					</div>
-				<div class="stars-today">⭐ 40661 stars this month</div>
+				<div class="stars-today">⭐ 40460 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/tradermonty/claude-trading-skills" target="_blank">
+				<p><a href="https://github.com/kajisho5/ffmpeg-skill" target="_blank">
     
 
 
       
-        tradermonty /
+        kajisho5 /
 
-      claude-trading-skills</a></p>
+      ffmpeg-skill</a></p>
 				<p>
-      Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
+      Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 10800</span>
-						<span>🔱 1581</span>
+						<span>⭐ 16469</span>
+						<span>🔱 1262</span>
 					</div>
-				<div class="stars-today">⭐ 6975 stars this month</div>
+				<div class="stars-today">⭐ 11037 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/jingyaogong/minimind" target="_blank">
+				<p><a href="https://github.com/anthropics/skills" target="_blank">
     
 
 
       
-        jingyaogong /
+        anthropics /
 
-      minimind</a></p>
+      skills</a></p>
 				<p>
-      🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+      Public repository for Agent Skills
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 76754</span>
-						<span>🔱 10019</span>
+						<span>⭐ 207777</span>
+						<span>🔱 24340</span>
 					</div>
-				<div class="stars-today">⭐ 11809 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/arjun988/blender-skills" target="_blank">
-    
-
-
-      
-        arjun988 /
-
-      blender-skills</a></p>
-				<p>
-      94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 7297</span>
-						<span>🔱 630</span>
-					</div>
-				<div class="stars-today">⭐ 4486 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/obsidianmd/obsidian-skills" target="_blank">
-    
-
-
-      
-        obsidianmd /
-
-      obsidian-skills</a></p>
-				<p>
-      Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 58460</span>
-						<span>🔱 4069</span>
-					</div>
-				<div class="stars-today">⭐ 6663 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/obra/superpowers" target="_blank">
-    
-
-
-      
-        obra /
-
-      superpowers</a></p>
-				<p>
-      An agentic skills framework & software development methodology that works.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 337013</span>
-						<span>🔱 30081</span>
-					</div>
-				<div class="stars-today">⭐ 24298 stars this month</div>
+				<div class="stars-today">⭐ 14288 stars this month</div>
 				</div>
 			</div>
 	
@@ -360,10 +272,120 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 23810</span>
-						<span>🔱 2784</span>
+						<span>⭐ 24054</span>
+						<span>🔱 2809</span>
 					</div>
-				<div class="stars-today">⭐ 7573 stars this month</div>
+				<div class="stars-today">⭐ 7838 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/jingyaogong/minimind" target="_blank">
+    
+
+
+      
+        jingyaogong /
+
+      minimind</a></p>
+				<p>
+      🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 76820</span>
+						<span>🔱 10026</span>
+					</div>
+				<div class="stars-today">⭐ 11869 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/obra/superpowers" target="_blank">
+    
+
+
+      
+        obra /
+
+      superpowers</a></p>
+				<p>
+      An agentic skills framework & software development methodology that works.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Shell</span>
+						<span>⭐ 337352</span>
+						<span>🔱 30117</span>
+					</div>
+				<div class="stars-today">⭐ 24211 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/tradermonty/claude-trading-skills" target="_blank">
+    
+
+
+      
+        tradermonty /
+
+      claude-trading-skills</a></p>
+				<p>
+      Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 10887</span>
+						<span>🔱 1590</span>
+					</div>
+				<div class="stars-today">⭐ 7007 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/arjun988/blender-skills" target="_blank">
+    
+
+
+      
+        arjun988 /
+
+      blender-skills</a></p>
+				<p>
+      94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 7463</span>
+						<span>🔱 644</span>
+					</div>
+				<div class="stars-today">⭐ 4691 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/obsidianmd/obsidian-skills" target="_blank">
+    
+
+
+      
+        obsidianmd /
+
+      obsidian-skills</a></p>
+				<p>
+      Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Shell</span>
+						<span>⭐ 58604</span>
+						<span>🔱 4082</span>
+					</div>
+				<div class="stars-today">⭐ 6484 stars this month</div>
 				</div>
 			</div>
 	
@@ -382,10 +404,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 71536</span>
-						<span>🔱 3467</span>
+						<span>⭐ 71618</span>
+						<span>🔱 3466</span>
 					</div>
-				<div class="stars-today">⭐ 4695 stars this month</div>
+				<div class="stars-today">⭐ 4770 stars this month</div>
 				</div>
 			</div>
 	
