@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-14T01:24:10Z
+date: 2026-12-14T16:24:40Z
 categories:
 - monthly
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 40365</span>
-						<span>🔱 14713</span>
+						<span>⭐ 41232</span>
+						<span>🔱 14990</span>
 					</div>
 				<div class="stars-today">⭐ 37476 stars this month</div>
 				</div>
@@ -52,32 +52,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 38149</span>
-						<span>🔱 3569</span>
+						<span>⭐ 38337</span>
+						<span>🔱 3577</span>
 					</div>
 				<div class="stars-today">⭐ 32751 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/google-labs-code/stitch-skills" target="_blank">
-    
-
-
-      
-        google-labs-code /
-
-      stitch-skills</a></p>
-				<p>
-      A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 17994</span>
-						<span>🔱 1820</span>
-					</div>
-				<div class="stars-today">⭐ 9345 stars this month</div>
 				</div>
 			</div>
 	
@@ -96,10 +74,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 47028</span>
-						<span>🔱 9747</span>
+						<span>⭐ 47103</span>
+						<span>🔱 9813</span>
 					</div>
 				<div class="stars-today">⭐ 6723 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/google-labs-code/stitch-skills" target="_blank">
+    
+
+
+      
+        google-labs-code /
+
+      stitch-skills</a></p>
+				<p>
+      A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 18078</span>
+						<span>🔱 1830</span>
+					</div>
+				<div class="stars-today">⭐ 9345 stars this month</div>
 				</div>
 			</div>
 	
@@ -118,8 +118,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 84140</span>
-						<span>🔱 7614</span>
+						<span>⭐ 84375</span>
+						<span>🔱 7639</span>
 					</div>
 				<div class="stars-today">⭐ 16915 stars this month</div>
 				</div>
@@ -140,54 +140,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 73254</span>
-						<span>🔱 6760</span>
+						<span>⭐ 73470</span>
+						<span>🔱 6771</span>
 					</div>
 				<div class="stars-today">⭐ 14691 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/lemomo-ai/lemo-opuscar" target="_blank">
-    
-
-
-      
-        lemomo-ai /
-
-      lemo-opuscar</a></p>
-				<p>
-      A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 29410</span>
-						<span>🔱 3907</span>
-					</div>
-				<div class="stars-today">⭐ 13772 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/backnotprop/plannotator" target="_blank">
-    
-
-
-      
-        backnotprop /
-
-      plannotator</a></p>
-				<p>
-      The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 17339</span>
-						<span>🔱 1406</span>
-					</div>
-				<div class="stars-today">⭐ 7153 stars this month</div>
 				</div>
 			</div>
 	
@@ -206,8 +162,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 99350</span>
-						<span>🔱 16797</span>
+						<span>⭐ 100271</span>
+						<span>🔱 16898</span>
 					</div>
 				<div class="stars-today">⭐ 40460 stars this month</div>
 				</div>
@@ -228,32 +184,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 16469</span>
-						<span>🔱 1262</span>
+						<span>⭐ 16666</span>
+						<span>🔱 1278</span>
 					</div>
 				<div class="stars-today">⭐ 11037 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/anthropics/skills" target="_blank">
-    
-
-
-      
-        anthropics /
-
-      skills</a></p>
-				<p>
-      Public repository for Agent Skills
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 207777</span>
-						<span>🔱 24340</span>
-					</div>
-				<div class="stars-today">⭐ 14288 stars this month</div>
 				</div>
 			</div>
 	
@@ -272,32 +206,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 24054</span>
-						<span>🔱 2809</span>
+						<span>⭐ 24612</span>
+						<span>🔱 2869</span>
 					</div>
 				<div class="stars-today">⭐ 7838 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/jingyaogong/minimind" target="_blank">
+				<p><a href="https://github.com/anthropics/skills" target="_blank">
     
 
 
       
-        jingyaogong /
+        anthropics /
 
-      minimind</a></p>
+      skills</a></p>
 				<p>
-      🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+      Public repository for Agent Skills
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 76820</span>
-						<span>🔱 10026</span>
+						<span>⭐ 207985</span>
+						<span>🔱 24361</span>
 					</div>
-				<div class="stars-today">⭐ 11869 stars this month</div>
+				<div class="stars-today">⭐ 14288 stars this month</div>
 				</div>
 			</div>
 	
@@ -316,32 +250,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 337352</span>
-						<span>🔱 30117</span>
+						<span>⭐ 337718</span>
+						<span>🔱 30159</span>
 					</div>
 				<div class="stars-today">⭐ 24211 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/tradermonty/claude-trading-skills" target="_blank">
+				<p><a href="https://github.com/jingyaogong/minimind" target="_blank">
     
 
 
       
-        tradermonty /
+        jingyaogong /
 
-      claude-trading-skills</a></p>
+      minimind</a></p>
 				<p>
-      Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.
+      🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 10887</span>
-						<span>🔱 1590</span>
+						<span>⭐ 76929</span>
+						<span>🔱 10036</span>
 					</div>
-				<div class="stars-today">⭐ 7007 stars this month</div>
+				<div class="stars-today">⭐ 11869 stars this month</div>
 				</div>
 			</div>
 	
@@ -360,32 +294,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 7463</span>
-						<span>🔱 644</span>
+						<span>⭐ 7725</span>
+						<span>🔱 665</span>
 					</div>
 				<div class="stars-today">⭐ 4691 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/obsidianmd/obsidian-skills" target="_blank">
+				<p><a href="https://github.com/stablyai/orca" target="_blank">
     
 
 
       
-        obsidianmd /
+        stablyai /
 
-      obsidian-skills</a></p>
+      orca</a></p>
 				<p>
-      Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
+      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 58604</span>
-						<span>🔱 4082</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 182371</span>
+						<span>🔱 11760</span>
 					</div>
-				<div class="stars-today">⭐ 6484 stars this month</div>
+				<div class="stars-today">⭐ 56134 stars this month</div>
 				</div>
 			</div>
 	
@@ -404,8 +338,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 71618</span>
-						<span>🔱 3466</span>
+						<span>⭐ 71694</span>
+						<span>🔱 3468</span>
 					</div>
 				<div class="stars-today">⭐ 4770 stars this month</div>
 				</div>

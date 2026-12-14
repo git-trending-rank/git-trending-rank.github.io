@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年第51周
-date: 2026-12-14T01:24:09Z
+date: 2026-12-14T16:24:40Z
 categories:
 - weekly
 keywords:
@@ -30,54 +30,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 19036</span>
-						<span>🔱 1607</span>
+						<span>⭐ 19443</span>
+						<span>🔱 1631</span>
 					</div>
 				<div class="stars-today">⭐ 8800 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/RinDig/icm-architect" target="_blank">
-    
-
-
-      
-        RinDig /
-
-      icm-architect</a></p>
-				<p>
-      Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 12011</span>
-						<span>🔱 1029</span>
-					</div>
-				<div class="stars-today">⭐ 5251 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/langbot-app/LangBot" target="_blank">
-    
-
-
-      
-        langbot-app /
-
-      LangBot</a></p>
-				<p>
-      AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 24422</span>
-						<span>🔱 2547</span>
-					</div>
-				<div class="stars-today">⭐ 4981 stars this week</div>
 				</div>
 			</div>
 	
@@ -96,32 +52,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 39099</span>
-						<span>🔱 2785</span>
+						<span>⭐ 40068</span>
+						<span>🔱 2821</span>
 					</div>
 				<div class="stars-today">⭐ 3596 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/jesdga95/basalt" target="_blank">
+				<p><a href="https://github.com/langbot-app/LangBot" target="_blank">
     
 
 
       
-        jesdga95 /
+        langbot-app /
 
-      basalt</a></p>
+      LangBot</a></p>
 				<p>
-      Local inference engine optimized for NVIDIA Blackwell
+      AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 C++</span>
-						<span>⭐ 6803</span>
-						<span>🔱 1146</span>
+						<span>🔠 Python</span>
+						<span>⭐ 24706</span>
+						<span>🔱 2567</span>
 					</div>
-				<div class="stars-today">⭐ 3397 stars this week</div>
+				<div class="stars-today">⭐ 4981 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/RinDig/icm-architect" target="_blank">
+    
+
+
+      
+        RinDig /
+
+      icm-architect</a></p>
+				<p>
+      Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 12252</span>
+						<span>🔱 1051</span>
+					</div>
+				<div class="stars-today">⭐ 5251 stars this week</div>
 				</div>
 			</div>
 	
@@ -140,54 +118,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 11933</span>
-						<span>🔱 2099</span>
+						<span>⭐ 13355</span>
+						<span>🔱 2386</span>
 					</div>
 				<div class="stars-today">⭐ 3924 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/thesysdev/openui" target="_blank">
+				<p><a href="https://github.com/jesdga95/basalt" target="_blank">
     
 
 
       
-        thesysdev /
+        jesdga95 /
 
-      openui</a></p>
+      basalt</a></p>
 				<p>
-      The Open Standard for Generative UI
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 23413</span>
-						<span>🔱 1644</span>
-					</div>
-				<div class="stars-today">⭐ 4643 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/Niko1221/Strata" target="_blank">
-    
-
-
-      
-        Niko1221 /
-
-      Strata</a></p>
-				<p>
-      Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+      Local inference engine optimized for NVIDIA Blackwell
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 62616</span>
-						<span>🔱 7054</span>
+						<span>⭐ 7029</span>
+						<span>🔱 1173</span>
 					</div>
-				<div class="stars-today">⭐ 9653 stars this week</div>
+				<div class="stars-today">⭐ 3397 stars this week</div>
 				</div>
 			</div>
 	
@@ -206,8 +162,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 94186</span>
-						<span>🔱 14957</span>
+						<span>⭐ 94698</span>
+						<span>🔱 15017</span>
 					</div>
 				<div class="stars-today">⭐ 2340 stars this week</div>
 				</div>
@@ -228,30 +184,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 179792</span>
-						<span>🔱 11600</span>
+						<span>⭐ 182371</span>
+						<span>🔱 11760</span>
 					</div>
 				<div class="stars-today">⭐ 19830 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/andrewyng/openworker" target="_blank">
+				<p><a href="https://github.com/Niko1221/Strata" target="_blank">
     
 
 
       
-        andrewyng /
+        Niko1221 /
 
-      openworker</a></p>
-				<p></p>
+      Strata</a></p>
+				<p>
+      Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
+    </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 23472</span>
-						<span>🔱 3385</span>
+						<span>🔠 C++</span>
+						<span>⭐ 63284</span>
+						<span>🔱 7098</span>
 					</div>
-				<div class="stars-today">⭐ 2385 stars this week</div>
+				<div class="stars-today">⭐ 9653 stars this week</div>
 				</div>
 			</div>
 	
@@ -270,32 +228,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 8598</span>
-						<span>🔱 1176</span>
+						<span>⭐ 8957</span>
+						<span>🔱 1210</span>
 					</div>
 				<div class="stars-today">⭐ 3362 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/Infisical/infisical" target="_blank">
+				<p><a href="https://github.com/thesysdev/openui" target="_blank">
     
 
 
       
-        Infisical /
+        thesysdev /
 
-      infisical</a></p>
+      openui</a></p>
 				<p>
-      Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+      The Open Standard for Generative UI
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 34019</span>
-						<span>🔱 2819</span>
+						<span>⭐ 23626</span>
+						<span>🔱 1644</span>
 					</div>
-				<div class="stars-today">⭐ 1735 stars this week</div>
+				<div class="stars-today">⭐ 4643 stars this week</div>
 				</div>
 			</div>
 	
@@ -314,54 +272,30 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 83857</span>
-						<span>🔱 7935</span>
+						<span>⭐ 83982</span>
+						<span>🔱 7939</span>
 					</div>
 				<div class="stars-today">⭐ 2418 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/jackwener/OpenCLI" target="_blank">
+				<p><a href="https://github.com/andrewyng/openworker" target="_blank">
     
 
 
       
-        jackwener /
+        andrewyng /
 
-      OpenCLI</a></p>
-				<p>
-      Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
-    </p>
+      openworker</a></p>
+				<p></p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 33337</span>
-						<span>🔱 3271</span>
+						<span>🔠 Python</span>
+						<span>⭐ 23545</span>
+						<span>🔱 3392</span>
 					</div>
-				<div class="stars-today">⭐ 1483 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">
-    
-
-
-      
-        VoltAgent /
-
-      awesome-design-md</a></p>
-				<p>
-      A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 </span>
-						<span>⭐ 140154</span>
-						<span>🔱 15209</span>
-					</div>
-				<div class="stars-today">⭐ 4664 stars this week</div>
+				<div class="stars-today">⭐ 2385 stars this week</div>
 				</div>
 			</div>
 	
@@ -380,32 +314,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 72575</span>
-						<span>🔱 9096</span>
+						<span>⭐ 73113</span>
+						<span>🔱 9155</span>
 					</div>
 				<div class="stars-today">⭐ 7709 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/jundot/omlx" target="_blank">
+				<p><a href="https://github.com/forcedotcom/sf-skills" target="_blank">
     
 
 
       
-        jundot /
+        forcedotcom /
 
-      omlx</a></p>
+      sf-skills</a></p>
 				<p>
-      LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+      Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 25672</span>
-						<span>🔱 2517</span>
+						<span>⭐ 1624</span>
+						<span>🔱 570</span>
 					</div>
-				<div class="stars-today">⭐ 1041 stars this week</div>
+				<div class="stars-today">⭐ 404 stars this week</div>
 				</div>
 			</div>
 	
@@ -424,10 +358,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 109676</span>
-						<span>🔱 7571</span>
+						<span>⭐ 110138</span>
+						<span>🔱 7610</span>
 					</div>
 				<div class="stars-today">⭐ 5253 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/ethanplusai/sellbird" target="_blank">
+    
+
+
+      
+        ethanplusai /
+
+      sellbird</a></p>
+				<p>
+      Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 11159</span>
+						<span>🔱 2222</span>
+					</div>
+				<div class="stars-today">⭐ 2271 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/xtool-org/xtool" target="_blank">
+    
+
+
+      
+        xtool-org /
+
+      xtool</a></p>
+				<p>
+      Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Swift</span>
+						<span>⭐ 18158</span>
+						<span>🔱 1263</span>
+					</div>
+				<div class="stars-today">⭐ 1582 stars this week</div>
 				</div>
 			</div>
 	
