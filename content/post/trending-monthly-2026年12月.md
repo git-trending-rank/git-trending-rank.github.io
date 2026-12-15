@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-14T16:24:40Z
+date: 2026-12-15T13:29:04Z
 categories:
 - monthly
 keywords:
@@ -30,10 +30,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 41232</span>
-						<span>🔱 14990</span>
+						<span>⭐ 42299</span>
+						<span>🔱 15228</span>
 					</div>
-				<div class="stars-today">⭐ 37476 stars this month</div>
+				<div class="stars-today">⭐ 38397 stars this month</div>
 				</div>
 			</div>
 	
@@ -52,10 +52,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 38337</span>
-						<span>🔱 3577</span>
+						<span>⭐ 38551</span>
+						<span>🔱 3597</span>
 					</div>
-				<div class="stars-today">⭐ 32751 stars this month</div>
+				<div class="stars-today">⭐ 32907 stars this month</div>
 				</div>
 			</div>
 	
@@ -74,10 +74,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 47103</span>
-						<span>🔱 9813</span>
+						<span>⭐ 47222</span>
+						<span>🔱 9877</span>
 					</div>
-				<div class="stars-today">⭐ 6723 stars this month</div>
+				<div class="stars-today">⭐ 6743 stars this month</div>
 				</div>
 			</div>
 	
@@ -96,10 +96,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 18078</span>
-						<span>🔱 1830</span>
+						<span>⭐ 18158</span>
+						<span>🔱 1816</span>
 					</div>
-				<div class="stars-today">⭐ 9345 stars this month</div>
+				<div class="stars-today">⭐ 9400 stars this month</div>
 				</div>
 			</div>
 	
@@ -118,10 +118,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 84375</span>
-						<span>🔱 7639</span>
+						<span>⭐ 84645</span>
+						<span>🔱 7675</span>
 					</div>
-				<div class="stars-today">⭐ 16915 stars this month</div>
+				<div class="stars-today">⭐ 17116 stars this month</div>
 				</div>
 			</div>
 	
@@ -140,10 +140,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 73470</span>
-						<span>🔱 6771</span>
+						<span>⭐ 73758</span>
+						<span>🔱 6793</span>
 					</div>
-				<div class="stars-today">⭐ 14691 stars this month</div>
+				<div class="stars-today">⭐ 15006 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/EL4CTEO/blender-skills" target="_blank">
+    
+
+
+      
+        EL4CTEO /
+
+      blender-skills</a></p>
+				<p>
+      Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 6234</span>
+						<span>🔱 573</span>
+					</div>
+				<div class="stars-today">⭐ 4891 stars this month</div>
 				</div>
 			</div>
 	
@@ -162,32 +184,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 100271</span>
-						<span>🔱 16898</span>
+						<span>⭐ 101334</span>
+						<span>🔱 17056</span>
 					</div>
-				<div class="stars-today">⭐ 40460 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/kajisho5/ffmpeg-skill" target="_blank">
-    
-
-
-      
-        kajisho5 /
-
-      ffmpeg-skill</a></p>
-				<p>
-      Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 16666</span>
-						<span>🔱 1278</span>
-					</div>
-				<div class="stars-today">⭐ 11037 stars this month</div>
+				<div class="stars-today">⭐ 40791 stars this month</div>
 				</div>
 			</div>
 	
@@ -206,54 +206,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 24612</span>
-						<span>🔱 2869</span>
+						<span>⭐ 25158</span>
+						<span>🔱 2913</span>
 					</div>
-				<div class="stars-today">⭐ 7838 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/anthropics/skills" target="_blank">
-    
-
-
-      
-        anthropics /
-
-      skills</a></p>
-				<p>
-      Public repository for Agent Skills
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 207985</span>
-						<span>🔱 24361</span>
-					</div>
-				<div class="stars-today">⭐ 14288 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/obra/superpowers" target="_blank">
-    
-
-
-      
-        obra /
-
-      superpowers</a></p>
-				<p>
-      An agentic skills framework & software development methodology that works.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 337718</span>
-						<span>🔱 30159</span>
-					</div>
-				<div class="stars-today">⭐ 24211 stars this month</div>
+				<div class="stars-today">⭐ 8361 stars this month</div>
 				</div>
 			</div>
 	
@@ -272,32 +228,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 76929</span>
-						<span>🔱 10036</span>
+						<span>⭐ 77047</span>
+						<span>🔱 10049</span>
 					</div>
-				<div class="stars-today">⭐ 11869 stars this month</div>
+				<div class="stars-today">⭐ 11989 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/arjun988/blender-skills" target="_blank">
+				<p><a href="https://github.com/anthropics/skills" target="_blank">
     
 
 
       
-        arjun988 /
+        anthropics /
 
-      blender-skills</a></p>
+      skills</a></p>
 				<p>
-      94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
+      Public repository for Agent Skills
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 7725</span>
-						<span>🔱 665</span>
+						<span>🔠 Python</span>
+						<span>⭐ 208289</span>
+						<span>🔱 24398</span>
 					</div>
-				<div class="stars-today">⭐ 4691 stars this month</div>
+				<div class="stars-today">⭐ 14166 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/kajisho5/ffmpeg-skill" target="_blank">
+    
+
+
+      
+        kajisho5 /
+
+      ffmpeg-skill</a></p>
+				<p>
+      Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 16885</span>
+						<span>🔱 1289</span>
+					</div>
+				<div class="stars-today">⭐ 11181 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/obra/superpowers" target="_blank">
+    
+
+
+      
+        obra /
+
+      superpowers</a></p>
+				<p>
+      An agentic skills framework & software development methodology that works.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Shell</span>
+						<span>⭐ 338186</span>
+						<span>🔱 30194</span>
+					</div>
+				<div class="stars-today">⭐ 24353 stars this month</div>
 				</div>
 			</div>
 	
@@ -316,10 +316,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 182371</span>
-						<span>🔱 11760</span>
+						<span>⭐ 184967</span>
+						<span>🔱 11892</span>
 					</div>
-				<div class="stars-today">⭐ 56134 stars this month</div>
+				<div class="stars-today">⭐ 58260 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">
+    
+
+
+      
+        VoltAgent /
+
+      awesome-design-md</a></p>
+				<p>
+      A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 </span>
+						<span>⭐ 140753</span>
+						<span>🔱 15254</span>
+					</div>
+				<div class="stars-today">⭐ 13525 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/arjun988/blender-skills" target="_blank">
+    
+
+
+      
+        arjun988 /
+
+      blender-skills</a></p>
+				<p>
+      94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 7990</span>
+						<span>🔱 674</span>
+					</div>
+				<div class="stars-today">⭐ 4896 stars this month</div>
 				</div>
 			</div>
 	
@@ -338,10 +382,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 71694</span>
-						<span>🔱 3468</span>
+						<span>⭐ 71793</span>
+						<span>🔱 3469</span>
 					</div>
-				<div class="stars-today">⭐ 4770 stars this month</div>
+				<div class="stars-today">⭐ 4881 stars this month</div>
 				</div>
 			</div>
 	
