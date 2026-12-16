@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年第51周
-date: 2026-12-16T06:48:32Z
+date: 2026-12-16T18:27:16Z
 categories:
 - weekly
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 41391</span>
-						<span>🔱 2737</span>
+						<span>⭐ 41698</span>
+						<span>🔱 2771</span>
 					</div>
 				<div class="stars-today">⭐ 5826 stars this week</div>
 				</div>
@@ -52,32 +52,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 16678</span>
-						<span>🔱 2947</span>
+						<span>⭐ 17568</span>
+						<span>🔱 3104</span>
 					</div>
 				<div class="stars-today">⭐ 5745 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/magnitudedev/magnitude" target="_blank">
+				<p><a href="https://github.com/twobirdsfly/Hentai-Park" target="_blank">
     
 
 
       
-        magnitudedev /
+        twobirdsfly /
 
-      magnitude</a></p>
+      Hentai-Park</a></p>
 				<p>
-      Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+      跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 20709</span>
-						<span>🔱 1717</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 18521</span>
+						<span>🔱 2167</span>
 					</div>
-				<div class="stars-today">⭐ 7804 stars this week</div>
+				<div class="stars-today">⭐ 11968 stars this week</div>
 				</div>
 			</div>
 	
@@ -96,10 +96,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 25131</span>
-						<span>🔱 2358</span>
+						<span>⭐ 25260</span>
+						<span>🔱 2374</span>
 					</div>
 				<div class="stars-today">⭐ 5036 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/MiniMax-AI/minimax-code" target="_blank">
+    
+
+
+      
+        MiniMax-AI /
+
+      minimax-code</a></p>
+				<p>
+      MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 3668</span>
+						<span>🔱 442</span>
+					</div>
+				<div class="stars-today">⭐ 1218 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/magnitudedev/magnitude" target="_blank">
+    
+
+
+      
+        magnitudedev /
+
+      magnitude</a></p>
+				<p>
+      Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 21054</span>
+						<span>🔱 1737</span>
+					</div>
+				<div class="stars-today">⭐ 7804 stars this week</div>
 				</div>
 			</div>
 	
@@ -118,8 +162,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 95070</span>
-						<span>🔱 14778</span>
+						<span>⭐ 95176</span>
+						<span>🔱 14790</span>
 					</div>
 				<div class="stars-today">⭐ 3337 stars this week</div>
 				</div>
@@ -140,54 +184,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 9436</span>
-						<span>🔱 1208</span>
+						<span>⭐ 9583</span>
+						<span>🔱 1228</span>
 					</div>
 				<div class="stars-today">⭐ 3996 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/RinDig/icm-architect" target="_blank">
-    
-
-
-      
-        RinDig /
-
-      icm-architect</a></p>
-				<p>
-      Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 12831</span>
-						<span>🔱 1082</span>
-					</div>
-				<div class="stars-today">⭐ 3050 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/stablyai/orca" target="_blank">
-    
-
-
-      
-        stablyai /
-
-      orca</a></p>
-				<p>
-      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 186939</span>
-						<span>🔱 12038</span>
-					</div>
-				<div class="stars-today">⭐ 19879 stars this week</div>
 				</div>
 			</div>
 	
@@ -206,54 +206,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 7483</span>
-						<span>🔱 1235</span>
+						<span>⭐ 7656</span>
+						<span>🔱 1261</span>
 					</div>
 				<div class="stars-today">⭐ 2937 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/hindsightai/hindsight" target="_blank">
+				<p><a href="https://github.com/KKKKhazix/khazix-skills" target="_blank">
     
 
 
       
-        hindsightai /
+        KKKKhazix /
 
-      hindsight</a></p>
+      khazix-skills</a></p>
 				<p>
-      Hindsight: Agent Memory That Learns
+      数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 73797</span>
-						<span>🔱 9147</span>
+						<span>⭐ 23949</span>
+						<span>🔱 2492</span>
 					</div>
-				<div class="stars-today">⭐ 8856 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/unslothai/unsloth" target="_blank">
-    
-
-
-      
-        unslothai /
-
-      unsloth</a></p>
-				<p>
-      Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 84266</span>
-						<span>🔱 7948</span>
-					</div>
-				<div class="stars-today">⭐ 1846 stars this week</div>
+				<div class="stars-today">⭐ 1038 stars this week</div>
 				</div>
 			</div>
 	
@@ -272,8 +250,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 1682</span>
-						<span>🔱 474</span>
+						<span>⭐ 1709</span>
+						<span>🔱 477</span>
 					</div>
 				<div class="stars-today">⭐ 446 stars this week</div>
 				</div>
@@ -294,32 +272,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 273196</span>
-						<span>🔱 62600</span>
+						<span>⭐ 273470</span>
+						<span>🔱 62682</span>
 					</div>
 				<div class="stars-today">⭐ 3788 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/flectar/mail" target="_blank">
+				<p><a href="https://github.com/stablyai/orca" target="_blank">
     
 
 
       
-        flectar /
+        stablyai /
 
-      mail</a></p>
+      orca</a></p>
 				<p>
-      Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
+      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 4871</span>
-						<span>🔱 333</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 188420</span>
+						<span>🔱 12158</span>
 					</div>
-				<div class="stars-today">⭐ 1251 stars this week</div>
+				<div class="stars-today">⭐ 19879 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/hindsightai/hindsight" target="_blank">
+    
+
+
+      
+        hindsightai /
+
+      hindsight</a></p>
+				<p>
+      Hindsight: Agent Memory That Learns
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 73987</span>
+						<span>🔱 9164</span>
+					</div>
+				<div class="stars-today">⭐ 8856 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/RinDig/icm-architect" target="_blank">
+    
+
+
+      
+        RinDig /
+
+      icm-architect</a></p>
+				<p>
+      Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 12954</span>
+						<span>🔱 1094</span>
+					</div>
+				<div class="stars-today">⭐ 3050 stars this week</div>
 				</div>
 			</div>
 	
@@ -338,54 +360,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 214126</span>
-						<span>🔱 12715</span>
+						<span>⭐ 214550</span>
+						<span>🔱 12750</span>
 					</div>
 				<div class="stars-today">⭐ 6805 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/Niko1221/Strata" target="_blank">
+				<p><a href="https://github.com/openai/plugins" target="_blank">
     
 
 
       
-        Niko1221 /
+        openai /
 
-      Strata</a></p>
+      plugins</a></p>
 				<p>
-      Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 C++</span>
-						<span>⭐ 64433</span>
-						<span>🔱 7200</span>
-					</div>
-				<div class="stars-today">⭐ 6857 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/tt-a1i/archify" target="_blank">
-    
-
-
-      
-        tt-a1i /
-
-      archify</a></p>
-				<p>
-      Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
+      OpenAI Plugins
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 111119</span>
-						<span>🔱 7629</span>
+						<span>⭐ 9860</span>
+						<span>🔱 1247</span>
 					</div>
-				<div class="stars-today">⭐ 4680 stars this week</div>
+				<div class="stars-today">⭐ 876 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/ArnasDon/wacrm" target="_blank">
+    
+
+
+      
+        ArnasDon /
+
+      wacrm</a></p>
+				<p>
+      Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 4902</span>
+						<span>🔱 8065</span>
+					</div>
+				<div class="stars-today">⭐ 923 stars this week</div>
 				</div>
 			</div>
 	

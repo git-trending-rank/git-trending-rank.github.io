@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-16T06:48:34Z
+date: 2026-12-16T18:27:17Z
 categories:
 - monthly
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 43175</span>
-						<span>🔱 15527</span>
+						<span>⭐ 43792</span>
+						<span>🔱 15768</span>
 					</div>
 				<div class="stars-today">⭐ 39085 stars this month</div>
 				</div>
@@ -52,54 +52,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 38788</span>
-						<span>🔱 3616</span>
+						<span>⭐ 38925</span>
+						<span>🔱 3631</span>
 					</div>
 				<div class="stars-today">⭐ 33071 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/p-e-w/heretic" target="_blank">
-    
-
-
-      
-        p-e-w /
-
-      heretic</a></p>
-				<p>
-      Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 47322</span>
-						<span>🔱 9939</span>
-					</div>
-				<div class="stars-today">⭐ 6804 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/google-labs-code/stitch-skills" target="_blank">
-    
-
-
-      
-        google-labs-code /
-
-      stitch-skills</a></p>
-				<p>
-      A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 18226</span>
-						<span>🔱 1821</span>
-					</div>
-				<div class="stars-today">⭐ 9279 stars this month</div>
 				</div>
 			</div>
 	
@@ -118,10 +74,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 84861</span>
-						<span>🔱 7697</span>
+						<span>⭐ 85025</span>
+						<span>🔱 7715</span>
 					</div>
 				<div class="stars-today">⭐ 17325 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/google-labs-code/stitch-skills" target="_blank">
+    
+
+
+      
+        google-labs-code /
+
+      stitch-skills</a></p>
+				<p>
+      A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 18262</span>
+						<span>🔱 1823</span>
+					</div>
+				<div class="stars-today">⭐ 9279 stars this month</div>
 				</div>
 			</div>
 	
@@ -140,32 +118,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 73975</span>
-						<span>🔱 6813</span>
+						<span>⭐ 74105</span>
+						<span>🔱 6824</span>
 					</div>
 				<div class="stars-today">⭐ 15288 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/EL4CTEO/blender-skills" target="_blank">
+				<p><a href="https://github.com/p-e-w/heretic" target="_blank">
     
 
 
       
-        EL4CTEO /
+        p-e-w /
 
-      blender-skills</a></p>
+      heretic</a></p>
 				<p>
-      Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+      Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 6398</span>
-						<span>🔱 578</span>
+						<span>⭐ 47380</span>
+						<span>🔱 9980</span>
 					</div>
-				<div class="stars-today">⭐ 5051 stars this month</div>
+				<div class="stars-today">⭐ 6804 stars this month</div>
 				</div>
 			</div>
 	
@@ -184,8 +162,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 102138</span>
-						<span>🔱 17179</span>
+						<span>⭐ 102733</span>
+						<span>🔱 17260</span>
 					</div>
 				<div class="stars-today">⭐ 41116 stars this month</div>
 				</div>
@@ -206,10 +184,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 25411</span>
-						<span>🔱 2947</span>
+						<span>⭐ 25597</span>
+						<span>🔱 2971</span>
 					</div>
 				<div class="stars-today">⭐ 8931 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/Tencent/LoopForge" target="_blank">
+    
+
+
+      
+        Tencent /
+
+      LoopForge</a></p>
+				<p>
+      Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Go</span>
+						<span>⭐ 6757</span>
+						<span>🔱 966</span>
+					</div>
+				<div class="stars-today">⭐ 6191 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/stablyai/orca" target="_blank">
+    
+
+
+      
+        stablyai /
+
+      orca</a></p>
+				<p>
+      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 188419</span>
+						<span>🔱 12158</span>
+					</div>
+				<div class="stars-today">⭐ 60391 stars this month</div>
 				</div>
 			</div>
 	
@@ -228,8 +250,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 77135</span>
-						<span>🔱 10057</span>
+						<span>⭐ 77209</span>
+						<span>🔱 10068</span>
 					</div>
 				<div class="stars-today">⭐ 12099 stars this month</div>
 				</div>
@@ -250,32 +272,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 208514</span>
-						<span>🔱 24419</span>
+						<span>⭐ 208679</span>
+						<span>🔱 24436</span>
 					</div>
 				<div class="stars-today">⭐ 13920 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/kajisho5/ffmpeg-skill" target="_blank">
-    
-
-
-      
-        kajisho5 /
-
-      ffmpeg-skill</a></p>
-				<p>
-      Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 17069</span>
-						<span>🔱 1297</span>
-					</div>
-				<div class="stars-today">⭐ 11193 stars this month</div>
 				</div>
 			</div>
 	
@@ -294,76 +294,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 338732</span>
-						<span>🔱 30213</span>
+						<span>⭐ 339102</span>
+						<span>🔱 30253</span>
 					</div>
 				<div class="stars-today">⭐ 24466 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/stablyai/orca" target="_blank">
+				<p><a href="https://github.com/kajisho5/ffmpeg-skill" target="_blank">
     
 
 
       
-        stablyai /
+        kajisho5 /
 
-      orca</a></p>
+      ffmpeg-skill</a></p>
 				<p>
-      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+      Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 186940</span>
-						<span>🔱 12038</span>
+						<span>🔠 Python</span>
+						<span>⭐ 17179</span>
+						<span>🔱 1305</span>
 					</div>
-				<div class="stars-today">⭐ 60391 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">
-    
-
-
-      
-        VoltAgent /
-
-      awesome-design-md</a></p>
-				<p>
-      A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 </span>
-						<span>⭐ 141140</span>
-						<span>🔱 15281</span>
-					</div>
-				<div class="stars-today">⭐ 13667 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/arjun988/blender-skills" target="_blank">
-    
-
-
-      
-        arjun988 /
-
-      blender-skills</a></p>
-				<p>
-      94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 8205</span>
-						<span>🔱 686</span>
-					</div>
-				<div class="stars-today">⭐ 4544 stars this month</div>
+				<div class="stars-today">⭐ 11193 stars this month</div>
 				</div>
 			</div>
 	
@@ -382,10 +338,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 71904</span>
-						<span>🔱 3470</span>
+						<span>⭐ 71956</span>
+						<span>🔱 3478</span>
 					</div>
 				<div class="stars-today">⭐ 4997 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">
+    
+
+
+      
+        VoltAgent /
+
+      awesome-design-md</a></p>
+				<p>
+      A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 </span>
+						<span>⭐ 141412</span>
+						<span>🔱 15303</span>
+					</div>
+				<div class="stars-today">⭐ 13667 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/MengTo/Skills" target="_blank">
+    
+
+
+      
+        MengTo /
+
+      Skills</a></p>
+				<p>
+      Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 HTML</span>
+						<span>⭐ 10601</span>
+						<span>🔱 1188</span>
+					</div>
+				<div class="stars-today">⭐ 2974 stars this month</div>
 				</div>
 			</div>
 	
