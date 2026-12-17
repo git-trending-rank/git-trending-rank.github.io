@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026-12-17
-date: 2026-12-17T14:39:53Z
+date: 2026-12-17T20:02:25Z
 categories:
 - daily
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 10839</span>
-						<span>🔱 1317</span>
+						<span>⭐ 11089</span>
+						<span>🔱 1327</span>
 					</div>
 				<div class="stars-today">⭐ 1238 stars today</div>
 				</div>
@@ -52,8 +52,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 350431</span>
-						<span>🔱 29719</span>
+						<span>⭐ 350692</span>
+						<span>🔱 29733</span>
 					</div>
 				<div class="stars-today">⭐ 1341 stars today</div>
 				</div>
@@ -74,8 +74,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 72065</span>
-						<span>🔱 7079</span>
+						<span>⭐ 72329</span>
+						<span>🔱 7094</span>
 					</div>
 				<div class="stars-today">⭐ 1270 stars today</div>
 				</div>
@@ -96,8 +96,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 5736</span>
-						<span>🔱 630</span>
+						<span>⭐ 5868</span>
+						<span>🔱 637</span>
 					</div>
 				<div class="stars-today">⭐ 242 stars today</div>
 				</div>
@@ -118,8 +118,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 2936</span>
-						<span>🔱 313</span>
+						<span>⭐ 3013</span>
+						<span>🔱 321</span>
 					</div>
 				<div class="stars-today">⭐ 669 stars today</div>
 				</div>
@@ -140,8 +140,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 40873</span>
-						<span>🔱 2246</span>
+						<span>⭐ 40926</span>
+						<span>🔱 2249</span>
 					</div>
 				<div class="stars-today">⭐ 388 stars today</div>
 				</div>
@@ -162,8 +162,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 65033</span>
-						<span>🔱 11560</span>
+						<span>⭐ 65206</span>
+						<span>🔱 11570</span>
 					</div>
 				<div class="stars-today">⭐ 264 stars today</div>
 				</div>
@@ -184,8 +184,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 40700</span>
-						<span>🔱 1077</span>
+						<span>⭐ 40765</span>
+						<span>🔱 1078</span>
 					</div>
 				<div class="stars-today">⭐ 366 stars today</div>
 				</div>
@@ -201,13 +201,13 @@ keywords:
 
       passenger</a></p>
 				<p>
-      An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
+      A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C#</span>
-						<span>⭐ 2074</span>
-						<span>🔱 147</span>
+						<span>⭐ 2128</span>
+						<span>🔱 150</span>
 					</div>
 				<div class="stars-today">⭐ 388 stars today</div>
 				</div>
@@ -228,8 +228,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 18719</span>
-						<span>🔱 3199</span>
+						<span>⭐ 18996</span>
+						<span>🔱 3230</span>
 					</div>
 				<div class="stars-today">⭐ 1432 stars today</div>
 				</div>
@@ -250,8 +250,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 339543</span>
-						<span>🔱 30234</span>
+						<span>⭐ 339694</span>
+						<span>🔱 30251</span>
 					</div>
 				<div class="stars-today">⭐ 576 stars today</div>
 				</div>
