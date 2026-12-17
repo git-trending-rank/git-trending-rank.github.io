@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-17T07:49:06Z
+date: 2026-12-17T14:39:54Z
 categories:
 - monthly
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 44371</span>
-						<span>🔱 15932</span>
+						<span>⭐ 44699</span>
+						<span>🔱 16072</span>
 					</div>
 				<div class="stars-today">⭐ 39545 stars this month</div>
 				</div>
@@ -52,8 +52,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 39062</span>
-						<span>🔱 3622</span>
+						<span>⭐ 39133</span>
+						<span>🔱 3624</span>
 					</div>
 				<div class="stars-today">⭐ 32234 stars this month</div>
 				</div>
@@ -74,32 +74,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 85187</span>
-						<span>🔱 7704</span>
+						<span>⭐ 85283</span>
+						<span>🔱 7711</span>
 					</div>
 				<div class="stars-today">⭐ 17534 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/google-labs-code/stitch-skills" target="_blank">
-    
-
-
-      
-        google-labs-code /
-
-      stitch-skills</a></p>
-				<p>
-      A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 18297</span>
-						<span>🔱 1802</span>
-					</div>
-				<div class="stars-today">⭐ 8828 stars this month</div>
 				</div>
 			</div>
 	
@@ -118,32 +96,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 74233</span>
-						<span>🔱 6814</span>
+						<span>⭐ 74312</span>
+						<span>🔱 6821</span>
 					</div>
 				<div class="stars-today">⭐ 15566 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/p-e-w/heretic" target="_blank">
+				<p><a href="https://github.com/google-labs-code/stitch-skills" target="_blank">
     
 
 
       
-        p-e-w /
+        google-labs-code /
 
-      heretic</a></p>
+      stitch-skills</a></p>
 				<p>
-      Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
+      A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 47443</span>
-						<span>🔱 10016</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 18323</span>
+						<span>🔱 1804</span>
 					</div>
-				<div class="stars-today">⭐ 6845 stars this month</div>
+				<div class="stars-today">⭐ 8828 stars this month</div>
 				</div>
 			</div>
 	
@@ -162,8 +140,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 103234</span>
-						<span>🔱 17333</span>
+						<span>⭐ 103581</span>
+						<span>🔱 17380</span>
 					</div>
 				<div class="stars-today">⭐ 41063 stars this month</div>
 				</div>
@@ -184,32 +162,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 25773</span>
-						<span>🔱 2947</span>
+						<span>⭐ 25872</span>
+						<span>🔱 2953</span>
 					</div>
 				<div class="stars-today">⭐ 9125 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/Tencent/LoopForge" target="_blank">
+				<p><a href="https://github.com/p-e-w/heretic" target="_blank">
     
 
 
       
-        Tencent /
+        p-e-w /
 
-      LoopForge</a></p>
+      heretic</a></p>
 				<p>
-      Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
+      Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 6819</span>
-						<span>🔱 974</span>
+						<span>🔠 Python</span>
+						<span>⭐ 47473</span>
+						<span>🔱 10037</span>
 					</div>
-				<div class="stars-today">⭐ 5349 stars this month</div>
+				<div class="stars-today">⭐ 6845 stars this month</div>
 				</div>
 			</div>
 	
@@ -228,32 +206,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 190074</span>
-						<span>🔱 12258</span>
+						<span>⭐ 191159</span>
+						<span>🔱 12330</span>
 					</div>
 				<div class="stars-today">⭐ 62548 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/jingyaogong/minimind" target="_blank">
+				<p><a href="https://github.com/openai/plugins" target="_blank">
     
 
 
       
-        jingyaogong /
+        openai /
 
-      minimind</a></p>
+      plugins</a></p>
 				<p>
-      🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+      OpenAI Plugins
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 77262</span>
-						<span>🔱 10053</span>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 10839</span>
+						<span>🔱 1317</span>
 					</div>
-				<div class="stars-today">⭐ 12011 stars this month</div>
+				<div class="stars-today">⭐ 1737 stars this month</div>
 				</div>
 			</div>
 	
@@ -272,10 +250,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 208851</span>
-						<span>🔱 24450</span>
+						<span>⭐ 208949</span>
+						<span>🔱 24466</span>
 					</div>
 				<div class="stars-today">⭐ 13539 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/jingyaogong/minimind" target="_blank">
+    
+
+
+      
+        jingyaogong /
+
+      minimind</a></p>
+				<p>
+      🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 77306</span>
+						<span>🔱 10059</span>
+					</div>
+				<div class="stars-today">⭐ 12011 stars this month</div>
 				</div>
 			</div>
 	
@@ -294,54 +294,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 339351</span>
-						<span>🔱 30222</span>
+						<span>⭐ 339543</span>
+						<span>🔱 30234</span>
 					</div>
 				<div class="stars-today">⭐ 24808 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/kajisho5/ffmpeg-skill" target="_blank">
-    
-
-
-      
-        kajisho5 /
-
-      ffmpeg-skill</a></p>
-				<p>
-      Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 17319</span>
-						<span>🔱 1318</span>
-					</div>
-				<div class="stars-today">⭐ 11066 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/LadybirdBrowser/ladybird" target="_blank">
-    
-
-
-      
-        LadybirdBrowser /
-
-      ladybird</a></p>
-				<p>
-      Truly independent web browser
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 72010</span>
-						<span>🔱 3483</span>
-					</div>
-				<div class="stars-today">⭐ 5135 stars this month</div>
 				</div>
 			</div>
 	
@@ -360,32 +316,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 </span>
-						<span>⭐ 141703</span>
-						<span>🔱 15320</span>
+						<span>⭐ 141843</span>
+						<span>🔱 15337</span>
 					</div>
 				<div class="stars-today">⭐ 14076 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/MengTo/Skills" target="_blank">
+				<p><a href="https://github.com/mksglu/context-mode" target="_blank">
     
 
 
       
-        MengTo /
+        mksglu /
 
-      Skills</a></p>
+      context-mode</a></p>
 				<p>
-      Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents
+      Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 HTML</span>
-						<span>⭐ 10722</span>
-						<span>🔱 1197</span>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 42014</span>
+						<span>🔱 2769</span>
 					</div>
-				<div class="stars-today">⭐ 2955 stars this month</div>
+				<div class="stars-today">⭐ 7719 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/LadybirdBrowser/ladybird" target="_blank">
+    
+
+
+      
+        LadybirdBrowser /
+
+      ladybird</a></p>
+				<p>
+      Truly independent web browser
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 72047</span>
+						<span>🔱 3486</span>
+					</div>
+				<div class="stars-today">⭐ 5135 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/kajisho5/ffmpeg-skill" target="_blank">
+    
+
+
+      
+        kajisho5 /
+
+      ffmpeg-skill</a></p>
+				<p>
+      Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 17398</span>
+						<span>🔱 1324</span>
+					</div>
+				<div class="stars-today">⭐ 11066 stars this month</div>
 				</div>
 			</div>
 	
