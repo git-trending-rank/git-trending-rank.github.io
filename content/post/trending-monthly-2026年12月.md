@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-18T07:22:25Z
+date: 2026-12-18T14:27:24Z
 categories:
 - monthly
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 45420</span>
-						<span>🔱 16328</span>
+						<span>⭐ 45763</span>
+						<span>🔱 16466</span>
 					</div>
 				<div class="stars-today">⭐ 39703 stars this month</div>
 				</div>
@@ -52,10 +52,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 39300</span>
-						<span>🔱 3629</span>
+						<span>⭐ 39368</span>
+						<span>🔱 3638</span>
 					</div>
 				<div class="stars-today">⭐ 31430 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/openai/plugins" target="_blank">
+    
+
+
+      
+        openai /
+
+      plugins</a></p>
+				<p>
+      OpenAI Plugins
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 11826</span>
+						<span>🔱 1393</span>
+					</div>
+				<div class="stars-today">⭐ 2840 stars this month</div>
 				</div>
 			</div>
 	
@@ -74,8 +96,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 85467</span>
-						<span>🔱 7734</span>
+						<span>⭐ 85554</span>
+						<span>🔱 7742</span>
 					</div>
 				<div class="stars-today">⭐ 17109 stars this month</div>
 				</div>
@@ -96,8 +118,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 74477</span>
-						<span>🔱 6834</span>
+						<span>⭐ 74545</span>
+						<span>🔱 6842</span>
 					</div>
 				<div class="stars-today">⭐ 15649 stars this month</div>
 				</div>
@@ -118,8 +140,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 18374</span>
-						<span>🔱 1804</span>
+						<span>⭐ 18407</span>
+						<span>🔱 1806</span>
 					</div>
 				<div class="stars-today">⭐ 8556 stars this month</div>
 				</div>
@@ -140,32 +162,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 104242</span>
-						<span>🔱 17481</span>
+						<span>⭐ 104521</span>
+						<span>🔱 17522</span>
 					</div>
 				<div class="stars-today">⭐ 40810 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/cursor/plugins" target="_blank">
-    
-
-
-      
-        cursor /
-
-      plugins</a></p>
-				<p>
-      Cursor plugin specification and official plugins
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 26063</span>
-						<span>🔱 2963</span>
-					</div>
-				<div class="stars-today">⭐ 9261 stars this month</div>
 				</div>
 			</div>
 	
@@ -184,10 +184,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 47645</span>
-						<span>🔱 10124</span>
+						<span>⭐ 47717</span>
+						<span>🔱 10181</span>
 					</div>
 				<div class="stars-today">⭐ 6440 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/cursor/plugins" target="_blank">
+    
+
+
+      
+        cursor /
+
+      plugins</a></p>
+				<p>
+      Cursor plugin specification and official plugins
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 26138</span>
+						<span>🔱 2978</span>
+					</div>
+				<div class="stars-today">⭐ 9261 stars this month</div>
 				</div>
 			</div>
 	
@@ -206,98 +228,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 192916</span>
-						<span>🔱 12469</span>
+						<span>⭐ 193825</span>
+						<span>🔱 12527</span>
 					</div>
 				<div class="stars-today">⭐ 64558 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/openai/plugins" target="_blank">
-    
-
-
-      
-        openai /
-
-      plugins</a></p>
-				<p>
-      OpenAI Plugins
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 11594</span>
-						<span>🔱 1357</span>
-					</div>
-				<div class="stars-today">⭐ 2840 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/anthropics/skills" target="_blank">
-    
-
-
-      
-        anthropics /
-
-      skills</a></p>
-				<p>
-      Public repository for Agent Skills
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 209189</span>
-						<span>🔱 24485</span>
-					</div>
-				<div class="stars-today">⭐ 13113 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/jingyaogong/minimind" target="_blank">
-    
-
-
-      
-        jingyaogong /
-
-      minimind</a></p>
-				<p>
-      🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 77374</span>
-						<span>🔱 10065</span>
-					</div>
-				<div class="stars-today">⭐ 11949 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/obra/superpowers" target="_blank">
-    
-
-
-      
-        obra /
-
-      superpowers</a></p>
-				<p>
-      An agentic skills framework & software development methodology that works.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 339985</span>
-						<span>🔱 30271</span>
-					</div>
-				<div class="stars-today">⭐ 23443 stars this month</div>
 				</div>
 			</div>
 	
@@ -316,10 +250,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 </span>
-						<span>⭐ 142178</span>
-						<span>🔱 15359</span>
+						<span>⭐ 142319</span>
+						<span>🔱 15366</span>
 					</div>
 				<div class="stars-today">⭐ 14427 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/anthropics/skills" target="_blank">
+    
+
+
+      
+        anthropics /
+
+      skills</a></p>
+				<p>
+      Public repository for Agent Skills
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 209279</span>
+						<span>🔱 24500</span>
+					</div>
+				<div class="stars-today">⭐ 13113 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/obra/superpowers" target="_blank">
+    
+
+
+      
+        obra /
+
+      superpowers</a></p>
+				<p>
+      An agentic skills framework & software development methodology that works.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Shell</span>
+						<span>⭐ 340190</span>
+						<span>🔱 30285</span>
+					</div>
+				<div class="stars-today">⭐ 23443 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/jingyaogong/minimind" target="_blank">
+    
+
+
+      
+        jingyaogong /
+
+      minimind</a></p>
+				<p>
+      🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 77409</span>
+						<span>🔱 10069</span>
+					</div>
+				<div class="stars-today">⭐ 11949 stars this month</div>
 				</div>
 			</div>
 	
@@ -338,10 +338,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 42248</span>
-						<span>🔱 2785</span>
+						<span>⭐ 42388</span>
+						<span>🔱 2793</span>
 					</div>
 				<div class="stars-today">⭐ 8015 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/MengTo/Skills" target="_blank">
+    
+
+
+      
+        MengTo /
+
+      Skills</a></p>
+				<p>
+      Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 HTML</span>
+						<span>⭐ 10848</span>
+						<span>🔱 1214</span>
+					</div>
+				<div class="stars-today">⭐ 3161 stars this month</div>
 				</div>
 			</div>
 	
@@ -360,8 +382,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 72123</span>
-						<span>🔱 3489</span>
+						<span>⭐ 72168</span>
+						<span>🔱 3488</span>
 					</div>
 				<div class="stars-today">⭐ 5219 stars this month</div>
 				</div>
@@ -382,8 +404,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 17554</span>
-						<span>🔱 1335</span>
+						<span>⭐ 17618</span>
+						<span>🔱 1342</span>
 					</div>
 				<div class="stars-today">⭐ 9967 stars this month</div>
 				</div>
