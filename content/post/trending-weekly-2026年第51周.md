@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年第51周
-date: 2026-12-19T07:04:08Z
+date: 2026-12-19T13:38:53Z
 categories:
 - weekly
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 20131</span>
-						<span>🔱 3385</span>
+						<span>⭐ 20310</span>
+						<span>🔱 3409</span>
 					</div>
 				<div class="stars-today">⭐ 8898 stars this week</div>
 				</div>
@@ -52,32 +52,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 20032</span>
-						<span>🔱 2036</span>
+						<span>⭐ 20253</span>
+						<span>🔱 2059</span>
 					</div>
 				<div class="stars-today">⭐ 12361 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/mksglu/context-mode" target="_blank">
-    
-
-
-      
-        mksglu /
-
-      context-mode</a></p>
-				<p>
-      Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 42616</span>
-						<span>🔱 2808</span>
-					</div>
-				<div class="stars-today">⭐ 6346 stars this week</div>
 				</div>
 			</div>
 	
@@ -96,76 +74,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 12107</span>
-						<span>🔱 1419</span>
+						<span>⭐ 12208</span>
+						<span>🔱 1437</span>
 					</div>
 				<div class="stars-today">⭐ 3250 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/langbot-app/LangBot" target="_blank">
+				<p><a href="https://github.com/mksglu/context-mode" target="_blank">
     
 
 
       
-        langbot-app /
+        mksglu /
 
-      LangBot</a></p>
+      context-mode</a></p>
 				<p>
-      AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+      Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 25902</span>
-						<span>🔱 2414</span>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 42725</span>
+						<span>🔱 2812</span>
 					</div>
-				<div class="stars-today">⭐ 3197 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/Ray-lea/Argus" target="_blank">
-    
-
-
-      
-        Ray-lea /
-
-      Argus</a></p>
-				<p>
-      现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 26537</span>
-						<span>🔱 901</span>
-					</div>
-				<div class="stars-today">⭐ 11510 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/zed-industries/gpui" target="_blank">
-    
-
-
-      
-        zed-industries /
-
-      gpui</a></p>
-				<p>
-      A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 7825</span>
-						<span>🔱 358</span>
-					</div>
-				<div class="stars-today">⭐ 2593 stars this week</div>
+				<div class="stars-today">⭐ 6346 stars this week</div>
 				</div>
 			</div>
 	
@@ -184,30 +118,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 73769</span>
-						<span>🔱 7155</span>
+						<span>⭐ 73954</span>
+						<span>🔱 7173</span>
 					</div>
 				<div class="stars-today">⭐ 3360 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2" target="_blank">
+				<p><a href="https://github.com/Ray-lea/Argus" target="_blank">
     
 
 
       
-        PathOfBuildingCommunity /
+        Ray-lea /
 
-      PathOfBuilding-PoE2</a></p>
-				<p></p>
+      Argus</a></p>
+				<p>
+      现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+    </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Lua</span>
-						<span>⭐ 2348</span>
-						<span>🔱 650</span>
+						<span>🔠 Rust</span>
+						<span>⭐ 27012</span>
+						<span>🔱 911</span>
 					</div>
-				<div class="stars-today">⭐ 293 stars this week</div>
+				<div class="stars-today">⭐ 11510 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/langbot-app/LangBot" target="_blank">
+    
+
+
+      
+        langbot-app /
+
+      LangBot</a></p>
+				<p>
+      AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 25989</span>
+						<span>🔱 2426</span>
+					</div>
+				<div class="stars-today">⭐ 3197 stars this week</div>
 				</div>
 			</div>
 	
@@ -226,32 +184,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 22478</span>
-						<span>🔱 1864</span>
+						<span>⭐ 22665</span>
+						<span>🔱 1878</span>
 					</div>
 				<div class="stars-today">⭐ 4978 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/koala73/worldmonitor" target="_blank">
-    
-
-
-      
-        koala73 /
-
-      worldmonitor</a></p>
-				<p>
-      Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 95634</span>
-						<span>🔱 14641</span>
-					</div>
-				<div class="stars-today">⭐ 2963 stars this week</div>
 				</div>
 			</div>
 	
@@ -270,32 +206,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 274351</span>
-						<span>🔱 62687</span>
+						<span>⭐ 274429</span>
+						<span>🔱 62703</span>
 					</div>
 				<div class="stars-today">⭐ 3924 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/Leonxlnx/cinetic" target="_blank">
-    
-
-
-      
-        Leonxlnx /
-
-      cinetic</a></p>
-				<p>
-      Cinematic launch films and motion design from code, directed by your coding agent.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 4326</span>
-						<span>🔱 290</span>
-					</div>
-				<div class="stars-today">⭐ 1599 stars this week</div>
 				</div>
 			</div>
 	
@@ -314,32 +228,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 50183</span>
-						<span>🔱 8245</span>
+						<span>⭐ 50231</span>
+						<span>🔱 8250</span>
 					</div>
 				<div class="stars-today">⭐ 1406 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/jesdga95/basalt" target="_blank">
+				<p><a href="https://github.com/google-gemini/gemini-skills" target="_blank">
     
 
 
       
-        jesdga95 /
+        google-gemini /
 
-      basalt</a></p>
+      gemini-skills</a></p>
 				<p>
-      Local inference engine optimized for NVIDIA Blackwell
+      Skills for the Gemini API, SDK and model/agent interactions
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 C++</span>
-						<span>⭐ 8373</span>
-						<span>🔱 1357</span>
+						<span>🔠 Python</span>
+						<span>⭐ 6848</span>
+						<span>🔱 697</span>
 					</div>
-				<div class="stars-today">⭐ 2300 stars this week</div>
+				<div class="stars-today">⭐ 1173 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/zed-industries/gpui" target="_blank">
+    
+
+
+      
+        zed-industries /
+
+      gpui</a></p>
+				<p>
+      A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 7908</span>
+						<span>🔱 372</span>
+					</div>
+				<div class="stars-today">⭐ 2593 stars this week</div>
 				</div>
 			</div>
 	
@@ -358,10 +294,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 195065</span>
-						<span>🔱 12617</span>
+						<span>⭐ 195795</span>
+						<span>🔱 12677</span>
 					</div>
 				<div class="stars-today">⭐ 19242 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/DietrichGebert/ponytail" target="_blank">
+    
+
+
+      
+        DietrichGebert /
+
+      ponytail</a></p>
+				<p>
+      Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 216347</span>
+						<span>🔱 12727</span>
+					</div>
+				<div class="stars-today">⭐ 7072 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/jesdga95/basalt" target="_blank">
+    
+
+
+      
+        jesdga95 /
+
+      basalt</a></p>
+				<p>
+      Local inference engine optimized for NVIDIA Blackwell
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 C++</span>
+						<span>⭐ 8477</span>
+						<span>🔱 1380</span>
+					</div>
+				<div class="stars-today">⭐ 2300 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/koala73/worldmonitor" target="_blank">
+    
+
+
+      
+        koala73 /
+
+      worldmonitor</a></p>
+				<p>
+      Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 95670</span>
+						<span>🔱 14643</span>
+					</div>
+				<div class="stars-today">⭐ 2963 stars this week</div>
 				</div>
 			</div>
 	

@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026-12-19
-date: 2026-12-19T07:04:08Z
+date: 2026-12-19T13:38:53Z
 categories:
 - daily
 keywords:
@@ -16,24 +16,24 @@ keywords:
 
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/mattpocock/skills" target="_blank">
+				<p><a href="https://github.com/google/GNM" target="_blank">
     
 
 
       
-        mattpocock /
+        google /
 
-      skills</a></p>
+      GNM</a></p>
 				<p>
-      Skills for Real Engineers. Straight from my .agents directory.
+      An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 352304</span>
-						<span>🔱 29876</span>
+						<span>🔠 Python</span>
+						<span>⭐ 2422</span>
+						<span>🔱 258</span>
 					</div>
-				<div class="stars-today">⭐ 1243 stars today</div>
+				<div class="stars-today">⭐ 329 stars today</div>
 				</div>
 			</div>
 	
@@ -52,76 +52,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 4326</span>
-						<span>🔱 290</span>
+						<span>⭐ 4707</span>
+						<span>🔱 307</span>
 					</div>
-				<div class="stars-today">⭐ 677 stars today</div>
+				<div class="stars-today">⭐ 1319 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/openai/plugins" target="_blank">
+				<p><a href="https://github.com/sickn33/agentic-awesome-skills" target="_blank">
     
 
 
       
-        openai /
+        sickn33 /
 
-      plugins</a></p>
+      agentic-awesome-skills</a></p>
 				<p>
-      OpenAI Plugins
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 12107</span>
-						<span>🔱 1419</span>
-					</div>
-				<div class="stars-today">⭐ 1136 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/php/php-src" target="_blank">
-    
-
-
-      
-        php /
-
-      php-src</a></p>
-				<p>
-      The PHP Interpreter
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 C</span>
-						<span>⭐ 42007</span>
-						<span>🔱 8566</span>
-					</div>
-				<div class="stars-today">⭐ 24 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/google-gemini/gemini-skills" target="_blank">
-    
-
-
-      
-        google-gemini /
-
-      gemini-skills</a></p>
-				<p>
-      Skills for the Gemini API, SDK and model/agent interactions
+      3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 6693</span>
-						<span>🔱 685</span>
+						<span>⭐ 51862</span>
+						<span>🔱 7580</span>
 					</div>
-				<div class="stars-today">⭐ 718 stars today</div>
+				<div class="stars-today">⭐ 83 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/HiveForensics-AI/knolo-core" target="_blank">
+    
+
+
+      
+        HiveForensics-AI /
+
+      knolo-core</a></p>
+				<p>
+      The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 311</span>
+						<span>🔱 247</span>
+					</div>
+				<div class="stars-today">⭐ 12 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/mattpocock/skills" target="_blank">
+    
+
+
+      
+        mattpocock /
+
+      skills</a></p>
+				<p>
+      Skills for Real Engineers. Straight from my .agents directory.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Shell</span>
+						<span>⭐ 352649</span>
+						<span>🔱 29908</span>
+					</div>
+				<div class="stars-today">⭐ 1170 stars today</div>
 				</div>
 			</div>
 	
@@ -140,76 +140,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 65921</span>
-						<span>🔱 11626</span>
+						<span>⭐ 66023</span>
+						<span>🔱 11630</span>
 					</div>
-				<div class="stars-today">⭐ 719 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank">
-    
-
-
-      
-        shanraisshan /
-
-      claude-code-best-practice</a></p>
-				<p>
-      from vibe coding to agentic engineering - practice makes claude perfect
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 HTML</span>
-						<span>⭐ 73769</span>
-						<span>🔱 7155</span>
-					</div>
-				<div class="stars-today">⭐ 1184 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/obra/superpowers" target="_blank">
-    
-
-
-      
-        obra /
-
-      superpowers</a></p>
-				<p>
-      An agentic skills framework & software development methodology that works.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 340543</span>
-						<span>🔱 30310</span>
-					</div>
-				<div class="stars-today">⭐ 712 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/unitycatalog/unitycatalog" target="_blank">
-    
-
-
-      
-        unitycatalog /
-
-      unitycatalog</a></p>
-				<p>
-      Open, Multi-modal Catalog for Data & AI
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Java</span>
-						<span>⭐ 4118</span>
-						<span>🔱 762</span>
-					</div>
-				<div class="stars-today">⭐ 68 stars today</div>
+				<div class="stars-today">⭐ 383 stars today</div>
 				</div>
 			</div>
 	
@@ -228,54 +162,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 10702</span>
-						<span>🔱 889</span>
+						<span>⭐ 10856</span>
+						<span>🔱 893</span>
 					</div>
-				<div class="stars-today">⭐ 24 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/aquasecurity/trivy" target="_blank">
-    
-
-
-      
-        aquasecurity /
-
-      trivy</a></p>
-				<p>
-      Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 41158</span>
-						<span>🔱 1093</span>
-					</div>
-				<div class="stars-today">⭐ 323 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/vllm-project/vllm-ascend" target="_blank">
-    
-
-
-      
-        vllm-project /
-
-      vllm-ascend</a></p>
-				<p>
-      Community maintained hardware plugin for vLLM on Huawei Ascend
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 3530</span>
-						<span>🔱 3083</span>
-					</div>
-				<div class="stars-today">⭐ 22 stars today</div>
+				<div class="stars-today">⭐ 598 stars today</div>
 				</div>
 			</div>
 	
@@ -294,10 +184,142 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 3886</span>
-						<span>🔱 895</span>
+						<span>⭐ 3974</span>
+						<span>🔱 903</span>
 					</div>
-				<div class="stars-today">⭐ 38 stars today</div>
+				<div class="stars-today">⭐ 305 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/antirez/ds4" target="_blank">
+    
+
+
+      
+        antirez /
+
+      ds4</a></p>
+				<p>
+      DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 C</span>
+						<span>⭐ 24770</span>
+						<span>🔱 2445</span>
+					</div>
+				<div class="stars-today">⭐ 75 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/0x4m4/hexstrike-ai" target="_blank">
+    
+
+
+      
+        0x4m4 /
+
+      hexstrike-ai</a></p>
+				<p>
+      HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 15459</span>
+						<span>🔱 3246</span>
+					</div>
+				<div class="stars-today">⭐ 654 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/seemoo-lab/openhaystack" target="_blank">
+    
+
+
+      
+        seemoo-lab /
+
+      openhaystack</a></p>
+				<p>
+      Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Swift</span>
+						<span>⭐ 14761</span>
+						<span>🔱 744</span>
+					</div>
+				<div class="stars-today">⭐ 245 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/immich-app/immich" target="_blank">
+    
+
+
+      
+        immich-app /
+
+      immich</a></p>
+				<p>
+      High performance self-hosted photo and video management solution.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 121997</span>
+						<span>🔱 7939</span>
+					</div>
+				<div class="stars-today">⭐ 197 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/google-gemini/gemini-skills" target="_blank">
+    
+
+
+      
+        google-gemini /
+
+      gemini-skills</a></p>
+				<p>
+      Skills for the Gemini API, SDK and model/agent interactions
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 6848</span>
+						<span>🔱 697</span>
+					</div>
+				<div class="stars-today">⭐ 464 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/HKUDS/Vibe-Trading" target="_blank">
+    
+
+
+      
+        HKUDS /
+
+      Vibe-Trading</a></p>
+				<p>
+      "Vibe-Trading: Your Personal Trading Agent"
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 40377</span>
+						<span>🔱 6555</span>
+					</div>
+				<div class="stars-today">⭐ 62 stars today</div>
 				</div>
 			</div>
 	
