@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026-12-19
-date: 2026-12-19T17:56:48Z
+date: 2026-12-19T22:36:16Z
 categories:
 - daily
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 2682</span>
-						<span>🔱 271</span>
+						<span>⭐ 2871</span>
+						<span>🔱 280</span>
 					</div>
 				<div class="stars-today">⭐ 329 stars today</div>
 				</div>
@@ -52,8 +52,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 4982</span>
-						<span>🔱 323</span>
+						<span>⭐ 5214</span>
+						<span>🔱 334</span>
 					</div>
 				<div class="stars-today">⭐ 1319 stars today</div>
 				</div>
@@ -74,8 +74,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 52000</span>
-						<span>🔱 7586</span>
+						<span>⭐ 52115</span>
+						<span>🔱 7593</span>
 					</div>
 				<div class="stars-today">⭐ 83 stars today</div>
 				</div>
@@ -96,8 +96,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 373</span>
-						<span>🔱 264</span>
+						<span>⭐ 433</span>
+						<span>🔱 269</span>
 					</div>
 				<div class="stars-today">⭐ 12 stars today</div>
 				</div>
@@ -118,8 +118,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 352849</span>
-						<span>🔱 29922</span>
+						<span>⭐ 353004</span>
+						<span>🔱 29927</span>
 					</div>
 				<div class="stars-today">⭐ 1170 stars today</div>
 				</div>
@@ -140,8 +140,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 66106</span>
-						<span>🔱 11633</span>
+						<span>⭐ 66176</span>
+						<span>🔱 11635</span>
 					</div>
 				<div class="stars-today">⭐ 383 stars today</div>
 				</div>
@@ -162,8 +162,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 10965</span>
-						<span>🔱 897</span>
+						<span>⭐ 11056</span>
+						<span>🔱 903</span>
 					</div>
 				<div class="stars-today">⭐ 598 stars today</div>
 				</div>
@@ -184,7 +184,7 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 4047</span>
+						<span>⭐ 4103</span>
 						<span>🔱 906</span>
 					</div>
 				<div class="stars-today">⭐ 305 stars today</div>
@@ -206,7 +206,7 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C</span>
-						<span>⭐ 24805</span>
+						<span>⭐ 24841</span>
 						<span>🔱 2447</span>
 					</div>
 				<div class="stars-today">⭐ 95 stars today</div>
@@ -228,8 +228,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 15578</span>
-						<span>🔱 3253</span>
+						<span>⭐ 15699</span>
+						<span>🔱 3260</span>
 					</div>
 				<div class="stars-today">⭐ 334 stars today</div>
 				</div>
@@ -250,8 +250,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Swift</span>
-						<span>⭐ 14847</span>
-						<span>🔱 748</span>
+						<span>⭐ 14921</span>
+						<span>🔱 751</span>
 					</div>
 				<div class="stars-today">⭐ 189 stars today</div>
 				</div>
@@ -272,8 +272,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 122148</span>
-						<span>🔱 7948</span>
+						<span>⭐ 122272</span>
+						<span>🔱 7954</span>
 					</div>
 				<div class="stars-today">⭐ 197 stars today</div>
 				</div>
@@ -294,8 +294,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 6964</span>
-						<span>🔱 711</span>
+						<span>⭐ 7052</span>
+						<span>🔱 715</span>
 					</div>
 				<div class="stars-today">⭐ 464 stars today</div>
 				</div>
@@ -316,8 +316,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 40528</span>
-						<span>🔱 6563</span>
+						<span>⭐ 40655</span>
+						<span>🔱 6568</span>
 					</div>
 				<div class="stars-today">⭐ 241 stars today</div>
 				</div>
