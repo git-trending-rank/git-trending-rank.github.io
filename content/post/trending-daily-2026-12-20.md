@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026-12-20
-date: 2026-12-20T09:46:17Z
+date: 2026-12-20T15:27:44Z
 categories:
 - daily
 keywords:
@@ -30,54 +30,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 3411</span>
-						<span>🔱 321</span>
+						<span>⭐ 3721</span>
+						<span>🔱 347</span>
 					</div>
-				<div class="stars-today">⭐ 351 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/Leonxlnx/cinetic" target="_blank">
-    
-
-
-      
-        Leonxlnx /
-
-      cinetic</a></p>
-				<p>
-      Cinematic launch films and motion design from code, directed by your coding agent.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 5836</span>
-						<span>🔱 378</span>
-					</div>
-				<div class="stars-today">⭐ 1319 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/sickn33/agentic-awesome-skills" target="_blank">
-    
-
-
-      
-        sickn33 /
-
-      agentic-awesome-skills</a></p>
-				<p>
-      3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 52373</span>
-						<span>🔱 7613</span>
-					</div>
-				<div class="stars-today">⭐ 91 stars today</div>
+				<div class="stars-today">⭐ 1241 stars today</div>
 				</div>
 			</div>
 	
@@ -96,98 +52,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 576</span>
-						<span>🔱 295</span>
+						<span>⭐ 649</span>
+						<span>🔱 299</span>
 					</div>
-				<div class="stars-today">⭐ 21 stars today</div>
+				<div class="stars-today">⭐ 326 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/mattpocock/skills" target="_blank">
+				<p><a href="https://github.com/Leonxlnx/cinetic" target="_blank">
     
 
 
       
-        mattpocock /
+        Leonxlnx /
 
-      skills</a></p>
+      cinetic</a></p>
 				<p>
-      Skills for Real Engineers. Straight from my .agents directory.
+      Cinematic launch films and motion design from code, directed by your coding agent.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 353362</span>
-						<span>🔱 29942</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 6280</span>
+						<span>🔱 414</span>
 					</div>
-				<div class="stars-today">⭐ 1170 stars today</div>
+				<div class="stars-today">⭐ 1368 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/commaai/openpilot" target="_blank">
+				<p><a href="https://github.com/ag-ui-protocol/ag-ui" target="_blank">
     
 
 
       
-        commaai /
+        ag-ui-protocol /
 
-      openpilot</a></p>
+      ag-ui</a></p>
 				<p>
-      openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+      AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 66308</span>
-						<span>🔱 11646</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 23194</span>
+						<span>🔱 2057</span>
 					</div>
-				<div class="stars-today">⭐ 382 stars today</div>
+				<div class="stars-today">⭐ 94 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/fastrepl/anarlog" target="_blank">
+				<p><a href="https://github.com/1jehuang/jcode" target="_blank">
     
 
 
       
-        fastrepl /
+        1jehuang /
 
-      anarlog</a></p>
+      jcode</a></p>
 				<p>
-      Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+      High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 11290</span>
-						<span>🔱 914</span>
+						<span>⭐ 22906</span>
+						<span>🔱 2710</span>
 					</div>
-				<div class="stars-today">⭐ 595 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/NVIDIA/physicsnemo" target="_blank">
-    
-
-
-      
-        NVIDIA /
-
-      physicsnemo</a></p>
-				<p>
-      PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 4234</span>
-						<span>🔱 914</span>
-					</div>
-				<div class="stars-today">⭐ 304 stars today</div>
+				<div class="stars-today">⭐ 180 stars today</div>
 				</div>
 			</div>
 	
@@ -206,54 +140,96 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C</span>
-						<span>⭐ 24934</span>
-						<span>🔱 2454</span>
+						<span>⭐ 24976</span>
+						<span>🔱 2455</span>
 					</div>
-				<div class="stars-today">⭐ 77 stars today</div>
+				<div class="stars-today">⭐ 202 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/0x4m4/hexstrike-ai" target="_blank">
+				<p><a href="https://github.com/sickn33/agentic-awesome-skills" target="_blank">
     
 
 
       
-        0x4m4 /
+        sickn33 /
 
-      hexstrike-ai</a></p>
+      agentic-awesome-skills</a></p>
 				<p>
-      HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
+      3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 15961</span>
-						<span>🔱 3286</span>
+						<span>⭐ 52536</span>
+						<span>🔱 7628</span>
 					</div>
-				<div class="stars-today">⭐ 299 stars today</div>
+				<div class="stars-today">⭐ 613 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/seemoo-lab/openhaystack" target="_blank">
+				<p><a href="https://github.com/google-research/harness2" target="_blank">
     
 
 
       
-        seemoo-lab /
+        google-research /
 
-      openhaystack</a></p>
+      harness2</a></p>
+				<p></p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 30648</span>
+						<span>🔱 3061</span>
+					</div>
+				<div class="stars-today">⭐ 357 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/SnailSploit/Claude-Red" target="_blank">
+    
+
+
+      
+        SnailSploit /
+
+      Claude-Red</a></p>
 				<p>
-      Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
+      claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Swift</span>
-						<span>⭐ 15117</span>
-						<span>🔱 766</span>
+						<span>🔠 Python</span>
+						<span>⭐ 12787</span>
+						<span>🔱 1832</span>
 					</div>
-				<div class="stars-today">⭐ 128 stars today</div>
+				<div class="stars-today">⭐ 191 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/fastrepl/anarlog" target="_blank">
+    
+
+
+      
+        fastrepl /
+
+      anarlog</a></p>
+				<p>
+      Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 11434</span>
+						<span>🔱 918</span>
+					</div>
+				<div class="stars-today">⭐ 532 stars today</div>
 				</div>
 			</div>
 	
@@ -272,54 +248,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 122550</span>
-						<span>🔱 7967</span>
+						<span>⭐ 122702</span>
+						<span>🔱 7973</span>
 					</div>
-				<div class="stars-today">⭐ 165 stars today</div>
+				<div class="stars-today">⭐ 684 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/google-gemini/gemini-skills" target="_blank">
+				<p><a href="https://github.com/openhackai/OpenHack" target="_blank">
     
 
 
       
-        google-gemini /
+        openhackai /
 
-      gemini-skills</a></p>
+      OpenHack</a></p>
 				<p>
-      Skills for the Gemini API, SDK and model/agent interactions
+      The #1 Open Source Pentest Harness
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 7290</span>
-						<span>🔱 728</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 2524</span>
+						<span>🔱 486</span>
 					</div>
-				<div class="stars-today">⭐ 464 stars today</div>
+				<div class="stars-today">⭐ 512 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/HKUDS/Vibe-Trading" target="_blank">
+				<p><a href="https://github.com/ZigZagBoi1/V14.00-v14.23-Research" target="_blank">
     
 
 
       
-        HKUDS /
+        ZigZagBoi1 /
 
-      Vibe-Trading</a></p>
+      V14.00-v14.23-Research</a></p>
 				<p>
-      "Vibe-Trading: Your Personal Trading Agent"
+      Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Assembly</span>
+						<span>⭐ 866</span>
+						<span>🔱 174</span>
+					</div>
+				<div class="stars-today">⭐ 42 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/debpalash/VoiceStudio" target="_blank">
+    
+
+
+      
+        debpalash /
+
+      VoiceStudio</a></p>
+				<p>
+      VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 40916</span>
-						<span>🔱 6595</span>
+						<span>⭐ 130939</span>
+						<span>🔱 14772</span>
 					</div>
-				<div class="stars-today">⭐ 78 stars today</div>
+				<div class="stars-today">⭐ 656 stars today</div>
 				</div>
 			</div>
 	
