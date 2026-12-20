@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026-12-20
-date: 2026-12-20T02:26:39Z
+date: 2026-12-20T09:46:17Z
 categories:
 - daily
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 3017</span>
-						<span>🔱 289</span>
+						<span>⭐ 3411</span>
+						<span>🔱 321</span>
 					</div>
 				<div class="stars-today">⭐ 351 stars today</div>
 				</div>
@@ -52,8 +52,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 5389</span>
-						<span>🔱 344</span>
+						<span>⭐ 5836</span>
+						<span>🔱 378</span>
 					</div>
 				<div class="stars-today">⭐ 1319 stars today</div>
 				</div>
@@ -74,8 +74,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 52195</span>
-						<span>🔱 7598</span>
+						<span>⭐ 52373</span>
+						<span>🔱 7613</span>
 					</div>
 				<div class="stars-today">⭐ 91 stars today</div>
 				</div>
@@ -96,8 +96,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 480</span>
-						<span>🔱 275</span>
+						<span>⭐ 576</span>
+						<span>🔱 295</span>
 					</div>
 				<div class="stars-today">⭐ 21 stars today</div>
 				</div>
@@ -118,8 +118,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 353108</span>
-						<span>🔱 29931</span>
+						<span>⭐ 353362</span>
+						<span>🔱 29942</span>
 					</div>
 				<div class="stars-today">⭐ 1170 stars today</div>
 				</div>
@@ -140,8 +140,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 66219</span>
-						<span>🔱 11641</span>
+						<span>⭐ 66308</span>
+						<span>🔱 11646</span>
 					</div>
 				<div class="stars-today">⭐ 382 stars today</div>
 				</div>
@@ -162,8 +162,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 11127</span>
-						<span>🔱 907</span>
+						<span>⭐ 11290</span>
+						<span>🔱 914</span>
 					</div>
 				<div class="stars-today">⭐ 595 stars today</div>
 				</div>
@@ -184,8 +184,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 4145</span>
-						<span>🔱 908</span>
+						<span>⭐ 4234</span>
+						<span>🔱 914</span>
 					</div>
 				<div class="stars-today">⭐ 304 stars today</div>
 				</div>
@@ -206,8 +206,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C</span>
-						<span>⭐ 24878</span>
-						<span>🔱 2447</span>
+						<span>⭐ 24934</span>
+						<span>🔱 2454</span>
 					</div>
 				<div class="stars-today">⭐ 77 stars today</div>
 				</div>
@@ -228,8 +228,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 15786</span>
-						<span>🔱 3274</span>
+						<span>⭐ 15961</span>
+						<span>🔱 3286</span>
 					</div>
 				<div class="stars-today">⭐ 299 stars today</div>
 				</div>
@@ -250,8 +250,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Swift</span>
-						<span>⭐ 14984</span>
-						<span>🔱 753</span>
+						<span>⭐ 15117</span>
+						<span>🔱 766</span>
 					</div>
 				<div class="stars-today">⭐ 128 stars today</div>
 				</div>
@@ -272,8 +272,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 122357</span>
-						<span>🔱 7959</span>
+						<span>⭐ 122550</span>
+						<span>🔱 7967</span>
 					</div>
 				<div class="stars-today">⭐ 165 stars today</div>
 				</div>
@@ -294,8 +294,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 7134</span>
-						<span>🔱 719</span>
+						<span>⭐ 7290</span>
+						<span>🔱 728</span>
 					</div>
 				<div class="stars-today">⭐ 464 stars today</div>
 				</div>
@@ -316,8 +316,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 40746</span>
-						<span>🔱 6574</span>
+						<span>⭐ 40916</span>
+						<span>🔱 6595</span>
 					</div>
 				<div class="stars-today">⭐ 78 stars today</div>
 				</div>
