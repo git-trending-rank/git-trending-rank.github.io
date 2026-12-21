@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-21T02:44:36Z
+date: 2026-12-21T11:15:32Z
 categories:
 - monthly
 keywords:
@@ -30,32 +30,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 47811</span>
-						<span>🔱 17243</span>
+						<span>⭐ 48209</span>
+						<span>🔱 17402</span>
 					</div>
 				<div class="stars-today">⭐ 34850 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank">
-    
-
-
-      
-        elementalsouls /
-
-      Claude-BugHunter</a></p>
-				<p>
-      A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 39968</span>
-						<span>🔱 3669</span>
-					</div>
-				<div class="stars-today">⭐ 26947 stars this month</div>
 				</div>
 			</div>
 	
@@ -74,10 +52,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 12461</span>
-						<span>🔱 1461</span>
+						<span>⭐ 12543</span>
+						<span>🔱 1469</span>
 					</div>
 				<div class="stars-today">⭐ 4445 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank">
+    
+
+
+      
+        elementalsouls /
+
+      Claude-BugHunter</a></p>
+				<p>
+      A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 40066</span>
+						<span>🔱 3676</span>
+					</div>
+				<div class="stars-today">⭐ 26947 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/p-e-w/heretic" target="_blank">
+    
+
+
+      
+        p-e-w /
+
+      heretic</a></p>
+				<p>
+      Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 49161</span>
+						<span>🔱 10953</span>
+					</div>
+				<div class="stars-today">⭐ 6220 stars this month</div>
 				</div>
 			</div>
 	
@@ -96,8 +118,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 86212</span>
-						<span>🔱 7822</span>
+						<span>⭐ 86329</span>
+						<span>🔱 7829</span>
 					</div>
 				<div class="stars-today">⭐ 15273 stars this month</div>
 				</div>
@@ -118,32 +140,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 199356</span>
-						<span>🔱 12904</span>
+						<span>⭐ 200889</span>
+						<span>🔱 13026</span>
 					</div>
 				<div class="stars-today">⭐ 68391 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/p-e-w/heretic" target="_blank">
-    
-
-
-      
-        p-e-w /
-
-      heretic</a></p>
-				<p>
-      Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 48917</span>
-						<span>🔱 10798</span>
-					</div>
-				<div class="stars-today">⭐ 6220 stars this month</div>
 				</div>
 			</div>
 	
@@ -162,10 +162,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 106724</span>
-						<span>🔱 17819</span>
+						<span>⭐ 107111</span>
+						<span>🔱 17867</span>
 					</div>
 				<div class="stars-today">⭐ 40056 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">
+    
+
+
+      
+        VoltAgent /
+
+      awesome-design-md</a></p>
+				<p>
+      A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 </span>
+						<span>⭐ 143540</span>
+						<span>🔱 15452</span>
+					</div>
+				<div class="stars-today">⭐ 15222 stars this month</div>
 				</div>
 			</div>
 	
@@ -184,8 +206,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 75011</span>
-						<span>🔱 6883</span>
+						<span>⭐ 75098</span>
+						<span>🔱 6890</span>
 					</div>
 				<div class="stars-today">⭐ 14224 stars this month</div>
 				</div>
@@ -206,8 +228,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 26692</span>
-						<span>🔱 3058</span>
+						<span>⭐ 26805</span>
+						<span>🔱 3072</span>
 					</div>
 				<div class="stars-today">⭐ 8997 stars this month</div>
 				</div>
@@ -228,32 +250,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 18580</span>
-						<span>🔱 1812</span>
+						<span>⭐ 18611</span>
+						<span>🔱 1809</span>
 					</div>
 				<div class="stars-today">⭐ 7815 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">
-    
-
-
-      
-        VoltAgent /
-
-      awesome-design-md</a></p>
-				<p>
-      A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 </span>
-						<span>⭐ 143368</span>
-						<span>🔱 15439</span>
-					</div>
-				<div class="stars-today">⭐ 15222 stars this month</div>
 				</div>
 			</div>
 	
@@ -272,8 +272,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 43294</span>
-						<span>🔱 2853</span>
+						<span>⭐ 43511</span>
+						<span>🔱 2868</span>
 					</div>
 				<div class="stars-today">⭐ 8968 stars this month</div>
 				</div>
@@ -294,10 +294,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 210282</span>
-						<span>🔱 24607</span>
+						<span>⭐ 210401</span>
+						<span>🔱 24628</span>
 					</div>
 				<div class="stars-today">⭐ 12753 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/MengTo/Skills" target="_blank">
+    
+
+
+      
+        MengTo /
+
+      Skills</a></p>
+				<p>
+      Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 HTML</span>
+						<span>⭐ 11932</span>
+						<span>🔱 1331</span>
+					</div>
+				<div class="stars-today">⭐ 3700 stars this month</div>
 				</div>
 			</div>
 	
@@ -316,32 +338,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 341364</span>
-						<span>🔱 30368</span>
+						<span>⭐ 341549</span>
+						<span>🔱 30385</span>
 					</div>
 				<div class="stars-today">⭐ 21489 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/MengTo/Skills" target="_blank">
-    
-
-
-      
-        MengTo /
-
-      Skills</a></p>
-				<p>
-      Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 HTML</span>
-						<span>⭐ 11708</span>
-						<span>🔱 1303</span>
-					</div>
-				<div class="stars-today">⭐ 3700 stars this month</div>
 				</div>
 			</div>
 	
@@ -360,8 +360,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 72489</span>
-						<span>🔱 3497</span>
+						<span>⭐ 72535</span>
+						<span>🔱 3498</span>
 					</div>
 				<div class="stars-today">⭐ 5531 stars this month</div>
 				</div>
@@ -382,8 +382,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 18164</span>
-						<span>🔱 1379</span>
+						<span>⭐ 18256</span>
+						<span>🔱 1385</span>
 					</div>
 				<div class="stars-today">⭐ 9511 stars this month</div>
 				</div>
