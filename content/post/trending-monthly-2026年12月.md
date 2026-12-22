@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-22T02:54:43Z
+date: 2026-12-22T10:51:55Z
 categories:
 - monthly
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 48873</span>
-						<span>🔱 17611</span>
+						<span>⭐ 49241</span>
+						<span>🔱 17737</span>
 					</div>
 				<div class="stars-today">⭐ 34294 stars this month</div>
 				</div>
@@ -52,8 +52,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 12643</span>
-						<span>🔱 1482</span>
+						<span>⭐ 12703</span>
+						<span>🔱 1486</span>
 					</div>
 				<div class="stars-today">⭐ 4655 stars this month</div>
 				</div>
@@ -74,8 +74,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 40200</span>
-						<span>🔱 3501</span>
+						<span>⭐ 40278</span>
+						<span>🔱 3507</span>
 					</div>
 				<div class="stars-today">⭐ 25257 stars this month</div>
 				</div>
@@ -96,32 +96,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 49529</span>
-						<span>🔱 11119</span>
+						<span>⭐ 49568</span>
+						<span>🔱 11164</span>
 					</div>
 				<div class="stars-today">⭐ 7051 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/mvanhorn/last30days-skill" target="_blank">
-    
-
-
-      
-        mvanhorn /
-
-      last30days-skill</a></p>
-				<p>
-      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 86535</span>
-						<span>🔱 7699</span>
-					</div>
-				<div class="stars-today">⭐ 15040 stars this month</div>
 				</div>
 			</div>
 	
@@ -140,32 +118,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 202458</span>
-						<span>🔱 13124</span>
+						<span>⭐ 203723</span>
+						<span>🔱 13220</span>
 					</div>
 				<div class="stars-today">⭐ 70792 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/pingdotgg/t3code" target="_blank">
+				<p><a href="https://github.com/mvanhorn/last30days-skill" target="_blank">
     
 
 
       
-        pingdotgg /
+        mvanhorn /
 
-      t3code</a></p>
+      last30days-skill</a></p>
 				<p>
-      The best way to control Claude Code, Codex and more from any computer or phone
+      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 107846</span>
-						<span>🔱 17959</span>
+						<span>🔠 Python</span>
+						<span>⭐ 86634</span>
+						<span>🔱 7712</span>
 					</div>
-				<div class="stars-today">⭐ 39454 stars this month</div>
+				<div class="stars-today">⭐ 15040 stars this month</div>
 				</div>
 			</div>
 	
@@ -184,76 +162,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 </span>
-						<span>⭐ 143895</span>
-						<span>🔱 15469</span>
+						<span>⭐ 144073</span>
+						<span>🔱 15480</span>
 					</div>
 				<div class="stars-today">⭐ 15657 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/HKUDS/CLI-Anything" target="_blank">
+				<p><a href="https://github.com/pingdotgg/t3code" target="_blank">
     
 
 
       
-        HKUDS /
+        pingdotgg /
 
-      CLI-Anything</a></p>
+      t3code</a></p>
 				<p>
-      "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 75206</span>
-						<span>🔱 6793</span>
-					</div>
-				<div class="stars-today">⭐ 13616 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/cursor/plugins" target="_blank">
-    
-
-
-      
-        cursor /
-
-      plugins</a></p>
-				<p>
-      Cursor plugin specification and official plugins
+      The best way to control Claude Code, Codex and more from any computer or phone
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 26953</span>
-						<span>🔱 2935</span>
+						<span>⭐ 108223</span>
+						<span>🔱 17990</span>
 					</div>
-				<div class="stars-today">⭐ 9011 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/google-labs-code/stitch-skills" target="_blank">
-    
-
-
-      
-        google-labs-code /
-
-      stitch-skills</a></p>
-				<p>
-      A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 18667</span>
-						<span>🔱 1659</span>
-					</div>
-				<div class="stars-today">⭐ 7539 stars this month</div>
+				<div class="stars-today">⭐ 39454 stars this month</div>
 				</div>
 			</div>
 	
@@ -272,10 +206,98 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 43706</span>
-						<span>🔱 2879</span>
+						<span>⭐ 43810</span>
+						<span>🔱 2887</span>
 					</div>
 				<div class="stars-today">⭐ 9475 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/cursor/plugins" target="_blank">
+    
+
+
+      
+        cursor /
+
+      plugins</a></p>
+				<p>
+      Cursor plugin specification and official plugins
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 27052</span>
+						<span>🔱 2948</span>
+					</div>
+				<div class="stars-today">⭐ 9011 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/MengTo/Skills" target="_blank">
+    
+
+
+      
+        MengTo /
+
+      Skills</a></p>
+				<p>
+      Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 HTML</span>
+						<span>⭐ 12831</span>
+						<span>🔱 1378</span>
+					</div>
+				<div class="stars-today">⭐ 4143 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/HKUDS/CLI-Anything" target="_blank">
+    
+
+
+      
+        HKUDS /
+
+      CLI-Anything</a></p>
+				<p>
+      "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 75272</span>
+						<span>🔱 6798</span>
+					</div>
+				<div class="stars-today">⭐ 13616 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/google-labs-code/stitch-skills" target="_blank">
+    
+
+
+      
+        google-labs-code /
+
+      stitch-skills</a></p>
+				<p>
+      A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 18695</span>
+						<span>🔱 1658</span>
+					</div>
+				<div class="stars-today">⭐ 7539 stars this month</div>
 				</div>
 			</div>
 	
@@ -294,8 +316,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 31715</span>
-						<span>🔱 4242</span>
+						<span>⭐ 31863</span>
+						<span>🔱 4259</span>
 					</div>
 				<div class="stars-today">⭐ 12331 stars this month</div>
 				</div>
@@ -316,32 +338,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 210607</span>
-						<span>🔱 24594</span>
+						<span>⭐ 210727</span>
+						<span>🔱 24602</span>
 					</div>
 				<div class="stars-today">⭐ 12731 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/MengTo/Skills" target="_blank">
-    
-
-
-      
-        MengTo /
-
-      Skills</a></p>
-				<p>
-      Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 HTML</span>
-						<span>⭐ 12537</span>
-						<span>🔱 1358</span>
-					</div>
-				<div class="stars-today">⭐ 4143 stars this month</div>
 				</div>
 			</div>
 	
@@ -360,54 +360,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 341887</span>
-						<span>🔱 30298</span>
+						<span>⭐ 342076</span>
+						<span>🔱 30316</span>
 					</div>
 				<div class="stars-today">⭐ 21084 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/LadybirdBrowser/ladybird" target="_blank">
+				<p><a href="https://github.com/heygen-com/hyperframes" target="_blank">
     
 
 
       
-        LadybirdBrowser /
+        heygen-com /
 
-      ladybird</a></p>
+      hyperframes</a></p>
 				<p>
-      Truly independent web browser
+      Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 72605</span>
-						<span>🔱 3501</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 111795</span>
+						<span>🔱 10500</span>
 					</div>
-				<div class="stars-today">⭐ 5655 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/kajisho5/ffmpeg-skill" target="_blank">
-    
-
-
-      
-        kajisho5 /
-
-      ffmpeg-skill</a></p>
-				<p>
-      Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 18412</span>
-						<span>🔱 1385</span>
-					</div>
-				<div class="stars-today">⭐ 9265 stars this month</div>
+				<div class="stars-today">⭐ 24240 stars this month</div>
 				</div>
 			</div>
 	

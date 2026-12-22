@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026-12-22
-date: 2026-12-22T02:54:43Z
+date: 2026-12-22T10:51:55Z
 categories:
 - daily
 keywords:
@@ -16,46 +16,24 @@ keywords:
 
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/sickn33/agentic-awesome-skills" target="_blank">
+				<p><a href="https://github.com/NVIDIA/NOCA" target="_blank">
     
 
 
       
-        sickn33 /
+        NVIDIA /
 
-      agentic-awesome-skills</a></p>
+      NOCA</a></p>
 				<p>
-      3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+      NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 53519</span>
-						<span>🔱 7707</span>
+						<span>⭐ 7026</span>
+						<span>🔱 675</span>
 					</div>
-				<div class="stars-today">⭐ 753 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/Leonxlnx/cinetic" target="_blank">
-    
-
-
-      
-        Leonxlnx /
-
-      cinetic</a></p>
-				<p>
-      Cinematic launch films and motion design from code, directed by your coding agent.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 9088</span>
-						<span>🔱 581</span>
-					</div>
-				<div class="stars-today">⭐ 1926 stars today</div>
+				<div class="stars-today">⭐ 3282 stars today</div>
 				</div>
 			</div>
 	
@@ -74,76 +52,98 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 6885</span>
-						<span>🔱 602</span>
+						<span>⭐ 7590</span>
+						<span>🔱 672</span>
 					</div>
 				<div class="stars-today">⭐ 1839 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/openhackai/OpenHack" target="_blank">
+				<p><a href="https://github.com/deepseek-ai/3FS" target="_blank">
     
 
 
       
-        openhackai /
+        deepseek-ai /
 
-      OpenHack</a></p>
+      3FS</a></p>
 				<p>
-      The #1 Open Source Pentest Harness
+       A high-performance distributed file system designed to address the challenges of AI training and inference workloads. 
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 4184</span>
-						<span>🔱 673</span>
+						<span>🔠 C++</span>
+						<span>⭐ 11877</span>
+						<span>🔱 1277</span>
 					</div>
-				<div class="stars-today">⭐ 1134 stars today</div>
+				<div class="stars-today">⭐ 396 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/debpalash/VoiceStudio" target="_blank">
+				<p><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank">
     
 
 
       
-        debpalash /
+        kalil0321 /
 
-      VoiceStudio</a></p>
+      reverse-api-engineer</a></p>
 				<p>
-      VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+      Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 133292</span>
-						<span>🔱 14985</span>
+						<span>⭐ 6875</span>
+						<span>🔱 725</span>
 					</div>
-				<div class="stars-today">⭐ 1640 stars today</div>
+				<div class="stars-today">⭐ 341 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/fastrepl/anarlog" target="_blank">
+				<p><a href="https://github.com/google/skills" target="_blank">
     
 
 
       
-        fastrepl /
+        google /
 
-      anarlog</a></p>
+      skills</a></p>
 				<p>
-      Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+      Agent Skills for Google products and technologies
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 12634</span>
-						<span>🔱 976</span>
+						<span>🔠 Python</span>
+						<span>⭐ 26518</span>
+						<span>🔱 2224</span>
 					</div>
-				<div class="stars-today">⭐ 793 stars today</div>
+				<div class="stars-today">⭐ 109 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/sickn33/agentic-awesome-skills" target="_blank">
+    
+
+
+      
+        sickn33 /
+
+      agentic-awesome-skills</a></p>
+				<p>
+      3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 53946</span>
+						<span>🔱 7747</span>
+					</div>
+				<div class="stars-today">⭐ 753 stars today</div>
 				</div>
 			</div>
 	
@@ -162,8 +162,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 41787</span>
-						<span>🔱 6706</span>
+						<span>⭐ 42059</span>
+						<span>🔱 6727</span>
 					</div>
 				<div class="stars-today">⭐ 311 stars today</div>
 				</div>
@@ -184,164 +184,74 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 11975</span>
-						<span>🔱 1833</span>
+						<span>⭐ 12215</span>
+						<span>🔱 1854</span>
 					</div>
 				<div class="stars-today">⭐ 678 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/scenario-labs/skills" target="_blank">
+				<p><a href="https://github.com/google-research/harness2" target="_blank">
     
 
 
       
-        scenario-labs /
+        google-research /
 
-      skills</a></p>
-				<p>
-      Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
-    </p>
+      harness2</a></p>
+				<p></p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 5746</span>
-						<span>🔱 544</span>
+						<span>⭐ 31931</span>
+						<span>🔱 3168</span>
 					</div>
-				<div class="stars-today">⭐ 115 stars today</div>
+				<div class="stars-today">⭐ 941 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/affaan-m/ECC" target="_blank">
+				<p><a href="https://github.com/alibaba/open-code-review" target="_blank">
     
 
 
       
-        affaan-m /
+        alibaba /
 
-      ECC</a></p>
+      open-code-review</a></p>
 				<p>
-      The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 326365</span>
-						<span>🔱 47661</span>
-					</div>
-				<div class="stars-today">⭐ 616 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/1jehuang/jcode" target="_blank">
-    
-
-
-      
-        1jehuang /
-
-      jcode</a></p>
-				<p>
-      High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 23470</span>
-						<span>🔱 2762</span>
-					</div>
-				<div class="stars-today">⭐ 442 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/HuskerMinion/techo5" target="_blank">
-    
-
-
-      
-        HuskerMinion /
-
-      techo5</a></p>
-				<p>
-      Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.
+      Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 1764</span>
-						<span>🔱 229</span>
+						<span>⭐ 59791</span>
+						<span>🔱 4637</span>
 					</div>
-				<div class="stars-today">⭐ 159 stars today</div>
+				<div class="stars-today">⭐ 55 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/HiveForensics-AI/knolo-core" target="_blank">
+				<p><a href="https://github.com/openhackai/OpenHack" target="_blank">
     
 
 
       
-        HiveForensics-AI /
+        openhackai /
 
-      knolo-core</a></p>
+      OpenHack</a></p>
 				<p>
-      The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
+      The #1 Open Source Pentest Harness
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 1222</span>
-						<span>🔱 365</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 4552</span>
+						<span>🔱 717</span>
 					</div>
-				<div class="stars-today">⭐ 471 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/deepseek-ai/3FS" target="_blank">
-    
-
-
-      
-        deepseek-ai /
-
-      3FS</a></p>
-				<p>
-       A high-performance distributed file system designed to address the challenges of AI training and inference workloads. 
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 C++</span>
-						<span>⭐ 11675</span>
-						<span>🔱 1267</span>
-					</div>
-				<div class="stars-today">⭐ 396 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/ZhuLinsen/daily_stock_analysis" target="_blank">
-    
-
-
-      
-        ZhuLinsen /
-
-      daily_stock_analysis</a></p>
-				<p>
-      LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 78216</span>
-						<span>🔱 60270</span>
-					</div>
-				<div class="stars-today">⭐ 137 stars today</div>
+				<div class="stars-today">⭐ 1134 stars today</div>
 				</div>
 			</div>
 	
@@ -360,10 +270,208 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 12537</span>
-						<span>🔱 1358</span>
+						<span>⭐ 12831</span>
+						<span>🔱 1378</span>
 					</div>
 				<div class="stars-today">⭐ 505 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/1jehuang/jcode" target="_blank">
+    
+
+
+      
+        1jehuang /
+
+      jcode</a></p>
+				<p>
+      High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 23600</span>
+						<span>🔱 2771</span>
+					</div>
+				<div class="stars-today">⭐ 442 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/twbs/bootstrap" target="_blank">
+    
+
+
+      
+        twbs /
+
+      bootstrap</a></p>
+				<p>
+      The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 175233</span>
+						<span>🔱 78665</span>
+					</div>
+				<div class="stars-today">⭐ 16 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank">
+    
+
+
+      
+        nextlevelbuilder /
+
+      ui-ux-pro-max-skill</a></p>
+				<p>
+      An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 166656</span>
+						<span>🔱 17468</span>
+					</div>
+				<div class="stars-today">⭐ 415 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/fastrepl/anarlog" target="_blank">
+    
+
+
+      
+        fastrepl /
+
+      anarlog</a></p>
+				<p>
+      Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 12889</span>
+						<span>🔱 988</span>
+					</div>
+				<div class="stars-today">⭐ 793 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/earendil-works/pi" target="_blank">
+    
+
+
+      
+        earendil-works /
+
+      pi</a></p>
+				<p>
+      AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 128256</span>
+						<span>🔱 16688</span>
+					</div>
+				<div class="stars-today">⭐ 310 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/Jakubantalik/transitions.dev" target="_blank">
+    
+
+
+      
+        Jakubantalik /
+
+      transitions.dev</a></p>
+				<p>
+      UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 HTML</span>
+						<span>⭐ 7195</span>
+						<span>🔱 349</span>
+					</div>
+				<div class="stars-today">⭐ 110 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/vitejs/vite" target="_blank">
+    
+
+
+      
+        vitejs /
+
+      vite</a></p>
+				<p>
+      Next generation frontend tooling. It's fast!
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 84636</span>
+						<span>🔱 9465</span>
+					</div>
+				<div class="stars-today">⭐ 32 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/Leonxlnx/cinetic" target="_blank">
+    
+
+
+      
+        Leonxlnx /
+
+      cinetic</a></p>
+				<p>
+      Cinematic launch films and motion design from code, directed by your coding agent.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 9751</span>
+						<span>🔱 609</span>
+					</div>
+				<div class="stars-today">⭐ 1926 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/hacksider/Deep-Live-Cam" target="_blank">
+    
+
+
+      
+        hacksider /
+
+      Deep-Live-Cam</a></p>
+				<p>
+      real time face swap and one-click video deepfake with only a single image
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 100286</span>
+						<span>🔱 14724</span>
+					</div>
+				<div class="stars-today">⭐ 412 stars today</div>
 				</div>
 			</div>
 	
