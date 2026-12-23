@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026-12-23
-date: 2026-12-23T16:54:16Z
+date: 2026-12-23T22:17:52Z
 categories:
 - daily
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 10627</span>
-						<span>🔱 886</span>
+						<span>⭐ 11042</span>
+						<span>🔱 914</span>
 					</div>
 				<div class="stars-today">⭐ 2976 stars today</div>
 				</div>
@@ -52,8 +52,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 8841</span>
-						<span>🔱 793</span>
+						<span>⭐ 8938</span>
+						<span>🔱 799</span>
 					</div>
 				<div class="stars-today">⭐ 1059 stars today</div>
 				</div>
@@ -74,10 +74,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 12450</span>
-						<span>🔱 1308</span>
+						<span>⭐ 12525</span>
+						<span>🔱 1314</span>
 					</div>
 				<div class="stars-today">⭐ 494 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank">
+    
+
+
+      
+        kalil0321 /
+
+      reverse-api-engineer</a></p>
+				<p>
+      Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 8487</span>
+						<span>🔱 845</span>
+					</div>
+				<div class="stars-today">⭐ 851 stars today</div>
 				</div>
 			</div>
 	
@@ -96,8 +118,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 27060</span>
-						<span>🔱 2254</span>
+						<span>⭐ 27137</span>
+						<span>🔱 2257</span>
 					</div>
 				<div class="stars-today">⭐ 430 stars today</div>
 				</div>
@@ -118,8 +140,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 42982</span>
-						<span>🔱 6784</span>
+						<span>⭐ 43111</span>
+						<span>🔱 6795</span>
 					</div>
 				<div class="stars-today">⭐ 744 stars today</div>
 				</div>
@@ -140,8 +162,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 12833</span>
-						<span>🔱 1896</span>
+						<span>⭐ 12895</span>
+						<span>🔱 1900</span>
 					</div>
 				<div class="stars-today">⭐ 508 stars today</div>
 				</div>
@@ -160,8 +182,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 32915</span>
-						<span>🔱 3234</span>
+						<span>⭐ 33022</span>
+						<span>🔱 3239</span>
 					</div>
 				<div class="stars-today">⭐ 839 stars today</div>
 				</div>
@@ -182,8 +204,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 60273</span>
-						<span>🔱 4674</span>
+						<span>⭐ 60326</span>
+						<span>🔱 4676</span>
 					</div>
 				<div class="stars-today">⭐ 419 stars today</div>
 				</div>
@@ -204,8 +226,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 5567</span>
-						<span>🔱 838</span>
+						<span>⭐ 5723</span>
+						<span>🔱 849</span>
 					</div>
 				<div class="stars-today">⭐ 821 stars today</div>
 				</div>
@@ -226,8 +248,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 13544</span>
-						<span>🔱 1414</span>
+						<span>⭐ 13645</span>
+						<span>🔱 1420</span>
 					</div>
 				<div class="stars-today">⭐ 571 stars today</div>
 				</div>
@@ -248,8 +270,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 23908</span>
-						<span>🔱 2786</span>
+						<span>⭐ 23950</span>
+						<span>🔱 2789</span>
 					</div>
 				<div class="stars-today">⭐ 269 stars today</div>
 				</div>
@@ -270,7 +292,7 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 175582</span>
+						<span>⭐ 175642</span>
 						<span>🔱 78596</span>
 					</div>
 				<div class="stars-today">⭐ 310 stars today</div>
@@ -292,8 +314,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 168212</span>
-						<span>🔱 17574</span>
+						<span>⭐ 168439</span>
+						<span>🔱 17596</span>
 					</div>
 				<div class="stars-today">⭐ 1255 stars today</div>
 				</div>
@@ -314,8 +336,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 13676</span>
-						<span>🔱 1026</span>
+						<span>⭐ 13785</span>
+						<span>🔱 1031</span>
 					</div>
 				<div class="stars-today">⭐ 648 stars today</div>
 				</div>
@@ -336,8 +358,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 128868</span>
-						<span>🔱 16753</span>
+						<span>⭐ 128938</span>
+						<span>🔱 16758</span>
 					</div>
 				<div class="stars-today">⭐ 534 stars today</div>
 				</div>
@@ -358,8 +380,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 7796</span>
-						<span>🔱 365</span>
+						<span>⭐ 7881</span>
+						<span>🔱 368</span>
 					</div>
 				<div class="stars-today">⭐ 495 stars today</div>
 				</div>
@@ -380,8 +402,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 84974</span>
-						<span>🔱 9349</span>
+						<span>⭐ 85025</span>
+						<span>🔱 9352</span>
 					</div>
 				<div class="stars-today">⭐ 291 stars today</div>
 				</div>
@@ -402,8 +424,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 11288</span>
-						<span>🔱 697</span>
+						<span>⭐ 11530</span>
+						<span>🔱 714</span>
 					</div>
 				<div class="stars-today">⭐ 1287 stars today</div>
 				</div>
@@ -424,8 +446,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 101333</span>
-						<span>🔱 14802</span>
+						<span>⭐ 101468</span>
+						<span>🔱 14810</span>
 					</div>
 				<div class="stars-today">⭐ 858 stars today</div>
 				</div>
