@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年第52周
-date: 2026-12-24T10:58:32Z
+date: 2026-12-24T17:57:08Z
 categories:
 - weekly
 keywords:
@@ -30,54 +30,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 11999</span>
-						<span>🔱 744</span>
+						<span>⭐ 12208</span>
+						<span>🔱 764</span>
 					</div>
 				<div class="stars-today">⭐ 9219 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/openai/plugins" target="_blank">
-    
-
-
-      
-        openai /
-
-      plugins</a></p>
-				<p>
-      OpenAI Plugins
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 13011</span>
-						<span>🔱 1512</span>
-					</div>
-				<div class="stars-today">⭐ 3459 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank">
-    
-
-
-      
-        shanraisshan /
-
-      claude-code-best-practice</a></p>
-				<p>
-      from vibe coding to agentic engineering - practice makes claude perfect
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 HTML</span>
-						<span>⭐ 75568</span>
-						<span>🔱 7311</span>
-					</div>
-				<div class="stars-today">⭐ 4733 stars this week</div>
 				</div>
 			</div>
 	
@@ -96,8 +52,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 12636</span>
-						<span>🔱 1324</span>
+						<span>⭐ 12675</span>
+						<span>🔱 1329</span>
 					</div>
 				<div class="stars-today">⭐ 1847 stars this week</div>
 				</div>
@@ -118,76 +74,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 13890</span>
-						<span>🔱 1040</span>
+						<span>⭐ 14036</span>
+						<span>🔱 1047</span>
 					</div>
 				<div class="stars-today">⭐ 3416 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/google-gemini/gemini-skills" target="_blank">
+				<p><a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank">
     
 
 
       
-        google-gemini /
+        shanraisshan /
 
-      gemini-skills</a></p>
+      claude-code-best-practice</a></p>
 				<p>
-      Skills for the Gemini API, SDK and model/agent interactions
+      from vibe coding to agentic engineering - practice makes claude perfect
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 7976</span>
-						<span>🔱 789</span>
+						<span>🔠 HTML</span>
+						<span>⭐ 75633</span>
+						<span>🔱 7320</span>
 					</div>
-				<div class="stars-today">⭐ 2498 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/BitterSecurity/Decepticon" target="_blank">
-    
-
-
-      
-        BitterSecurity /
-
-      Decepticon</a></p>
-				<p>
-      Autonomous Hacking Agent for Red Team
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 23383</span>
-						<span>🔱 3967</span>
-					</div>
-				<div class="stars-today">⭐ 5794 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/Ray-lea/Argus" target="_blank">
-    
-
-
-      
-        Ray-lea /
-
-      Argus</a></p>
-				<p>
-      现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 35465</span>
-						<span>🔱 1154</span>
-					</div>
-				<div class="stars-today">⭐ 11651 stars this week</div>
+				<div class="stars-today">⭐ 4733 stars this week</div>
 				</div>
 			</div>
 	
@@ -206,32 +118,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 9215</span>
-						<span>🔱 884</span>
+						<span>⭐ 9673</span>
+						<span>🔱 912</span>
 					</div>
 				<div class="stars-today">⭐ 2748 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/commaai/openpilot" target="_blank">
+				<p><a href="https://github.com/google-gemini/gemini-skills" target="_blank">
     
 
 
       
-        commaai /
+        google-gemini /
 
-      openpilot</a></p>
+      gemini-skills</a></p>
 				<p>
-      openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+      Skills for the Gemini API, SDK and model/agent interactions
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 66706</span>
-						<span>🔱 11703</span>
+						<span>⭐ 8019</span>
+						<span>🔱 793</span>
 					</div>
-				<div class="stars-today">⭐ 1937 stars this week</div>
+				<div class="stars-today">⭐ 2498 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/openai/plugins" target="_blank">
+    
+
+
+      
+        openai /
+
+      plugins</a></p>
+				<p>
+      OpenAI Plugins
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 13049</span>
+						<span>🔱 1517</span>
+					</div>
+				<div class="stars-today">⭐ 3459 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/Ray-lea/Argus" target="_blank">
+    
+
+
+      
+        Ray-lea /
+
+      Argus</a></p>
+				<p>
+      现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 35930</span>
+						<span>🔱 1170</span>
+					</div>
+				<div class="stars-today">⭐ 11651 stars this week</div>
 				</div>
 			</div>
 	
@@ -250,8 +206,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 43282</span>
-						<span>🔱 6812</span>
+						<span>⭐ 43355</span>
+						<span>🔱 6823</span>
 					</div>
 				<div class="stars-today">⭐ 2785 stars this week</div>
 				</div>
@@ -267,13 +223,13 @@ keywords:
 
       agentic-awesome-skills</a></p>
 				<p>
-      3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+      3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 54814</span>
-						<span>🔱 7834</span>
+						<span>⭐ 54871</span>
+						<span>🔱 7842</span>
 					</div>
 				<div class="stars-today">⭐ 2983 stars this week</div>
 				</div>
@@ -294,32 +250,98 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 16627</span>
-						<span>🔱 3381</span>
+						<span>⭐ 16681</span>
+						<span>🔱 3387</span>
 					</div>
 				<div class="stars-today">⭐ 2008 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/mattpocock/skills" target="_blank">
+				<p><a href="https://github.com/anomalyco/rune" target="_blank">
     
 
 
       
-        mattpocock /
+        anomalyco /
 
-      skills</a></p>
+      rune</a></p>
 				<p>
-      Skills for Real Engineers. Straight from my .agents directory.
+      Rune: Native UI framework
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 356575</span>
-						<span>🔱 30197</span>
+						<span>🔠 Rust</span>
+						<span>⭐ 14408</span>
+						<span>🔱 654</span>
 					</div>
-				<div class="stars-today">⭐ 7195 stars this week</div>
+				<div class="stars-today">⭐ 3396 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/commaai/openpilot" target="_blank">
+    
+
+
+      
+        commaai /
+
+      openpilot</a></p>
+				<p>
+      openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 66729</span>
+						<span>🔱 11704</span>
+					</div>
+				<div class="stars-today">⭐ 1937 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/immich-app/immich" target="_blank">
+    
+
+
+      
+        immich-app /
+
+      immich</a></p>
+				<p>
+      High performance self-hosted photo and video management solution.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 123851</span>
+						<span>🔱 8067</span>
+					</div>
+				<div class="stars-today">⭐ 2189 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/NVIDIA/garak" target="_blank">
+    
+
+
+      
+        NVIDIA /
+
+      garak</a></p>
+				<p>
+      the LLM vulnerability scanner
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 12984</span>
+						<span>🔱 1919</span>
+					</div>
+				<div class="stars-today">⭐ 2364 stars this week</div>
 				</div>
 			</div>
 	

@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-24T10:58:32Z
+date: 2026-12-24T17:57:08Z
 categories:
 - monthly
 keywords:
@@ -30,32 +30,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 51207</span>
-						<span>🔱 18464</span>
+						<span>⭐ 51461</span>
+						<span>🔱 18576</span>
 					</div>
 				<div class="stars-today">⭐ 33801 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/openai/plugins" target="_blank">
-    
-
-
-      
-        openai /
-
-      plugins</a></p>
-				<p>
-      OpenAI Plugins
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 13011</span>
-						<span>🔱 1512</span>
-					</div>
-				<div class="stars-today">⭐ 4867 stars this month</div>
 				</div>
 			</div>
 	
@@ -74,32 +52,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 49786</span>
-						<span>🔱 11303</span>
+						<span>⭐ 49818</span>
+						<span>🔱 11324</span>
 					</div>
 				<div class="stars-today">⭐ 7204 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank">
+				<p><a href="https://github.com/openai/plugins" target="_blank">
     
 
 
       
-        elementalsouls /
+        openai /
 
-      Claude-BugHunter</a></p>
+      plugins</a></p>
 				<p>
-      A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+      OpenAI Plugins
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 40675</span>
-						<span>🔱 3526</span>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 13049</span>
+						<span>🔱 1517</span>
 					</div>
-				<div class="stars-today">⭐ 22094 stars this month</div>
+				<div class="stars-today">⭐ 4867 stars this month</div>
 				</div>
 			</div>
 	
@@ -118,10 +96,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 209558</span>
-						<span>🔱 13603</span>
+						<span>⭐ 210374</span>
+						<span>🔱 13655</span>
 					</div>
 				<div class="stars-today">⭐ 74100 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/langbot-app/LangBot" target="_blank">
+    
+
+
+      
+        langbot-app /
+
+      LangBot</a></p>
+				<p>
+      AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 26895</span>
+						<span>🔱 2541</span>
+					</div>
+				<div class="stars-today">⭐ 7733 stars this month</div>
 				</div>
 			</div>
 	
@@ -140,8 +140,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 87229</span>
-						<span>🔱 7758</span>
+						<span>⭐ 87315</span>
+						<span>🔱 7763</span>
 					</div>
 				<div class="stars-today">⭐ 14246 stars this month</div>
 				</div>
@@ -162,8 +162,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 </span>
-						<span>⭐ 145454</span>
-						<span>🔱 15576</span>
+						<span>⭐ 145654</span>
+						<span>🔱 15592</span>
 					</div>
 				<div class="stars-today">⭐ 16540 stars this month</div>
 				</div>
@@ -184,10 +184,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 7976</span>
-						<span>🔱 789</span>
+						<span>⭐ 8019</span>
+						<span>🔱 793</span>
 					</div>
 				<div class="stars-today">⭐ 3336 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank">
+    
+
+
+      
+        elementalsouls /
+
+      Claude-BugHunter</a></p>
+				<p>
+      A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 40727</span>
+						<span>🔱 3527</span>
+					</div>
+				<div class="stars-today">⭐ 22094 stars this month</div>
 				</div>
 			</div>
 	
@@ -206,8 +228,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 13818</span>
-						<span>🔱 1436</span>
+						<span>⭐ 13872</span>
+						<span>🔱 1442</span>
 					</div>
 				<div class="stars-today">⭐ 5386 stars this month</div>
 				</div>
@@ -228,8 +250,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 44243</span>
-						<span>🔱 2912</span>
+						<span>⭐ 44297</span>
+						<span>🔱 2918</span>
 					</div>
 				<div class="stars-today">⭐ 9936 stars this month</div>
 				</div>
@@ -250,142 +272,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 27498</span>
-						<span>🔱 3008</span>
+						<span>⭐ 27555</span>
+						<span>🔱 3019</span>
 					</div>
 				<div class="stars-today">⭐ 8802 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/pingdotgg/t3code" target="_blank">
-    
-
-
-      
-        pingdotgg /
-
-      t3code</a></p>
-				<p>
-      The best way to control Claude Code, Codex and more from any computer or phone
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 110293</span>
-						<span>🔱 18258</span>
-					</div>
-				<div class="stars-today">⭐ 37026 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/HKUDS/CLI-Anything" target="_blank">
-    
-
-
-      
-        HKUDS /
-
-      CLI-Anything</a></p>
-				<p>
-      "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 75686</span>
-						<span>🔱 6832</span>
-					</div>
-				<div class="stars-today">⭐ 12567 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/lemomo-ai/lemo-opuscar" target="_blank">
-    
-
-
-      
-        lemomo-ai /
-
-      lemo-opuscar</a></p>
-				<p>
-      A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 32760</span>
-						<span>🔱 4350</span>
-					</div>
-				<div class="stars-today">⭐ 12417 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/google-labs-code/stitch-skills" target="_blank">
-    
-
-
-      
-        google-labs-code /
-
-      stitch-skills</a></p>
-				<p>
-      A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 18885</span>
-						<span>🔱 1651</span>
-					</div>
-				<div class="stars-today">⭐ 6836 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/heygen-com/hyperframes" target="_blank">
-    
-
-
-      
-        heygen-com /
-
-      hyperframes</a></p>
-				<p>
-      Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 113176</span>
-						<span>🔱 10672</span>
-					</div>
-				<div class="stars-today">⭐ 24469 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/anthropics/skills" target="_blank">
-    
-
-
-      
-        anthropics /
-
-      skills</a></p>
-				<p>
-      Public repository for Agent Skills
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 211489</span>
-						<span>🔱 24676</span>
-					</div>
-				<div class="stars-today">⭐ 12468 stars this month</div>
 				</div>
 			</div>
 	
@@ -404,10 +294,120 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 25137</span>
-						<span>🔱 1656</span>
+						<span>⭐ 25226</span>
+						<span>🔱 1660</span>
 					</div>
 				<div class="stars-today">⭐ 9639 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/wondelai/skills" target="_blank">
+    
+
+
+      
+        wondelai /
+
+      skills</a></p>
+				<p>
+      Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 3828</span>
+						<span>🔱 380</span>
+					</div>
+				<div class="stars-today">⭐ 1007 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/pingdotgg/t3code" target="_blank">
+    
+
+
+      
+        pingdotgg /
+
+      t3code</a></p>
+				<p>
+      The best way to control Claude Code, Codex and more from any computer or phone
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 110675</span>
+						<span>🔱 18315</span>
+					</div>
+				<div class="stars-today">⭐ 37026 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/google-labs-code/stitch-skills" target="_blank">
+    
+
+
+      
+        google-labs-code /
+
+      stitch-skills</a></p>
+				<p>
+      A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 18919</span>
+						<span>🔱 1653</span>
+					</div>
+				<div class="stars-today">⭐ 6836 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/anthropics/skills" target="_blank">
+    
+
+
+      
+        anthropics /
+
+      skills</a></p>
+				<p>
+      Public repository for Agent Skills
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 211712</span>
+						<span>🔱 24690</span>
+					</div>
+				<div class="stars-today">⭐ 12468 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/lemomo-ai/lemo-opuscar" target="_blank">
+    
+
+
+      
+        lemomo-ai /
+
+      lemo-opuscar</a></p>
+				<p>
+      A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 32904</span>
+						<span>🔱 4367</span>
+					</div>
+				<div class="stars-today">⭐ 12417 stars this month</div>
 				</div>
 			</div>
 	

@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026-12-24
-date: 2026-12-24T10:58:31Z
+date: 2026-12-24T17:57:07Z
 categories:
 - daily
 keywords:
@@ -14,292 +14,6 @@ keywords:
 	<main class="container">
         <div class="repo-list" id="repoList">
 
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/mlflow/mlflow" target="_blank">
-    
-
-
-      
-        mlflow /
-
-      mlflow</a></p>
-				<p>
-      The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 30037</span>
-						<span>🔱 6822</span>
-					</div>
-				<div class="stars-today">⭐ 14 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/pydantic/pydantic" target="_blank">
-    
-
-
-      
-        pydantic /
-
-      pydantic</a></p>
-				<p>
-      Data validation using Python type hints
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 30417</span>
-						<span>🔱 3412</span>
-					</div>
-				<div class="stars-today">⭐ 34 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/apache/kafka" target="_blank">
-    
-
-
-      
-        apache /
-
-      kafka</a></p>
-				<p>
-      Apache Kafka - A distributed event streaming platform
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Java</span>
-						<span>⭐ 34536</span>
-						<span>🔱 15796</span>
-					</div>
-				<div class="stars-today">⭐ 17 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/solidjs/solid" target="_blank">
-    
-
-
-      
-        solidjs /
-
-      solid</a></p>
-				<p>
-      A declarative, efficient, and flexible JavaScript library for building user interfaces.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 37275</span>
-						<span>🔱 1266</span>
-					</div>
-				<div class="stars-today">⭐ 1 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/sveltejs/svelte" target="_blank">
-    
-
-
-      
-        sveltejs /
-
-      svelte</a></p>
-				<p>
-      web development for the rest of us
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 90314</span>
-						<span>🔱 5442</span>
-					</div>
-				<div class="stars-today">⭐ 24 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/golang/go" target="_blank">
-    
-
-
-      
-        golang /
-
-      go</a></p>
-				<p>
-      The Go programming language
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 138490</span>
-						<span>🔱 19596</span>
-					</div>
-				<div class="stars-today">⭐ 45 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/dmlc/xgboost" target="_blank">
-    
-
-
-      
-        dmlc /
-
-      xgboost</a></p>
-				<p>
-      Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 C++</span>
-						<span>⭐ 29230</span>
-						<span>🔱 9050</span>
-					</div>
-				<div class="stars-today">⭐ 5 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/vllm-project/vllm" target="_blank">
-    
-
-
-      
-        vllm-project /
-
-      vllm</a></p>
-				<p>
-      A high-throughput and memory-efficient inference and serving engine for LLMs
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 99506</span>
-						<span>🔱 26747</span>
-					</div>
-				<div class="stars-today">⭐ 55 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/n8n-io/n8n" target="_blank">
-    
-
-
-      
-        n8n-io /
-
-      n8n</a></p>
-				<p>
-      Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 215332</span>
-						<span>🔱 61978</span>
-					</div>
-				<div class="stars-today">⭐ 139 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/electron/electron" target="_blank">
-    
-
-
-      
-        electron /
-
-      electron</a></p>
-				<p>
-       Build cross-platform desktop apps with JavaScript, HTML, and CSS
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 C++</span>
-						<span>⭐ 124602</span>
-						<span>🔱 18011</span>
-					</div>
-				<div class="stars-today">⭐ 17 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/eslint/eslint" target="_blank">
-    
-
-
-      
-        eslint /
-
-      eslint</a></p>
-				<p>
-      Find and fix problems in your JavaScript code.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 27814</span>
-						<span>🔱 5241</span>
-					</div>
-				<div class="stars-today">⭐ 4 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/ruvnet/RuView" target="_blank">
-    
-
-
-      
-        ruvnet /
-
-      RuView</a></p>
-				<p>
-      π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 110306</span>
-						<span>🔱 14199</span>
-					</div>
-				<div class="stars-today">⭐ 649 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/gohugoio/hugo" target="_blank">
-    
-
-
-      
-        gohugoio /
-
-      hugo</a></p>
-				<p>
-      The world’s fastest framework for building websites.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 91042</span>
-						<span>🔱 8496</span>
-					</div>
-				<div class="stars-today">⭐ 14 stars today</div>
-				</div>
-			</div>
 	
 			<div class="repo-card">
 				<p><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank">
@@ -316,76 +30,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 169090</span>
-						<span>🔱 17644</span>
+						<span>⭐ 169638</span>
+						<span>🔱 17688</span>
 					</div>
-				<div class="stars-today">⭐ 1249 stars today</div>
+				<div class="stars-today">⭐ 1267 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/mongodb/mongo" target="_blank">
+				<p><a href="https://github.com/google-gemini/demolab" target="_blank">
     
 
 
       
-        mongodb /
+        google-gemini /
 
-      mongo</a></p>
+      demolab</a></p>
 				<p>
-      The MongoDB Database
+      Skills, prompts, and scripts used to build and reproduce Gemini model demos
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 C++</span>
-						<span>⭐ 28843</span>
-						<span>🔱 5873</span>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 9215</span>
+						<span>🔱 583</span>
 					</div>
-				<div class="stars-today">⭐ 7 stars today</div>
+				<div class="stars-today">⭐ 550 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/keycloak/keycloak" target="_blank">
+				<p><a href="https://github.com/google/skills" target="_blank">
     
 
 
       
-        keycloak /
+        google /
 
-      keycloak</a></p>
+      skills</a></p>
 				<p>
-      Open Source Identity and Access Management For Modern Applications and Services
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Java</span>
-						<span>⭐ 38720</span>
-						<span>🔱 9425</span>
-					</div>
-				<div class="stars-today">⭐ 23 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank">
-    
-
-
-      
-        kalil0321 /
-
-      reverse-api-engineer</a></p>
-				<p>
-      Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+      Agent Skills for Google products and technologies
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 9215</span>
-						<span>🔱 884</span>
+						<span>⭐ 27327</span>
+						<span>🔱 2267</span>
 					</div>
-				<div class="stars-today">⭐ 851 stars today</div>
+				<div class="stars-today">⭐ 265 stars today</div>
 				</div>
 			</div>
 	
@@ -404,10 +96,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 11645</span>
-						<span>🔱 964</span>
+						<span>⭐ 12035</span>
+						<span>🔱 1004</span>
 					</div>
-				<div class="stars-today">⭐ 2957 stars today</div>
+				<div class="stars-today">⭐ 1654 stars today</div>
 				</div>
 			</div>
 	
@@ -426,32 +118,98 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 129158</span>
-						<span>🔱 16789</span>
+						<span>⭐ 129302</span>
+						<span>🔱 16801</span>
 					</div>
-				<div class="stars-today">⭐ 526 stars today</div>
+				<div class="stars-today">⭐ 424 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/appwrite/appwrite" target="_blank">
+				<p><a href="https://github.com/stablyai/orca" target="_blank">
     
 
 
       
-        appwrite /
+        stablyai /
 
-      appwrite</a></p>
+      orca</a></p>
 				<p>
-      The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more
+      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 59330</span>
-						<span>🔱 5943</span>
+						<span>⭐ 210374</span>
+						<span>🔱 13655</span>
 					</div>
-				<div class="stars-today">⭐ 34 stars today</div>
+				<div class="stars-today">⭐ 3015 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank">
+    
+
+
+      
+        kalil0321 /
+
+      reverse-api-engineer</a></p>
+				<p>
+      Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 9671</span>
+						<span>🔱 912</span>
+					</div>
+				<div class="stars-today">⭐ 851 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/f/prompts.chat" target="_blank">
+    
+
+
+      
+        f /
+
+      prompts.chat</a></p>
+				<p>
+      f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 MDX</span>
+						<span>⭐ 180937</span>
+						<span>🔱 22917</span>
+					</div>
+				<div class="stars-today">⭐ 146 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/hacksider/Deep-Live-Cam" target="_blank">
+    
+
+
+      
+        hacksider /
+
+      Deep-Live-Cam</a></p>
+				<p>
+      real time face swap and one-click video deepfake with only a single image
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 101757</span>
+						<span>🔱 14835</span>
+					</div>
+				<div class="stars-today">⭐ 447 stars today</div>
 				</div>
 			</div>
 	
@@ -470,54 +228,186 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 60621</span>
-						<span>🔱 4686</span>
+						<span>⭐ 60746</span>
+						<span>🔱 4698</span>
 					</div>
-				<div class="stars-today">⭐ 414 stars today</div>
+				<div class="stars-today">⭐ 440 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/mrdoob/three.js" target="_blank">
+				<p><a href="https://github.com/BerriAI/litellm" target="_blank">
     
 
 
       
-        mrdoob /
+        BerriAI /
 
-      three.js</a></p>
+      litellm</a></p>
 				<p>
-      JavaScript 3D Library.
+      The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 122494</span>
-						<span>🔱 37475</span>
+						<span>🔠 Python</span>
+						<span>⭐ 65736</span>
+						<span>🔱 14375</span>
 					</div>
-				<div class="stars-today">⭐ 150 stars today</div>
+				<div class="stars-today">⭐ 80 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/evanw/esbuild" target="_blank">
+				<p><a href="https://github.com/fastrepl/anarlog" target="_blank">
     
 
 
       
-        evanw /
+        fastrepl /
 
-      esbuild</a></p>
+      anarlog</a></p>
 				<p>
-      An extremely fast bundler for the web
+      Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 40387</span>
-						<span>🔱 1449</span>
+						<span>🔠 Rust</span>
+						<span>⭐ 14036</span>
+						<span>🔱 1047</span>
 					</div>
-				<div class="stars-today">⭐ 4 stars today</div>
+				<div class="stars-today">⭐ 378 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/anthropics/skills" target="_blank">
+    
+
+
+      
+        anthropics /
+
+      skills</a></p>
+				<p>
+      Public repository for Agent Skills
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 211711</span>
+						<span>🔱 24690</span>
+					</div>
+				<div class="stars-today">⭐ 417 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/pingdotgg/t3code" target="_blank">
+    
+
+
+      
+        pingdotgg /
+
+      t3code</a></p>
+				<p>
+      The best way to control Claude Code, Codex and more from any computer or phone
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 110674</span>
+						<span>🔱 18315</span>
+					</div>
+				<div class="stars-today">⭐ 1050 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/anthropics/sandbox-runtime" target="_blank">
+    
+
+
+      
+        anthropics /
+
+      sandbox-runtime</a></p>
+				<p>
+      A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 8272</span>
+						<span>🔱 747</span>
+					</div>
+				<div class="stars-today">⭐ 429 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/pydantic/monty" target="_blank">
+    
+
+
+      
+        pydantic /
+
+      monty</a></p>
+				<p>
+      A secure Python sandbox, written in Rust, for code written by AI.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 9806</span>
+						<span>🔱 580</span>
+					</div>
+				<div class="stars-today">⭐ 124 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/Thysrael/Horizon" target="_blank">
+    
+
+
+      
+        Thysrael /
+
+      Horizon</a></p>
+				<p>
+      📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 16775</span>
+						<span>🔱 2446</span>
+					</div>
+				<div class="stars-today">⭐ 360 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/x119/OpenIHU" target="_blank">
+    
+
+
+      
+        x119 /
+
+      OpenIHU</a></p>
+				<p>
+      Take control of your Volvo. 
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 205</span>
+						<span>🔱 50</span>
+					</div>
+				<div class="stars-today">⭐ 37 stars today</div>
 				</div>
 			</div>
 	
