@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-24T17:57:08Z
+date: 2026-12-24T23:48:27Z
 categories:
 - monthly
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 51461</span>
-						<span>🔱 18576</span>
+						<span>⭐ 51655</span>
+						<span>🔱 18633</span>
 					</div>
 				<div class="stars-today">⭐ 33801 stars this month</div>
 				</div>
@@ -52,8 +52,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 49818</span>
-						<span>🔱 11324</span>
+						<span>⭐ 49836</span>
+						<span>🔱 11331</span>
 					</div>
 				<div class="stars-today">⭐ 7204 stars this month</div>
 				</div>
@@ -74,8 +74,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 13049</span>
-						<span>🔱 1517</span>
+						<span>⭐ 13070</span>
+						<span>🔱 1519</span>
 					</div>
 				<div class="stars-today">⭐ 4867 stars this month</div>
 				</div>
@@ -96,8 +96,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 210374</span>
-						<span>🔱 13655</span>
+						<span>⭐ 210705</span>
+						<span>🔱 13673</span>
 					</div>
 				<div class="stars-today">⭐ 74100 stars this month</div>
 				</div>
@@ -118,8 +118,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 26895</span>
-						<span>🔱 2541</span>
+						<span>⭐ 26926</span>
+						<span>🔱 2543</span>
 					</div>
 				<div class="stars-today">⭐ 7733 stars this month</div>
 				</div>
@@ -140,8 +140,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 87315</span>
-						<span>🔱 7763</span>
+						<span>⭐ 87358</span>
+						<span>🔱 7769</span>
 					</div>
 				<div class="stars-today">⭐ 14246 stars this month</div>
 				</div>
@@ -162,8 +162,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 </span>
-						<span>⭐ 145654</span>
-						<span>🔱 15592</span>
+						<span>⭐ 145800</span>
+						<span>🔱 15601</span>
 					</div>
 				<div class="stars-today">⭐ 16540 stars this month</div>
 				</div>
@@ -184,8 +184,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 8019</span>
-						<span>🔱 793</span>
+						<span>⭐ 8052</span>
+						<span>🔱 794</span>
 					</div>
 				<div class="stars-today">⭐ 3336 stars this month</div>
 				</div>
@@ -206,8 +206,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 40727</span>
-						<span>🔱 3527</span>
+						<span>⭐ 40764</span>
+						<span>🔱 3529</span>
 					</div>
 				<div class="stars-today">⭐ 22094 stars this month</div>
 				</div>
@@ -228,8 +228,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 13872</span>
-						<span>🔱 1442</span>
+						<span>⭐ 13892</span>
+						<span>🔱 1444</span>
 					</div>
 				<div class="stars-today">⭐ 5386 stars this month</div>
 				</div>
@@ -250,8 +250,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 44297</span>
-						<span>🔱 2918</span>
+						<span>⭐ 44326</span>
+						<span>🔱 2921</span>
 					</div>
 				<div class="stars-today">⭐ 9936 stars this month</div>
 				</div>
@@ -272,7 +272,7 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 27555</span>
+						<span>⭐ 27572</span>
 						<span>🔱 3019</span>
 					</div>
 				<div class="stars-today">⭐ 8802 stars this month</div>
@@ -294,8 +294,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 25226</span>
-						<span>🔱 1660</span>
+						<span>⭐ 25290</span>
+						<span>🔱 1663</span>
 					</div>
 				<div class="stars-today">⭐ 9639 stars this month</div>
 				</div>
@@ -316,7 +316,7 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 3828</span>
+						<span>⭐ 3852</span>
 						<span>🔱 380</span>
 					</div>
 				<div class="stars-today">⭐ 1007 stars this month</div>
@@ -338,8 +338,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 110675</span>
-						<span>🔱 18315</span>
+						<span>⭐ 110964</span>
+						<span>🔱 18347</span>
 					</div>
 				<div class="stars-today">⭐ 37026 stars this month</div>
 				</div>
@@ -360,7 +360,7 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 18919</span>
+						<span>⭐ 18934</span>
 						<span>🔱 1653</span>
 					</div>
 				<div class="stars-today">⭐ 6836 stars this month</div>
@@ -382,8 +382,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 211712</span>
-						<span>🔱 24690</span>
+						<span>⭐ 211864</span>
+						<span>🔱 24700</span>
 					</div>
 				<div class="stars-today">⭐ 12468 stars this month</div>
 				</div>
@@ -404,8 +404,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 32904</span>
-						<span>🔱 4367</span>
+						<span>⭐ 32975</span>
+						<span>🔱 4372</span>
 					</div>
 				<div class="stars-today">⭐ 12417 stars this month</div>
 				</div>
