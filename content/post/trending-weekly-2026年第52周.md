@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年第52周
-date: 2026-12-23T22:17:52Z
+date: 2026-12-24T03:44:35Z
 categories:
 - weekly
 keywords:
@@ -30,10 +30,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 11530</span>
-						<span>🔱 714</span>
+						<span>⭐ 11738</span>
+						<span>🔱 728</span>
 					</div>
-				<div class="stars-today">⭐ 8028 stars this week</div>
+				<div class="stars-today">⭐ 9219 stars this week</div>
 				</div>
 			</div>
 	
@@ -52,10 +52,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 12927</span>
-						<span>🔱 1507</span>
+						<span>⭐ 12959</span>
+						<span>🔱 1508</span>
 					</div>
-				<div class="stars-today">⭐ 3920 stars this week</div>
+				<div class="stars-today">⭐ 3459 stars this week</div>
 				</div>
 			</div>
 	
@@ -74,32 +74,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 75423</span>
-						<span>🔱 7297</span>
+						<span>⭐ 75483</span>
+						<span>🔱 7303</span>
 					</div>
-				<div class="stars-today">⭐ 5211 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/BitterSecurity/Decepticon" target="_blank">
-    
-
-
-      
-        BitterSecurity /
-
-      Decepticon</a></p>
-				<p>
-      Autonomous Hacking Agent for Red Team
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 23148</span>
-						<span>🔱 3927</span>
-					</div>
-				<div class="stars-today">⭐ 7614 stars this week</div>
+				<div class="stars-today">⭐ 4733 stars this week</div>
 				</div>
 			</div>
 	
@@ -118,98 +96,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 12525</span>
-						<span>🔱 1314</span>
+						<span>⭐ 12582</span>
+						<span>🔱 1322</span>
 					</div>
-				<div class="stars-today">⭐ 1383 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/danieldaeschle/rusty-teams" target="_blank">
-    
-
-
-      
-        danieldaeschle /
-
-      rusty-teams</a></p>
-				<p>
-      A fast, native Microsoft Teams chat client.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 3850</span>
-						<span>🔱 419</span>
-					</div>
-				<div class="stars-today">⭐ 2253 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/Ray-lea/Argus" target="_blank">
-    
-
-
-      
-        Ray-lea /
-
-      Argus</a></p>
-				<p>
-      现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 34531</span>
-						<span>🔱 1126</span>
-					</div>
-				<div class="stars-today">⭐ 11708 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/google-gemini/gemini-skills" target="_blank">
-    
-
-
-      
-        google-gemini /
-
-      gemini-skills</a></p>
-				<p>
-      Skills for the Gemini API, SDK and model/agent interactions
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 7876</span>
-						<span>🔱 778</span>
-					</div>
-				<div class="stars-today">⭐ 2379 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/twobirdsfly/Hentai-Park" target="_blank">
-    
-
-
-      
-        twobirdsfly /
-
-      Hentai-Park</a></p>
-				<p>
-      跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 24880</span>
-						<span>🔱 2414</span>
-					</div>
-				<div class="stars-today">⭐ 7768 stars this week</div>
+				<div class="stars-today">⭐ 1847 stars this week</div>
 				</div>
 			</div>
 	
@@ -228,32 +118,98 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 13785</span>
-						<span>🔱 1031</span>
+						<span>⭐ 13837</span>
+						<span>🔱 1034</span>
 					</div>
-				<div class="stars-today">⭐ 2823 stars this week</div>
+				<div class="stars-today">⭐ 3416 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/mattpocock/skills" target="_blank">
+				<p><a href="https://github.com/google-gemini/gemini-skills" target="_blank">
     
 
 
       
-        mattpocock /
+        google-gemini /
 
-      skills</a></p>
+      gemini-skills</a></p>
 				<p>
-      Skills for Real Engineers. Straight from my .agents directory.
+      Skills for the Gemini API, SDK and model/agent interactions
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 356173</span>
-						<span>🔱 30159</span>
+						<span>🔠 Python</span>
+						<span>⭐ 7907</span>
+						<span>🔱 779</span>
 					</div>
-				<div class="stars-today">⭐ 7707 stars this week</div>
+				<div class="stars-today">⭐ 2498 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/BitterSecurity/Decepticon" target="_blank">
+    
+
+
+      
+        BitterSecurity /
+
+      Decepticon</a></p>
+				<p>
+      Autonomous Hacking Agent for Red Team
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 23236</span>
+						<span>🔱 3951</span>
+					</div>
+				<div class="stars-today">⭐ 5794 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/Ray-lea/Argus" target="_blank">
+    
+
+
+      
+        Ray-lea /
+
+      Argus</a></p>
+				<p>
+      现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 34889</span>
+						<span>🔱 1137</span>
+					</div>
+				<div class="stars-today">⭐ 11651 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank">
+    
+
+
+      
+        kalil0321 /
+
+      reverse-api-engineer</a></p>
+				<p>
+      Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 8788</span>
+						<span>🔱 870</span>
+					</div>
+				<div class="stars-today">⭐ 2748 stars this week</div>
 				</div>
 			</div>
 	
@@ -272,54 +228,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 66650</span>
-						<span>🔱 11700</span>
+						<span>⭐ 66673</span>
+						<span>🔱 11704</span>
 					</div>
-				<div class="stars-today">⭐ 2160 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/horizon-rust/horizon" target="_blank">
-    
-
-
-      
-        horizon-rust /
-
-      horizon</a></p>
-				<p>
-      Minecraft 26.4 rewritten in Rust.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 15962</span>
-						<span>🔱 2651</span>
-					</div>
-				<div class="stars-today">⭐ 2217 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/0x4m4/hexstrike-ai" target="_blank">
-    
-
-
-      
-        0x4m4 /
-
-      hexstrike-ai</a></p>
-				<p>
-      HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 16552</span>
-						<span>🔱 3373</span>
-					</div>
-				<div class="stars-today">⭐ 1867 stars this week</div>
+				<div class="stars-today">⭐ 1937 stars this week</div>
 				</div>
 			</div>
 	
@@ -338,10 +250,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 43111</span>
-						<span>🔱 6795</span>
+						<span>⭐ 43184</span>
+						<span>🔱 6800</span>
 					</div>
-				<div class="stars-today">⭐ 2103 stars this week</div>
+				<div class="stars-today">⭐ 2785 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/sickn33/agentic-awesome-skills" target="_blank">
+    
+
+
+      
+        sickn33 /
+
+      agentic-awesome-skills</a></p>
+				<p>
+      3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 54729</span>
+						<span>🔱 7823</span>
+					</div>
+				<div class="stars-today">⭐ 2983 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/0x4m4/hexstrike-ai" target="_blank">
+    
+
+
+      
+        0x4m4 /
+
+      hexstrike-ai</a></p>
+				<p>
+      HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 16580</span>
+						<span>🔱 3376</span>
+					</div>
+				<div class="stars-today">⭐ 2008 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/mattpocock/skills" target="_blank">
+    
+
+
+      
+        mattpocock /
+
+      skills</a></p>
+				<p>
+      Skills for Real Engineers. Straight from my .agents directory.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Shell</span>
+						<span>⭐ 356328</span>
+						<span>🔱 30179</span>
+					</div>
+				<div class="stars-today">⭐ 7195 stars this week</div>
 				</div>
 			</div>
 	

@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-23T22:17:52Z
+date: 2026-12-24T03:44:36Z
 categories:
 - monthly
 keywords:
@@ -30,10 +30,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 50725</span>
-						<span>🔱 18289</span>
+						<span>⭐ 50929</span>
+						<span>🔱 18345</span>
 					</div>
-				<div class="stars-today">⭐ 34089 stars this month</div>
+				<div class="stars-today">⭐ 33801 stars this month</div>
 				</div>
 			</div>
 	
@@ -52,32 +52,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 12927</span>
-						<span>🔱 1507</span>
+						<span>⭐ 12959</span>
+						<span>🔱 1508</span>
 					</div>
-				<div class="stars-today">⭐ 4790 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank">
-    
-
-
-      
-        elementalsouls /
-
-      Claude-BugHunter</a></p>
-				<p>
-      A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 40587</span>
-						<span>🔱 3522</span>
-					</div>
-				<div class="stars-today">⭐ 23986 stars this month</div>
+				<div class="stars-today">⭐ 4867 stars this month</div>
 				</div>
 			</div>
 	
@@ -96,10 +74,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 49731</span>
-						<span>🔱 11268</span>
+						<span>⭐ 49754</span>
+						<span>🔱 11283</span>
 					</div>
-				<div class="stars-today">⭐ 7277 stars this month</div>
+				<div class="stars-today">⭐ 7204 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank">
+    
+
+
+      
+        elementalsouls /
+
+      Claude-BugHunter</a></p>
+				<p>
+      A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 40623</span>
+						<span>🔱 3524</span>
+					</div>
+				<div class="stars-today">⭐ 22094 stars this month</div>
 				</div>
 			</div>
 	
@@ -118,10 +118,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 207651</span>
-						<span>🔱 13482</span>
+						<span>⭐ 208399</span>
+						<span>🔱 13524</span>
 					</div>
-				<div class="stars-today">⭐ 72467 stars this month</div>
+				<div class="stars-today">⭐ 74100 stars this month</div>
 				</div>
 			</div>
 	
@@ -140,10 +140,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 87087</span>
-						<span>🔱 7753</span>
+						<span>⭐ 87142</span>
+						<span>🔱 7760</span>
 					</div>
-				<div class="stars-today">⭐ 14720 stars this month</div>
+				<div class="stars-today">⭐ 14246 stars this month</div>
 				</div>
 			</div>
 	
@@ -162,76 +162,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 </span>
-						<span>⭐ 144993</span>
-						<span>🔱 15548</span>
+						<span>⭐ 145183</span>
+						<span>🔱 15559</span>
 					</div>
-				<div class="stars-today">⭐ 16063 stars this month</div>
+				<div class="stars-today">⭐ 16540 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/pingdotgg/t3code" target="_blank">
+				<p><a href="https://github.com/google-gemini/gemini-skills" target="_blank">
     
 
 
       
-        pingdotgg /
+        google-gemini /
 
-      t3code</a></p>
+      gemini-skills</a></p>
 				<p>
-      The best way to control Claude Code, Codex and more from any computer or phone
+      Skills for the Gemini API, SDK and model/agent interactions
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 109805</span>
-						<span>🔱 18196</span>
+						<span>🔠 Python</span>
+						<span>⭐ 7907</span>
+						<span>🔱 779</span>
 					</div>
-				<div class="stars-today">⭐ 38900 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/mksglu/context-mode" target="_blank">
-    
-
-
-      
-        mksglu /
-
-      context-mode</a></p>
-				<p>
-      Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 44145</span>
-						<span>🔱 2908</span>
-					</div>
-				<div class="stars-today">⭐ 9706 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/cursor/plugins" target="_blank">
-    
-
-
-      
-        cursor /
-
-      plugins</a></p>
-				<p>
-      Cursor plugin specification and official plugins
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 27374</span>
-						<span>🔱 2990</span>
-					</div>
-				<div class="stars-today">⭐ 8970 stars this month</div>
+				<div class="stars-today">⭐ 3336 stars this month</div>
 				</div>
 			</div>
 	
@@ -250,10 +206,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 13645</span>
-						<span>🔱 1420</span>
+						<span>⭐ 13716</span>
+						<span>🔱 1425</span>
 					</div>
-				<div class="stars-today">⭐ 4888 stars this month</div>
+				<div class="stars-today">⭐ 5386 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/mksglu/context-mode" target="_blank">
+    
+
+
+      
+        mksglu /
+
+      context-mode</a></p>
+				<p>
+      Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 44179</span>
+						<span>🔱 2911</span>
+					</div>
+				<div class="stars-today">⭐ 9936 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/cursor/plugins" target="_blank">
+    
+
+
+      
+        cursor /
+
+      plugins</a></p>
+				<p>
+      Cursor plugin specification and official plugins
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 27419</span>
+						<span>🔱 2997</span>
+					</div>
+				<div class="stars-today">⭐ 8802 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/pingdotgg/t3code" target="_blank">
+    
+
+
+      
+        pingdotgg /
+
+      t3code</a></p>
+				<p>
+      The best way to control Claude Code, Codex and more from any computer or phone
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 110005</span>
+						<span>🔱 18217</span>
+					</div>
+				<div class="stars-today">⭐ 37026 stars this month</div>
 				</div>
 			</div>
 	
@@ -272,32 +294,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 75562</span>
-						<span>🔱 6826</span>
+						<span>⭐ 75610</span>
+						<span>🔱 6829</span>
 					</div>
-				<div class="stars-today">⭐ 13189 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/google-labs-code/stitch-skills" target="_blank">
-    
-
-
-      
-        google-labs-code /
-
-      stitch-skills</a></p>
-				<p>
-      A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 18843</span>
-						<span>🔱 1664</span>
-					</div>
-				<div class="stars-today">⭐ 7174 stars this month</div>
+				<div class="stars-today">⭐ 12567 stars this month</div>
 				</div>
 			</div>
 	
@@ -316,54 +316,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 32527</span>
-						<span>🔱 4322</span>
+						<span>⭐ 32609</span>
+						<span>🔱 4335</span>
 					</div>
-				<div class="stars-today">⭐ 12372 stars this month</div>
+				<div class="stars-today">⭐ 12417 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/anthropics/skills" target="_blank">
+				<p><a href="https://github.com/google-labs-code/stitch-skills" target="_blank">
     
 
 
       
-        anthropics /
+        google-labs-code /
 
-      skills</a></p>
+      stitch-skills</a></p>
 				<p>
-      Public repository for Agent Skills
+      A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 211285</span>
-						<span>🔱 24660</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 18858</span>
+						<span>🔱 1650</span>
 					</div>
-				<div class="stars-today">⭐ 12610 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/obra/superpowers" target="_blank">
-    
-
-
-      
-        obra /
-
-      superpowers</a></p>
-				<p>
-      An agentic skills framework & software development methodology that works.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 342875</span>
-						<span>🔱 30358</span>
-					</div>
-				<div class="stars-today">⭐ 20925 stars this month</div>
+				<div class="stars-today">⭐ 6836 stars this month</div>
 				</div>
 			</div>
 	
@@ -382,10 +360,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 112851</span>
-						<span>🔱 10621</span>
+						<span>⭐ 112970</span>
+						<span>🔱 10631</span>
 					</div>
-				<div class="stars-today">⭐ 24312 stars this month</div>
+				<div class="stars-today">⭐ 24469 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/anthropics/skills" target="_blank">
+    
+
+
+      
+        anthropics /
+
+      skills</a></p>
+				<p>
+      Public repository for Agent Skills
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 211350</span>
+						<span>🔱 24669</span>
+					</div>
+				<div class="stars-today">⭐ 12468 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/thesysdev/openui" target="_blank">
+    
+
+
+      
+        thesysdev /
+
+      openui</a></p>
+				<p>
+      The Open Standard for Generative UI
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 25046</span>
+						<span>🔱 1651</span>
+					</div>
+				<div class="stars-today">⭐ 9639 stars this month</div>
 				</div>
 			</div>
 	
