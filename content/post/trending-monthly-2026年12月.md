@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-25T03:27:19Z
+date: 2026-12-25T11:09:27Z
 categories:
 - monthly
 keywords:
@@ -30,10 +30,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 51782</span>
-						<span>🔱 18678</span>
+						<span>⭐ 52030</span>
+						<span>🔱 18778</span>
 					</div>
 				<div class="stars-today">⭐ 33170 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/jesdga95/basalt" target="_blank">
+    
+
+
+      
+        jesdga95 /
+
+      basalt</a></p>
+				<p>
+      Local inference engine optimized for NVIDIA Blackwell
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 C++</span>
+						<span>⭐ 9880</span>
+						<span>🔱 1712</span>
+					</div>
+				<div class="stars-today">⭐ 7833 stars this month</div>
 				</div>
 			</div>
 	
@@ -52,8 +74,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 49846</span>
-						<span>🔱 11342</span>
+						<span>⭐ 49876</span>
+						<span>🔱 11364</span>
 					</div>
 				<div class="stars-today">⭐ 7115 stars this month</div>
 				</div>
@@ -74,8 +96,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 13087</span>
-						<span>🔱 1519</span>
+						<span>⭐ 13120</span>
+						<span>🔱 1523</span>
 					</div>
 				<div class="stars-today">⭐ 4845 stars this month</div>
 				</div>
@@ -96,8 +118,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 211280</span>
-						<span>🔱 13712</span>
+						<span>⭐ 212484</span>
+						<span>🔱 13796</span>
 					</div>
 				<div class="stars-today">⭐ 75633 stars this month</div>
 				</div>
@@ -118,32 +140,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 26944</span>
-						<span>🔱 2544</span>
+						<span>⭐ 27027</span>
+						<span>🔱 2550</span>
 					</div>
 				<div class="stars-today">⭐ 7830 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/mvanhorn/last30days-skill" target="_blank">
+				<p><a href="https://github.com/MengTo/Skills" target="_blank">
     
 
 
       
-        mvanhorn /
+        MengTo /
 
-      last30days-skill</a></p>
+      Skills</a></p>
 				<p>
-      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+      Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 87394</span>
-						<span>🔱 7780</span>
+						<span>🔠 HTML</span>
+						<span>⭐ 13968</span>
+						<span>🔱 1451</span>
 					</div>
-				<div class="stars-today">⭐ 13821 stars this month</div>
+				<div class="stars-today">⭐ 5720 stars this month</div>
 				</div>
 			</div>
 	
@@ -162,8 +184,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 </span>
-						<span>⭐ 145881</span>
-						<span>🔱 15607</span>
+						<span>⭐ 146049</span>
+						<span>🔱 15615</span>
 					</div>
 				<div class="stars-today">⭐ 17222 stars this month</div>
 				</div>
@@ -184,54 +206,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 8069</span>
-						<span>🔱 796</span>
+						<span>⭐ 8124</span>
+						<span>🔱 803</span>
 					</div>
 				<div class="stars-today">⭐ 3352 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank">
-    
-
-
-      
-        elementalsouls /
-
-      Claude-BugHunter</a></p>
-				<p>
-      A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 40782</span>
-						<span>🔱 3533</span>
-					</div>
-				<div class="stars-today">⭐ 20419 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/MengTo/Skills" target="_blank">
-    
-
-
-      
-        MengTo /
-
-      Skills</a></p>
-				<p>
-      Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 HTML</span>
-						<span>⭐ 13917</span>
-						<span>🔱 1447</span>
-					</div>
-				<div class="stars-today">⭐ 5720 stars this month</div>
 				</div>
 			</div>
 	
@@ -250,10 +228,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 44353</span>
-						<span>🔱 2922</span>
+						<span>⭐ 44411</span>
+						<span>🔱 2923</span>
 					</div>
 				<div class="stars-today">⭐ 10117 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/mvanhorn/last30days-skill" target="_blank">
+    
+
+
+      
+        mvanhorn /
+
+      last30days-skill</a></p>
+				<p>
+      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 87475</span>
+						<span>🔱 7781</span>
+					</div>
+				<div class="stars-today">⭐ 13821 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank">
+    
+
+
+      
+        elementalsouls /
+
+      Claude-BugHunter</a></p>
+				<p>
+      A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 40835</span>
+						<span>🔱 3536</span>
+					</div>
+				<div class="stars-today">⭐ 20419 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/ccch1mneyyy/dsh-Go" target="_blank">
+    
+
+
+      
+        ccch1mneyyy /
+
+      dsh-Go</a></p>
+				<p>
+      dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Dart</span>
+						<span>⭐ 76361</span>
+						<span>🔱 3156</span>
+					</div>
+				<div class="stars-today">⭐ 46586 stars this month</div>
 				</div>
 			</div>
 	
@@ -272,8 +316,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 27602</span>
-						<span>🔱 3031</span>
+						<span>⭐ 27683</span>
+						<span>🔱 3040</span>
 					</div>
 				<div class="stars-today">⭐ 8651 stars this month</div>
 				</div>
@@ -294,8 +338,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 25338</span>
-						<span>🔱 1667</span>
+						<span>⭐ 25457</span>
+						<span>🔱 1675</span>
 					</div>
 				<div class="stars-today">⭐ 9800 stars this month</div>
 				</div>
@@ -316,32 +360,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 3870</span>
-						<span>🔱 381</span>
+						<span>⭐ 3916</span>
+						<span>🔱 385</span>
 					</div>
 				<div class="stars-today">⭐ 1041 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/pingdotgg/t3code" target="_blank">
-    
-
-
-      
-        pingdotgg /
-
-      t3code</a></p>
-				<p>
-      The best way to control Claude Code, Codex and more from any computer or phone
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 111151</span>
-						<span>🔱 18373</span>
-					</div>
-				<div class="stars-today">⭐ 35219 stars this month</div>
 				</div>
 			</div>
 	
@@ -360,54 +382,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 18938</span>
-						<span>🔱 1655</span>
+						<span>⭐ 18964</span>
+						<span>🔱 1658</span>
 					</div>
 				<div class="stars-today">⭐ 6526 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/anthropics/skills" target="_blank">
+				<p><a href="https://github.com/unslothai/unsloth" target="_blank">
     
 
 
       
-        anthropics /
+        unslothai /
 
-      skills</a></p>
+      unsloth</a></p>
 				<p>
-      Public repository for Agent Skills
+      Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 211951</span>
-						<span>🔱 24705</span>
+						<span>⭐ 85155</span>
+						<span>🔱 7995</span>
 					</div>
-				<div class="stars-today">⭐ 12436 stars this month</div>
+				<div class="stars-today">⭐ 5215 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/lemomo-ai/lemo-opuscar" target="_blank">
+				<p><a href="https://github.com/pingdotgg/t3code" target="_blank">
     
 
 
       
-        lemomo-ai /
+        pingdotgg /
 
-      lemo-opuscar</a></p>
+      t3code</a></p>
 				<p>
-      A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
+      The best way to control Claude Code, Codex and more from any computer or phone
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 33033</span>
-						<span>🔱 4376</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 111546</span>
+						<span>🔱 18430</span>
 					</div>
-				<div class="stars-today">⭐ 12470 stars this month</div>
+				<div class="stars-today">⭐ 35219 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/jundot/omlx" target="_blank">
+    
+
+
+      
+        jundot /
+
+      omlx</a></p>
+				<p>
+      LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 26269</span>
+						<span>🔱 2535</span>
+					</div>
+				<div class="stars-today">⭐ 2411 stars this month</div>
 				</div>
 			</div>
 	

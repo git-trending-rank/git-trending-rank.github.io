@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026-12-25
-date: 2026-12-25T03:27:19Z
+date: 2026-12-25T11:09:26Z
 categories:
 - daily
 keywords:
@@ -16,24 +16,46 @@ keywords:
 
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank">
+				<p><a href="https://github.com/Thysrael/Horizon" target="_blank">
     
 
 
       
-        nextlevelbuilder /
+        Thysrael /
 
-      ui-ux-pro-max-skill</a></p>
+      Horizon</a></p>
 				<p>
-      An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+      📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 170295</span>
-						<span>🔱 17744</span>
+						<span>⭐ 17445</span>
+						<span>🔱 2506</span>
 					</div>
-				<div class="stars-today">⭐ 1251 stars today</div>
+				<div class="stars-today">⭐ 361 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/ccch1mneyyy/dsh-Go" target="_blank">
+    
+
+
+      
+        ccch1mneyyy /
+
+      dsh-Go</a></p>
+				<p>
+      dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Dart</span>
+						<span>⭐ 76361</span>
+						<span>🔱 3156</span>
+					</div>
+				<div class="stars-today">⭐ 2386 stars today</div>
 				</div>
 			</div>
 	
@@ -52,164 +74,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 9512</span>
-						<span>🔱 597</span>
+						<span>⭐ 9771</span>
+						<span>🔱 614</span>
 					</div>
 				<div class="stars-today">⭐ 560 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/google/skills" target="_blank">
-    
-
-
-      
-        google /
-
-      skills</a></p>
-				<p>
-      Agent Skills for Google products and technologies
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 27500</span>
-						<span>🔱 2275</span>
-					</div>
-				<div class="stars-today">⭐ 267 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/NVIDIA/NOCA" target="_blank">
-    
-
-
-      
-        NVIDIA /
-
-      NOCA</a></p>
-				<p>
-      NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 12414</span>
-						<span>🔱 1055</span>
-					</div>
-				<div class="stars-today">⭐ 1669 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/earendil-works/pi" target="_blank">
-    
-
-
-      
-        earendil-works /
-
-      pi</a></p>
-				<p>
-      AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 129463</span>
-						<span>🔱 16819</span>
-					</div>
-				<div class="stars-today">⭐ 422 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/stablyai/orca" target="_blank">
-    
-
-
-      
-        stablyai /
-
-      orca</a></p>
-				<p>
-      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 211280</span>
-						<span>🔱 13712</span>
-					</div>
-				<div class="stars-today">⭐ 3035 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank">
-    
-
-
-      
-        kalil0321 /
-
-      reverse-api-engineer</a></p>
-				<p>
-      Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 10226</span>
-						<span>🔱 955</span>
-					</div>
-				<div class="stars-today">⭐ 986 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/f/prompts.chat" target="_blank">
-    
-
-
-      
-        f /
-
-      prompts.chat</a></p>
-				<p>
-      f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 MDX</span>
-						<span>⭐ 181224</span>
-						<span>🔱 22934</span>
-					</div>
-				<div class="stars-today">⭐ 127 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/hacksider/Deep-Live-Cam" target="_blank">
-    
-
-
-      
-        hacksider /
-
-      Deep-Live-Cam</a></p>
-				<p>
-      real time face swap and one-click video deepfake with only a single image
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 102020</span>
-						<span>🔱 14852</span>
-					</div>
-				<div class="stars-today">⭐ 450 stars today</div>
 				</div>
 			</div>
 	
@@ -228,120 +96,120 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 60905</span>
-						<span>🔱 4708</span>
+						<span>⭐ 61060</span>
+						<span>🔱 4721</span>
 					</div>
 				<div class="stars-today">⭐ 444 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/BerriAI/litellm" target="_blank">
+				<p><a href="https://github.com/mlflow/mlflow" target="_blank">
     
 
 
       
-        BerriAI /
+        mlflow /
 
-      litellm</a></p>
+      mlflow</a></p>
 				<p>
-      The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
+      The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 65811</span>
-						<span>🔱 14385</span>
+						<span>⭐ 30097</span>
+						<span>🔱 6830</span>
 					</div>
-				<div class="stars-today">⭐ 75 stars today</div>
+				<div class="stars-today">⭐ 95 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/fastrepl/anarlog" target="_blank">
+				<p><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank">
     
 
 
       
-        fastrepl /
+        nextlevelbuilder /
 
-      anarlog</a></p>
+      ui-ux-pro-max-skill</a></p>
 				<p>
-      Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 14240</span>
-						<span>🔱 1053</span>
-					</div>
-				<div class="stars-today">⭐ 373 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/anthropics/skills" target="_blank">
-    
-
-
-      
-        anthropics /
-
-      skills</a></p>
-				<p>
-      Public repository for Agent Skills
+      An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 211951</span>
-						<span>🔱 24705</span>
+						<span>⭐ 171013</span>
+						<span>🔱 17799</span>
 					</div>
-				<div class="stars-today">⭐ 414 stars today</div>
+				<div class="stars-today">⭐ 1251 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/pingdotgg/t3code" target="_blank">
+				<p><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank">
     
 
 
       
-        pingdotgg /
+        kalil0321 /
 
-      t3code</a></p>
+      reverse-api-engineer</a></p>
 				<p>
-      The best way to control Claude Code, Codex and more from any computer or phone
+      Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 111151</span>
-						<span>🔱 18373</span>
+						<span>🔠 Python</span>
+						<span>⭐ 10733</span>
+						<span>🔱 1003</span>
 					</div>
-				<div class="stars-today">⭐ 1051 stars today</div>
+				<div class="stars-today">⭐ 986 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/anthropics/sandbox-runtime" target="_blank">
+				<p><a href="https://github.com/Gamer92000/echo-dot-assist" target="_blank">
     
 
 
       
-        anthropics /
+        Gamer92000 /
 
-      sandbox-runtime</a></p>
+      echo-dot-assist</a></p>
 				<p>
-      A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.
+      Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 C</span>
+						<span>⭐ 3505</span>
+						<span>🔱 324</span>
+					</div>
+				<div class="stars-today">⭐ 308 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/ccch1mneyyy/dsh-TUI" target="_blank">
+    
+
+
+      
+        ccch1mneyyy /
+
+      dsh-TUI</a></p>
+				<p>
+      DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 8428</span>
-						<span>🔱 760</span>
+						<span>⭐ 9484</span>
+						<span>🔱 455</span>
 					</div>
-				<div class="stars-today">⭐ 435 stars today</div>
+				<div class="stars-today">⭐ 55 stars today</div>
 				</div>
 			</div>
 	
@@ -360,54 +228,120 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 9899</span>
-						<span>🔱 586</span>
+						<span>⭐ 10007</span>
+						<span>🔱 590</span>
 					</div>
 				<div class="stars-today">⭐ 118 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/Thysrael/Horizon" target="_blank">
+				<p><a href="https://github.com/armanlife/arman-vpn-client" target="_blank">
     
 
 
       
-        Thysrael /
+        armanlife /
 
-      Horizon</a></p>
+      arman-vpn-client</a></p>
 				<p>
-      📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
+      Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 17107</span>
-						<span>🔱 2472</span>
+						<span>🔠 Go</span>
+						<span>⭐ 2147</span>
+						<span>🔱 146</span>
 					</div>
-				<div class="stars-today">⭐ 361 stars today</div>
+				<div class="stars-today">⭐ 396 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/x119/OpenIHU" target="_blank">
+				<p><a href="https://github.com/thesysdev/openui" target="_blank">
     
 
 
       
-        x119 /
+        thesysdev /
 
-      OpenIHU</a></p>
+      openui</a></p>
 				<p>
-      Take control of your Volvo. 
+      The Open Standard for Generative UI
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 25457</span>
+						<span>🔱 1675</span>
+					</div>
+				<div class="stars-today">⭐ 301 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/BerriAI/litellm" target="_blank">
+    
+
+
+      
+        BerriAI /
+
+      litellm</a></p>
+				<p>
+      The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 250</span>
-						<span>🔱 53</span>
+						<span>⭐ 65915</span>
+						<span>🔱 14397</span>
 					</div>
-				<div class="stars-today">⭐ 37 stars today</div>
+				<div class="stars-today">⭐ 75 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank">
+    
+
+
+      
+        0x0funky /
+
+      agent-sprite-forge</a></p>
+				<p>
+      Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 7157</span>
+						<span>🔱 719</span>
+					</div>
+				<div class="stars-today">⭐ 127 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/pingdotgg/t3code" target="_blank">
+    
+
+
+      
+        pingdotgg /
+
+      t3code</a></p>
+				<p>
+      The best way to control Claude Code, Codex and more from any computer or phone
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 111546</span>
+						<span>🔱 18430</span>
+					</div>
+				<div class="stars-today">⭐ 1051 stars today</div>
 				</div>
 			</div>
 	
