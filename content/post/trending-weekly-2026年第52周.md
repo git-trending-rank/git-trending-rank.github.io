@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年第52周
-date: 2026-12-26T03:26:23Z
+date: 2026-12-26T10:39:49Z
 categories:
 - weekly
 keywords:
@@ -14,6 +14,28 @@ keywords:
 	<main class="container">
         <div class="repo-list" id="repoList">
 
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/google/GNM" target="_blank">
+    
+
+
+      
+        google /
+
+      GNM</a></p>
+				<p>
+      An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 9982</span>
+						<span>🔱 912</span>
+					</div>
+				<div class="stars-today">⭐ 7767 stars this week</div>
+				</div>
+			</div>
 	
 			<div class="repo-card">
 				<p><a href="https://github.com/Leonxlnx/cinetic" target="_blank">
@@ -30,32 +52,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 13044</span>
-						<span>🔱 811</span>
+						<span>⭐ 13297</span>
+						<span>🔱 826</span>
 					</div>
 				<div class="stars-today">⭐ 9306 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/deepseek-ai/3FS" target="_blank">
-    
-
-
-      
-        deepseek-ai /
-
-      3FS</a></p>
-				<p>
-       A high-performance distributed file system designed to address the challenges of AI training and inference workloads. 
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 C++</span>
-						<span>⭐ 12816</span>
-						<span>🔱 1344</span>
-					</div>
-				<div class="stars-today">⭐ 2137 stars this week</div>
 				</div>
 			</div>
 	
@@ -74,10 +74,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 11685</span>
-						<span>🔱 1075</span>
+						<span>⭐ 12065</span>
+						<span>🔱 1112</span>
 					</div>
 				<div class="stars-today">⭐ 4978 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/deepseek-ai/3FS" target="_blank">
+    
+
+
+      
+        deepseek-ai /
+
+      3FS</a></p>
+				<p>
+       A high-performance distributed file system designed to address the challenges of AI training and inference workloads. 
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 C++</span>
+						<span>⭐ 12842</span>
+						<span>🔱 1345</span>
+					</div>
+				<div class="stars-today">⭐ 2137 stars this week</div>
 				</div>
 			</div>
 	
@@ -96,32 +118,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 14489</span>
-						<span>🔱 1067</span>
+						<span>⭐ 14569</span>
+						<span>🔱 1070</span>
 					</div>
 				<div class="stars-today">⭐ 4169 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank">
-    
-
-
-      
-        shanraisshan /
-
-      claude-code-best-practice</a></p>
-				<p>
-      from vibe coding to agentic engineering - practice makes claude perfect
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 HTML</span>
-						<span>⭐ 75928</span>
-						<span>🔱 7337</span>
-					</div>
-				<div class="stars-today">⭐ 2788 stars this week</div>
 				</div>
 			</div>
 	
@@ -140,8 +140,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 13262</span>
-						<span>🔱 1943</span>
+						<span>⭐ 13293</span>
+						<span>🔱 1947</span>
 					</div>
 				<div class="stars-today">⭐ 2675 stars this week</div>
 				</div>
@@ -162,8 +162,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 43750</span>
-						<span>🔱 6870</span>
+						<span>⭐ 43811</span>
+						<span>🔱 6881</span>
 					</div>
 				<div class="stars-today">⭐ 3482 stars this week</div>
 				</div>
@@ -184,32 +184,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 55074</span>
-						<span>🔱 7883</span>
+						<span>⭐ 55118</span>
+						<span>🔱 7888</span>
 					</div>
 				<div class="stars-today">⭐ 3351 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/Ray-lea/Argus" target="_blank">
-    
-
-
-      
-        Ray-lea /
-
-      Argus</a></p>
-				<p>
-      现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 37487</span>
-						<span>🔱 1221</span>
-					</div>
-				<div class="stars-today">⭐ 11506 stars this week</div>
 				</div>
 			</div>
 	
@@ -228,98 +206,98 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 124133</span>
-						<span>🔱 8093</span>
+						<span>⭐ 124177</span>
+						<span>🔱 8095</span>
 					</div>
 				<div class="stars-today">⭐ 2295 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/anomalyco/rune" target="_blank">
+				<p><a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank">
     
 
 
       
-        anomalyco /
+        shanraisshan /
 
-      rune</a></p>
+      claude-code-best-practice</a></p>
 				<p>
-      Rune: Native UI framework
+      from vibe coding to agentic engineering - practice makes claude perfect
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 HTML</span>
+						<span>⭐ 75995</span>
+						<span>🔱 7343</span>
+					</div>
+				<div class="stars-today">⭐ 2788 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/Ray-lea/Argus" target="_blank">
+    
+
+
+      
+        Ray-lea /
+
+      Argus</a></p>
+				<p>
+      现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 14702</span>
-						<span>🔱 681</span>
+						<span>⭐ 37961</span>
+						<span>🔱 1240</span>
 					</div>
-				<div class="stars-today">⭐ 2885 stars this week</div>
+				<div class="stars-today">⭐ 11506 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/google-gemini/gemini-skills" target="_blank">
+				<p><a href="https://github.com/hacksider/Deep-Live-Cam" target="_blank">
     
 
 
       
-        google-gemini /
+        hacksider /
 
-      gemini-skills</a></p>
+      Deep-Live-Cam</a></p>
 				<p>
-      Skills for the Gemini API, SDK and model/agent interactions
+      real time face swap and one-click video deepfake with only a single image
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 8228</span>
-						<span>🔱 812</span>
+						<span>⭐ 102330</span>
+						<span>🔱 14875</span>
 					</div>
-				<div class="stars-today">⭐ 1810 stars this week</div>
+				<div class="stars-today">⭐ 2749 stars this week</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/1jehuang/jcode" target="_blank">
+				<p><a href="https://github.com/mlflow/mlflow" target="_blank">
     
 
 
       
-        1jehuang /
+        mlflow /
 
-      jcode</a></p>
+      mlflow</a></p>
 				<p>
-      High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 24110</span>
-						<span>🔱 2814</span>
-					</div>
-				<div class="stars-today">⭐ 1435 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/0x4m4/hexstrike-ai" target="_blank">
-    
-
-
-      
-        0x4m4 /
-
-      hexstrike-ai</a></p>
-				<p>
-      HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
+      The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 16881</span>
-						<span>🔱 3417</span>
+						<span>⭐ 30456</span>
+						<span>🔱 6856</span>
 					</div>
-				<div class="stars-today">⭐ 1690 stars this week</div>
+				<div class="stars-today">⭐ 934 stars this week</div>
 				</div>
 			</div>
 	
@@ -338,8 +316,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 8062</span>
-						<span>🔱 375</span>
+						<span>⭐ 8108</span>
+						<span>🔱 376</span>
 					</div>
 				<div class="stars-today">⭐ 1047 stars this week</div>
 				</div>

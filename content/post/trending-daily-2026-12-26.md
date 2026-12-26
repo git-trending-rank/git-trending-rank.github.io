@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026-12-26
-date: 2026-12-26T03:26:22Z
+date: 2026-12-26T10:39:48Z
 categories:
 - daily
 keywords:
@@ -16,112 +16,24 @@ keywords:
 
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/Thysrael/Horizon" target="_blank">
+				<p><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank">
     
 
 
       
-        Thysrael /
+        0x0funky /
 
-      Horizon</a></p>
+      agent-sprite-forge</a></p>
 				<p>
-      📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
+      Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 18273</span>
-						<span>🔱 2581</span>
+						<span>⭐ 7646</span>
+						<span>🔱 747</span>
 					</div>
-				<div class="stars-today">⭐ 950 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/ccch1mneyyy/dsh-Go" target="_blank">
-    
-
-
-      
-        ccch1mneyyy /
-
-      dsh-Go</a></p>
-				<p>
-      dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Dart</span>
-						<span>⭐ 77934</span>
-						<span>🔱 3242</span>
-					</div>
-				<div class="stars-today">⭐ 2375 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/google-gemini/demolab" target="_blank">
-    
-
-
-      
-        google-gemini /
-
-      demolab</a></p>
-				<p>
-      Skills, prompts, and scripts used to build and reproduce Gemini model demos
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 10256</span>
-						<span>🔱 639</span>
-					</div>
-				<div class="stars-today">⭐ 870 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/alibaba/open-code-review" target="_blank">
-    
-
-
-      
-        alibaba /
-
-      open-code-review</a></p>
-				<p>
-      Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 61311</span>
-						<span>🔱 4740</span>
-					</div>
-				<div class="stars-today">⭐ 469 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/mlflow/mlflow" target="_blank">
-    
-
-
-      
-        mlflow /
-
-      mlflow</a></p>
-				<p>
-      The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 30344</span>
-						<span>🔱 6847</span>
-					</div>
-				<div class="stars-today">⭐ 69 stars today</div>
+				<div class="stars-today">⭐ 142 stars today</div>
 				</div>
 			</div>
 	
@@ -140,10 +52,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 171904</span>
-						<span>🔱 17877</span>
+						<span>⭐ 172244</span>
+						<span>🔱 17912</span>
 					</div>
 				<div class="stars-today">⭐ 1962 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/google/or-tools" target="_blank">
+    
+
+
+      
+        google /
+
+      or-tools</a></p>
+				<p>
+      Google's Operations Research tools:
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 C++</span>
+						<span>⭐ 14994</span>
+						<span>🔱 2655</span>
+					</div>
+				<div class="stars-today">⭐ 127 stars today</div>
 				</div>
 			</div>
 	
@@ -162,98 +96,30 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 11683</span>
-						<span>🔱 1075</span>
+						<span>⭐ 12065</span>
+						<span>🔱 1112</span>
 					</div>
 				<div class="stars-today">⭐ 1504 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/Gamer92000/echo-dot-assist" target="_blank">
+				<p><a href="https://github.com/anthropics/claude-code-action" target="_blank">
     
 
 
       
-        Gamer92000 /
+        anthropics /
 
-      echo-dot-assist</a></p>
-				<p>
-      Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 C</span>
-						<span>⭐ 3802</span>
-						<span>🔱 347</span>
-					</div>
-				<div class="stars-today">⭐ 281 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/ccch1mneyyy/dsh-TUI" target="_blank">
-    
-
-
-      
-        ccch1mneyyy /
-
-      dsh-TUI</a></p>
-				<p>
-      DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装
-    </p>
+      claude-code-action</a></p>
+				<p></p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 9700</span>
-						<span>🔱 470</span>
+						<span>⭐ 10833</span>
+						<span>🔱 2405</span>
 					</div>
-				<div class="stars-today">⭐ 83 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/pydantic/monty" target="_blank">
-    
-
-
-      
-        pydantic /
-
-      monty</a></p>
-				<p>
-      A secure Python sandbox, written in Rust, for code written by AI.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 10260</span>
-						<span>🔱 605</span>
-					</div>
-				<div class="stars-today">⭐ 294 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/armanlife/arman-vpn-client" target="_blank">
-    
-
-
-      
-        armanlife /
-
-      arman-vpn-client</a></p>
-				<p>
-      Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 2535</span>
-						<span>🔱 160</span>
-					</div>
-				<div class="stars-today">⭐ 340 stars today</div>
+				<div class="stars-today">⭐ 251 stars today</div>
 				</div>
 			</div>
 	
@@ -272,76 +138,186 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 26101</span>
-						<span>🔱 1714</span>
+						<span>⭐ 26360</span>
+						<span>🔱 1733</span>
 					</div>
 				<div class="stars-today">⭐ 354 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/BerriAI/litellm" target="_blank">
+				<p><a href="https://github.com/alibaba/open-code-review" target="_blank">
     
 
 
       
-        BerriAI /
+        alibaba /
 
-      litellm</a></p>
+      open-code-review</a></p>
 				<p>
-      The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
+      Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Go</span>
+						<span>⭐ 61459</span>
+						<span>🔱 4754</span>
+					</div>
+				<div class="stars-today">⭐ 469 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/google-gemini/demolab" target="_blank">
+    
+
+
+      
+        google-gemini /
+
+      demolab</a></p>
+				<p>
+      Skills, prompts, and scripts used to build and reproduce Gemini model demos
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 10482</span>
+						<span>🔱 647</span>
+					</div>
+				<div class="stars-today">⭐ 870 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/future-agi/future-agi" target="_blank">
+    
+
+
+      
+        future-agi /
+
+      future-agi</a></p>
+				<p>
+      Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 66082</span>
-						<span>🔱 14424</span>
+						<span>⭐ 6089</span>
+						<span>🔱 790</span>
+					</div>
+				<div class="stars-today">⭐ 1180 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/sergebulaev/linkedin-skills" target="_blank">
+    
+
+
+      
+        sergebulaev /
+
+      linkedin-skills</a></p>
+				<p>
+      Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 6869</span>
+						<span>🔱 1098</span>
+					</div>
+				<div class="stars-today">⭐ 33 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/meta/astryx" target="_blank">
+    
+
+
+      
+        meta /
+
+      astryx</a></p>
+				<p>
+      An open source design system that's fully customizable and agent ready
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 37598</span>
+						<span>🔱 2856</span>
 					</div>
 				<div class="stars-today">⭐ 271 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank">
+				<p><a href="https://github.com/RxinnotRstar/Rxinns-video-museum" target="_blank">
     
 
 
       
-        0x0funky /
+        RxinnotRstar /
 
-      agent-sprite-forge</a></p>
+      Rxinns-video-museum</a></p>
 				<p>
-      Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+      收录某些奇怪的视频。
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 7471</span>
-						<span>🔱 737</span>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 5900</span>
+						<span>🔱 371</span>
 					</div>
-				<div class="stars-today">⭐ 142 stars today</div>
+				<div class="stars-today">⭐ 1526 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/pingdotgg/t3code" target="_blank">
+				<p><a href="https://github.com/opendatalab/MinerU" target="_blank">
     
 
 
       
-        pingdotgg /
+        opendatalab /
 
-      t3code</a></p>
+      MinerU</a></p>
 				<p>
-      The best way to control Claude Code, Codex and more from any computer or phone
+      Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 85743</span>
+						<span>🔱 7040</span>
+					</div>
+				<div class="stars-today">⭐ 51 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/agegr/pi-web" target="_blank">
+    
+
+
+      
+        agegr /
+
+      pi-web</a></p>
+				<p>
+      Web UI for the pi coding agent
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 112384</span>
-						<span>🔱 18513</span>
+						<span>⭐ 9230</span>
+						<span>🔱 1407</span>
 					</div>
-				<div class="stars-today">⭐ 1281 stars today</div>
+				<div class="stars-today">⭐ 252 stars today</div>
 				</div>
 			</div>
 	

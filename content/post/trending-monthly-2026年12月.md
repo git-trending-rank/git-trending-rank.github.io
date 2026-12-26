@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-26T03:26:22Z
+date: 2026-12-26T10:39:49Z
 categories:
 - monthly
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 52934</span>
-						<span>🔱 19051</span>
+						<span>⭐ 53197</span>
+						<span>🔱 19131</span>
 					</div>
 				<div class="stars-today">⭐ 32473 stars this month</div>
 				</div>
@@ -52,8 +52,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 10049</span>
-						<span>🔱 1743</span>
+						<span>⭐ 10115</span>
+						<span>🔱 1750</span>
 					</div>
 				<div class="stars-today">⭐ 7891 stars this month</div>
 				</div>
@@ -74,10 +74,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 49935</span>
-						<span>🔱 11391</span>
+						<span>⭐ 49963</span>
+						<span>🔱 11405</span>
 					</div>
 				<div class="stars-today">⭐ 6998 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/langbot-app/LangBot" target="_blank">
+    
+
+
+      
+        langbot-app /
+
+      LangBot</a></p>
+				<p>
+      AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 27203</span>
+						<span>🔱 2568</span>
+					</div>
+				<div class="stars-today">⭐ 7999 stars this month</div>
 				</div>
 			</div>
 	
@@ -96,8 +118,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 13188</span>
-						<span>🔱 1532</span>
+						<span>⭐ 13217</span>
+						<span>🔱 1536</span>
 					</div>
 				<div class="stars-today">⭐ 4910 stars this month</div>
 				</div>
@@ -118,54 +140,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 213613</span>
-						<span>🔱 13901</span>
+						<span>⭐ 214279</span>
+						<span>🔱 13956</span>
 					</div>
 				<div class="stars-today">⭐ 76589 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/langbot-app/LangBot" target="_blank">
-    
-
-
-      
-        langbot-app /
-
-      LangBot</a></p>
-				<p>
-      AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 27145</span>
-						<span>🔱 2560</span>
-					</div>
-				<div class="stars-today">⭐ 7999 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/MengTo/Skills" target="_blank">
-    
-
-
-      
-        MengTo /
-
-      Skills</a></p>
-				<p>
-      Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 HTML</span>
-						<span>⭐ 14060</span>
-						<span>🔱 1462</span>
-					</div>
-				<div class="stars-today">⭐ 5758 stars this month</div>
 				</div>
 			</div>
 	
@@ -184,8 +162,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 </span>
-						<span>⭐ 146375</span>
-						<span>🔱 15627</span>
+						<span>⭐ 146514</span>
+						<span>🔱 15633</span>
 					</div>
 				<div class="stars-today">⭐ 17655 stars this month</div>
 				</div>
@@ -206,8 +184,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 8227</span>
-						<span>🔱 812</span>
+						<span>⭐ 8256</span>
+						<span>🔱 814</span>
 					</div>
 				<div class="stars-today">⭐ 3447 stars this month</div>
 				</div>
@@ -228,10 +206,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 44507</span>
-						<span>🔱 2928</span>
+						<span>⭐ 44582</span>
+						<span>🔱 2931</span>
 					</div>
 				<div class="stars-today">⭐ 10252 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/MengTo/Skills" target="_blank">
+    
+
+
+      
+        MengTo /
+
+      Skills</a></p>
+				<p>
+      Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 HTML</span>
+						<span>⭐ 14099</span>
+						<span>🔱 1463</span>
+					</div>
+				<div class="stars-today">⭐ 5758 stars this month</div>
 				</div>
 			</div>
 	
@@ -250,32 +250,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 87637</span>
-						<span>🔱 7795</span>
+						<span>⭐ 87721</span>
+						<span>🔱 7799</span>
 					</div>
 				<div class="stars-today">⭐ 13118 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank">
-    
-
-
-      
-        elementalsouls /
-
-      Claude-BugHunter</a></p>
-				<p>
-      A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 40954</span>
-						<span>🔱 3540</span>
-					</div>
-				<div class="stars-today">⭐ 18972 stars this month</div>
 				</div>
 			</div>
 	
@@ -294,8 +272,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Dart</span>
-						<span>⭐ 77933</span>
-						<span>🔱 3242</span>
+						<span>⭐ 78890</span>
+						<span>🔱 3284</span>
 					</div>
 				<div class="stars-today">⭐ 47045 stars this month</div>
 				</div>
@@ -316,8 +294,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 27788</span>
-						<span>🔱 3039</span>
+						<span>⭐ 27850</span>
+						<span>🔱 3047</span>
 					</div>
 				<div class="stars-today">⭐ 8439 stars this month</div>
 				</div>
@@ -338,8 +316,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 26101</span>
-						<span>🔱 1714</span>
+						<span>⭐ 26360</span>
+						<span>🔱 1733</span>
 					</div>
 				<div class="stars-today">⭐ 10163 stars this month</div>
 				</div>
@@ -360,32 +338,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 4016</span>
-						<span>🔱 392</span>
+						<span>⭐ 4053</span>
+						<span>🔱 396</span>
 					</div>
 				<div class="stars-today">⭐ 1155 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/google-labs-code/stitch-skills" target="_blank">
+				<p><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank">
     
 
 
       
-        google-labs-code /
+        elementalsouls /
 
-      stitch-skills</a></p>
+      Claude-BugHunter</a></p>
 				<p>
-      A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+      A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 19002</span>
-						<span>🔱 1655</span>
+						<span>🔠 Python</span>
+						<span>⭐ 40992</span>
+						<span>🔱 3541</span>
 					</div>
-				<div class="stars-today">⭐ 6255 stars this month</div>
+				<div class="stars-today">⭐ 18972 stars this month</div>
 				</div>
 			</div>
 	
@@ -404,32 +382,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 85239</span>
-						<span>🔱 7998</span>
+						<span>⭐ 85269</span>
+						<span>🔱 8001</span>
 					</div>
 				<div class="stars-today">⭐ 5206 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/pingdotgg/t3code" target="_blank">
+				<p><a href="https://github.com/zhouxiaoka/autoclip" target="_blank">
     
 
 
       
-        pingdotgg /
+        zhouxiaoka /
 
-      t3code</a></p>
+      autoclip</a></p>
 				<p>
-      The best way to control Claude Code, Codex and more from any computer or phone
+      AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 112384</span>
-						<span>🔱 18513</span>
+						<span>🔠 Python</span>
+						<span>⭐ 25108</span>
+						<span>🔱 3095</span>
 					</div>
-				<div class="stars-today">⭐ 34030 stars this month</div>
+				<div class="stars-today">⭐ 8714 stars this month</div>
 				</div>
 			</div>
 	
@@ -448,10 +426,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 26317</span>
+						<span>⭐ 26336</span>
 						<span>🔱 2542</span>
 					</div>
 				<div class="stars-today">⭐ 2440 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank">
+    
+
+
+      
+        shanraisshan /
+
+      claude-code-best-practice</a></p>
+				<p>
+      from vibe coding to agentic engineering - practice makes claude perfect
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 HTML</span>
+						<span>⭐ 75995</span>
+						<span>🔱 7343</span>
+					</div>
+				<div class="stars-today">⭐ 6725 stars this month</div>
 				</div>
 			</div>
 	
