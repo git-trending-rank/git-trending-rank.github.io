@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-27T07:51:27Z
+date: 2026-12-27T14:53:08Z
 categories:
 - monthly
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 54207</span>
-						<span>🔱 19440</span>
+						<span>⭐ 54569</span>
+						<span>🔱 19542</span>
 					</div>
 				<div class="stars-today">⭐ 32184 stars this month</div>
 				</div>
@@ -52,32 +52,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 10307</span>
-						<span>🔱 1782</span>
+						<span>⭐ 10384</span>
+						<span>🔱 1793</span>
 					</div>
 				<div class="stars-today">⭐ 8035 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/p-e-w/heretic" target="_blank">
-    
-
-
-      
-        p-e-w /
-
-      heretic</a></p>
-				<p>
-      Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 50039</span>
-						<span>🔱 11425</span>
-					</div>
-				<div class="stars-today">⭐ 6959 stars this month</div>
 				</div>
 			</div>
 	
@@ -96,32 +74,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 27350</span>
-						<span>🔱 2580</span>
+						<span>⭐ 27406</span>
+						<span>🔱 2585</span>
 					</div>
 				<div class="stars-today">⭐ 8146 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/openai/plugins" target="_blank">
+				<p><a href="https://github.com/p-e-w/heretic" target="_blank">
     
 
 
       
-        openai /
+        p-e-w /
 
-      plugins</a></p>
+      heretic</a></p>
 				<p>
-      OpenAI Plugins
+      Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 13294</span>
-						<span>🔱 1542</span>
+						<span>🔠 Python</span>
+						<span>⭐ 50077</span>
+						<span>🔱 11438</span>
 					</div>
-				<div class="stars-today">⭐ 4980 stars this month</div>
+				<div class="stars-today">⭐ 6959 stars this month</div>
 				</div>
 			</div>
 	
@@ -140,10 +118,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 215786</span>
-						<span>🔱 14087</span>
+						<span>⭐ 216482</span>
+						<span>🔱 14131</span>
 					</div>
 				<div class="stars-today">⭐ 76151 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/openai/plugins" target="_blank">
+    
+
+
+      
+        openai /
+
+      plugins</a></p>
+				<p>
+      OpenAI Plugins
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 13323</span>
+						<span>🔱 1544</span>
+					</div>
+				<div class="stars-today">⭐ 4980 stars this month</div>
 				</div>
 			</div>
 	
@@ -162,8 +162,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 </span>
-						<span>⭐ 146936</span>
-						<span>🔱 15654</span>
+						<span>⭐ 147105</span>
+						<span>🔱 15662</span>
 					</div>
 				<div class="stars-today">⭐ 17967 stars this month</div>
 				</div>
@@ -184,8 +184,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 8348</span>
-						<span>🔱 820</span>
+						<span>⭐ 8374</span>
+						<span>🔱 824</span>
 					</div>
 				<div class="stars-today">⭐ 3548 stars this month</div>
 				</div>
@@ -206,8 +206,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 44732</span>
-						<span>🔱 2946</span>
+						<span>⭐ 44808</span>
+						<span>🔱 2950</span>
 					</div>
 				<div class="stars-today">⭐ 10371 stars this month</div>
 				</div>
@@ -228,32 +228,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 14250</span>
-						<span>🔱 1473</span>
+						<span>⭐ 14306</span>
+						<span>🔱 1474</span>
 					</div>
 				<div class="stars-today">⭐ 5835 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/mvanhorn/last30days-skill" target="_blank">
-    
-
-
-      
-        mvanhorn /
-
-      last30days-skill</a></p>
-				<p>
-      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 87923</span>
-						<span>🔱 7810</span>
-					</div>
-				<div class="stars-today">⭐ 12685 stars this month</div>
 				</div>
 			</div>
 	
@@ -272,32 +250,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Dart</span>
-						<span>⭐ 80662</span>
-						<span>🔱 3364</span>
+						<span>⭐ 81303</span>
+						<span>🔱 3387</span>
 					</div>
 				<div class="stars-today">⭐ 48794 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/cursor/plugins" target="_blank">
+				<p><a href="https://github.com/mvanhorn/last30days-skill" target="_blank">
     
 
 
       
-        cursor /
+        mvanhorn /
 
-      plugins</a></p>
+      last30days-skill</a></p>
 				<p>
-      Cursor plugin specification and official plugins
+      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 27994</span>
-						<span>🔱 3061</span>
+						<span>🔠 Python</span>
+						<span>⭐ 88031</span>
+						<span>🔱 7819</span>
 					</div>
-				<div class="stars-today">⭐ 8366 stars this month</div>
+				<div class="stars-today">⭐ 12685 stars this month</div>
 				</div>
 			</div>
 	
@@ -316,8 +294,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 27029</span>
-						<span>🔱 1759</span>
+						<span>⭐ 27217</span>
+						<span>🔱 1770</span>
 					</div>
 				<div class="stars-today">⭐ 10996 stars this month</div>
 				</div>
@@ -338,32 +316,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 4180</span>
-						<span>🔱 406</span>
+						<span>⭐ 4223</span>
+						<span>🔱 409</span>
 					</div>
 				<div class="stars-today">⭐ 1270 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank">
+				<p><a href="https://github.com/cursor/plugins" target="_blank">
     
 
 
       
-        elementalsouls /
+        cursor /
 
-      Claude-BugHunter</a></p>
+      plugins</a></p>
 				<p>
-      A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+      Cursor plugin specification and official plugins
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 41123</span>
-						<span>🔱 3549</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 28036</span>
+						<span>🔱 3062</span>
 					</div>
-				<div class="stars-today">⭐ 17677 stars this month</div>
+				<div class="stars-today">⭐ 8366 stars this month</div>
 				</div>
 			</div>
 	
@@ -382,54 +360,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 85382</span>
-						<span>🔱 8019</span>
+						<span>⭐ 85419</span>
+						<span>🔱 8023</span>
 					</div>
 				<div class="stars-today">⭐ 5253 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/zhouxiaoka/autoclip" target="_blank">
-    
-
-
-      
-        zhouxiaoka /
-
-      autoclip</a></p>
-				<p>
-      AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 25346</span>
-						<span>🔱 3110</span>
-					</div>
-				<div class="stars-today">⭐ 8704 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/jundot/omlx" target="_blank">
-    
-
-
-      
-        jundot /
-
-      omlx</a></p>
-				<p>
-      LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 26381</span>
-						<span>🔱 2549</span>
-					</div>
-				<div class="stars-today">⭐ 2463 stars this month</div>
 				</div>
 			</div>
 	
@@ -448,10 +382,98 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 76244</span>
-						<span>🔱 7360</span>
+						<span>⭐ 76322</span>
+						<span>🔱 7366</span>
 					</div>
 				<div class="stars-today">⭐ 6823 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/jundot/omlx" target="_blank">
+    
+
+
+      
+        jundot /
+
+      omlx</a></p>
+				<p>
+      LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 26400</span>
+						<span>🔱 2550</span>
+					</div>
+				<div class="stars-today">⭐ 2463 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/sickn33/agentic-awesome-skills" target="_blank">
+    
+
+
+      
+        sickn33 /
+
+      agentic-awesome-skills</a></p>
+				<p>
+      3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 55352</span>
+						<span>🔱 7934</span>
+					</div>
+				<div class="stars-today">⭐ 4962 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/Wan-Video/Wan2.2" target="_blank">
+    
+
+
+      
+        Wan-Video /
+
+      Wan2.2</a></p>
+				<p>
+      Wan: Open and Advanced Large-Scale Video Generative Models
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 20991</span>
+						<span>🔱 3026</span>
+					</div>
+				<div class="stars-today">⭐ 2001 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/mrdoob/three.js" target="_blank">
+    
+
+
+      
+        mrdoob /
+
+      three.js</a></p>
+				<p>
+      JavaScript 3D Library.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 122937</span>
+						<span>🔱 37552</span>
+					</div>
+				<div class="stars-today">⭐ 3514 stars this month</div>
 				</div>
 			</div>
 	
