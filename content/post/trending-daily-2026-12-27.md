@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026-12-27
-date: 2026-12-27T14:53:07Z
+date: 2026-12-27T20:12:22Z
 categories:
 - daily
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 20528</span>
-						<span>🔱 2796</span>
+						<span>⭐ 20848</span>
+						<span>🔱 2818</span>
 					</div>
 				<div class="stars-today">⭐ 1578 stars today</div>
 				</div>
@@ -52,8 +52,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 8647</span>
-						<span>🔱 806</span>
+						<span>⭐ 8829</span>
+						<span>🔱 816</span>
 					</div>
 				<div class="stars-today">⭐ 770 stars today</div>
 				</div>
@@ -74,8 +74,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 126054</span>
-						<span>🔱 11422</span>
+						<span>⭐ 126444</span>
+						<span>🔱 11451</span>
 					</div>
 				<div class="stars-today">⭐ 1925 stars today</div>
 				</div>
@@ -96,8 +96,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 7693</span>
-						<span>🔱 1133</span>
+						<span>⭐ 7902</span>
+						<span>🔱 1146</span>
 					</div>
 				<div class="stars-today">⭐ 679 stars today</div>
 				</div>
@@ -118,8 +118,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 15753</span>
-						<span>🔱 2725</span>
+						<span>⭐ 15869</span>
+						<span>🔱 2740</span>
 					</div>
 				<div class="stars-today">⭐ 645 stars today</div>
 				</div>
@@ -140,8 +140,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 86856</span>
-						<span>🔱 7093</span>
+						<span>⭐ 87040</span>
+						<span>🔱 7100</span>
 					</div>
 				<div class="stars-today">⭐ 962 stars today</div>
 				</div>
@@ -162,8 +162,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 11097</span>
-						<span>🔱 685</span>
+						<span>⭐ 11218</span>
+						<span>🔱 692</span>
 					</div>
 				<div class="stars-today">⭐ 505 stars today</div>
 				</div>
@@ -184,10 +184,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 116008</span>
-						<span>🔱 14089</span>
+						<span>⭐ 116191</span>
+						<span>🔱 14109</span>
 					</div>
 				<div class="stars-today">⭐ 249 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/yushui2022/Moltskin-Browser" target="_blank">
+    
+
+
+      
+        yushui2022 /
+
+      Moltskin-Browser</a></p>
+				<p>
+      Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 1058</span>
+						<span>🔱 222</span>
+					</div>
+				<div class="stars-today">⭐ 227 stars today</div>
 				</div>
 			</div>
 	
@@ -206,8 +228,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 13450</span>
-						<span>🔱 1416</span>
+						<span>⭐ 14081</span>
+						<span>🔱 1456</span>
 					</div>
 				<div class="stars-today">⭐ 1465 stars today</div>
 				</div>
@@ -228,8 +250,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 9459</span>
-						<span>🔱 1437</span>
+						<span>⭐ 9478</span>
+						<span>🔱 1444</span>
 					</div>
 				<div class="stars-today">⭐ 196 stars today</div>
 				</div>
@@ -250,8 +272,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 1409</span>
-						<span>🔱 227</span>
+						<span>⭐ 1599</span>
+						<span>🔱 240</span>
 					</div>
 				<div class="stars-today">⭐ 46 stars today</div>
 				</div>
@@ -272,8 +294,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 7849</span>
-						<span>🔱 818</span>
+						<span>⭐ 7994</span>
+						<span>🔱 831</span>
 					</div>
 				<div class="stars-today">⭐ 208 stars today</div>
 				</div>
