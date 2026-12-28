@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-28T08:53:37Z
+date: 2026-12-28T20:23:42Z
 categories:
 - monthly
 keywords:
@@ -16,24 +16,24 @@ keywords:
 
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/BaaRai/ARTEX" target="_blank">
+				<p><a href="https://github.com/BitterSecurity/Decepticon" target="_blank">
     
 
 
       
-        BaaRai /
+        BitterSecurity /
 
-      ARTEX</a></p>
+      Decepticon</a></p>
 				<p>
-      ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+      Autonomous Hacking Agent for Red Team
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 55549</span>
-						<span>🔱 19873</span>
+						<span>🔠 Python</span>
+						<span>⭐ 27769</span>
+						<span>🔱 4876</span>
 					</div>
-				<div class="stars-today">⭐ 31941 stars this month</div>
+				<div class="stars-today">⭐ 19962 stars this month</div>
 				</div>
 			</div>
 	
@@ -52,10 +52,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 10597</span>
-						<span>🔱 1837</span>
+						<span>⭐ 10726</span>
+						<span>🔱 1863</span>
 					</div>
 				<div class="stars-today">⭐ 8194 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/BaaRai/ARTEX" target="_blank">
+    
+
+
+      
+        BaaRai /
+
+      ARTEX</a></p>
+				<p>
+      ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Go</span>
+						<span>⭐ 56244</span>
+						<span>🔱 20128</span>
+					</div>
+				<div class="stars-today">⭐ 31941 stars this month</div>
 				</div>
 			</div>
 	
@@ -74,32 +96,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 27569</span>
-						<span>🔱 2597</span>
+						<span>⭐ 27674</span>
+						<span>🔱 2608</span>
 					</div>
 				<div class="stars-today">⭐ 8307 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/p-e-w/heretic" target="_blank">
-    
-
-
-      
-        p-e-w /
-
-      heretic</a></p>
-				<p>
-      Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 50139</span>
-						<span>🔱 11466</span>
-					</div>
-				<div class="stars-today">⭐ 6906 stars this month</div>
 				</div>
 			</div>
 	
@@ -118,8 +118,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 218471</span>
-						<span>🔱 14260</span>
+						<span>⭐ 219767</span>
+						<span>🔱 14331</span>
 					</div>
 				<div class="stars-today">⭐ 75708 stars this month</div>
 				</div>
@@ -140,10 +140,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 13379</span>
-						<span>🔱 1550</span>
+						<span>⭐ 13433</span>
+						<span>🔱 1557</span>
 					</div>
 				<div class="stars-today">⭐ 5056 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/p-e-w/heretic" target="_blank">
+    
+
+
+      
+        p-e-w /
+
+      heretic</a></p>
+				<p>
+      Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 50192</span>
+						<span>🔱 11502</span>
+					</div>
+				<div class="stars-today">⭐ 6906 stars this month</div>
 				</div>
 			</div>
 	
@@ -162,8 +184,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 </span>
-						<span>⭐ 147476</span>
-						<span>🔱 15694</span>
+						<span>⭐ 147847</span>
+						<span>🔱 15709</span>
 					</div>
 				<div class="stars-today">⭐ 18300 stars this month</div>
 				</div>
@@ -184,8 +206,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 8481</span>
-						<span>🔱 832</span>
+						<span>⭐ 8531</span>
+						<span>🔱 834</span>
 					</div>
 				<div class="stars-today">⭐ 3641 stars this month</div>
 				</div>
@@ -206,32 +228,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 44927</span>
-						<span>🔱 2960</span>
+						<span>⭐ 45003</span>
+						<span>🔱 2961</span>
 					</div>
 				<div class="stars-today">⭐ 10519 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/MengTo/Skills" target="_blank">
-    
-
-
-      
-        MengTo /
-
-      Skills</a></p>
-				<p>
-      Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 HTML</span>
-						<span>⭐ 14415</span>
-						<span>🔱 1482</span>
-					</div>
-				<div class="stars-today">⭐ 5889 stars this month</div>
 				</div>
 			</div>
 	
@@ -250,32 +250,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Dart</span>
-						<span>⭐ 82509</span>
-						<span>🔱 3430</span>
+						<span>⭐ 83290</span>
+						<span>🔱 3459</span>
 					</div>
 				<div class="stars-today">⭐ 50250 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/mvanhorn/last30days-skill" target="_blank">
+				<p><a href="https://github.com/MengTo/Skills" target="_blank">
     
 
 
       
-        mvanhorn /
+        MengTo /
 
-      last30days-skill</a></p>
+      Skills</a></p>
 				<p>
-      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+      Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 88240</span>
-						<span>🔱 7846</span>
+						<span>🔠 HTML</span>
+						<span>⭐ 14477</span>
+						<span>🔱 1484</span>
 					</div>
-				<div class="stars-today">⭐ 12262 stars this month</div>
+				<div class="stars-today">⭐ 5889 stars this month</div>
 				</div>
 			</div>
 	
@@ -294,8 +294,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 27647</span>
-						<span>🔱 1801</span>
+						<span>⭐ 28051</span>
+						<span>🔱 1823</span>
 					</div>
 				<div class="stars-today">⭐ 11767 stars this month</div>
 				</div>
@@ -316,10 +316,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 4358</span>
-						<span>🔱 419</span>
+						<span>⭐ 4447</span>
+						<span>🔱 423</span>
 					</div>
 				<div class="stars-today">⭐ 1411 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/mvanhorn/last30days-skill" target="_blank">
+    
+
+
+      
+        mvanhorn /
+
+      last30days-skill</a></p>
+				<p>
+      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 88434</span>
+						<span>🔱 7855</span>
+					</div>
+				<div class="stars-today">⭐ 12262 stars this month</div>
 				</div>
 			</div>
 	
@@ -338,32 +360,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 28209</span>
-						<span>🔱 3086</span>
+						<span>⭐ 28386</span>
+						<span>🔱 3104</span>
 					</div>
 				<div class="stars-today">⭐ 8280 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/unslothai/unsloth" target="_blank">
-    
-
-
-      
-        unslothai /
-
-      unsloth</a></p>
-				<p>
-      Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 85507</span>
-						<span>🔱 8032</span>
-					</div>
-				<div class="stars-today">⭐ 5318 stars this month</div>
 				</div>
 			</div>
 	
@@ -382,10 +382,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 76515</span>
-						<span>🔱 7379</span>
+						<span>⭐ 76651</span>
+						<span>🔱 7383</span>
 					</div>
 				<div class="stars-today">⭐ 7088 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/unslothai/unsloth" target="_blank">
+    
+
+
+      
+        unslothai /
+
+      unsloth</a></p>
+				<p>
+      Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 85592</span>
+						<span>🔱 8035</span>
+					</div>
+				<div class="stars-today">⭐ 5318 stars this month</div>
 				</div>
 			</div>
 	
@@ -404,32 +426,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 26450</span>
-						<span>🔱 2555</span>
+						<span>⭐ 26489</span>
+						<span>🔱 2562</span>
 					</div>
 				<div class="stars-today">⭐ 2458 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/sickn33/agentic-awesome-skills" target="_blank">
-    
-
-
-      
-        sickn33 /
-
-      agentic-awesome-skills</a></p>
-				<p>
-      4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 55563</span>
-						<span>🔱 7957</span>
-					</div>
-				<div class="stars-today">⭐ 5057 stars this month</div>
 				</div>
 			</div>
 	
@@ -448,32 +448,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 21160</span>
-						<span>🔱 3048</span>
+						<span>⭐ 21253</span>
+						<span>🔱 3062</span>
 					</div>
 				<div class="stars-today">⭐ 2057 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/mrdoob/three.js" target="_blank">
-    
-
-
-      
-        mrdoob /
-
-      three.js</a></p>
-				<p>
-      JavaScript 3D Library.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 123131</span>
-						<span>🔱 37573</span>
-					</div>
-				<div class="stars-today">⭐ 3584 stars this month</div>
 				</div>
 			</div>
 	

@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026-12-28
-date: 2026-12-28T08:53:37Z
+date: 2026-12-28T20:23:41Z
 categories:
 - daily
 keywords:
@@ -14,28 +14,6 @@ keywords:
 	<main class="container">
         <div class="repo-list" id="repoList">
 
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/Thysrael/Horizon" target="_blank">
-    
-
-
-      
-        Thysrael /
-
-      Horizon</a></p>
-				<p>
-      📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 21861</span>
-						<span>🔱 2902</span>
-					</div>
-				<div class="stars-today">⭐ 1579 stars today</div>
-				</div>
-			</div>
 	
 			<div class="repo-card">
 				<p><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank">
@@ -52,230 +30,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 9739</span>
-						<span>🔱 869</span>
+						<span>⭐ 10538</span>
+						<span>🔱 912</span>
 					</div>
-				<div class="stars-today">⭐ 770 stars today</div>
+				<div class="stars-today">⭐ 1490 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/Panniantong/Agent-Reach" target="_blank">
+				<p><a href="https://github.com/Thysrael/Horizon" target="_blank">
     
 
 
       
-        Panniantong /
+        Thysrael /
 
-      Agent-Reach</a></p>
+      Horizon</a></p>
 				<p>
-      Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+      📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 127681</span>
-						<span>🔱 11557</span>
+						<span>⭐ 22469</span>
+						<span>🔱 2954</span>
 					</div>
-				<div class="stars-today">⭐ 1913 stars today</div>
+				<div class="stars-today">⭐ 1851 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/sergebulaev/linkedin-skills" target="_blank">
+				<p><a href="https://github.com/thisnick/agent-wechat" target="_blank">
     
 
 
       
-        sergebulaev /
+        thisnick /
 
-      linkedin-skills</a></p>
+      agent-wechat</a></p>
 				<p>
-      Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
+      Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 3373</span>
+						<span>🔱 1540</span>
+					</div>
+				<div class="stars-today">⭐ 873 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/BitterSecurity/Decepticon" target="_blank">
+    
+
+
+      
+        BitterSecurity /
+
+      Decepticon</a></p>
+				<p>
+      Autonomous Hacking Agent for Red Team
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 8390</span>
-						<span>🔱 1172</span>
+						<span>⭐ 27766</span>
+						<span>🔱 4876</span>
 					</div>
-				<div class="stars-today">⭐ 675 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/google/or-tools" target="_blank">
-    
-
-
-      
-        google /
-
-      or-tools</a></p>
-				<p>
-      Google's Operations Research tools:
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 C++</span>
-						<span>⭐ 16199</span>
-						<span>🔱 2770</span>
-					</div>
-				<div class="stars-today">⭐ 649 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/opendatalab/MinerU" target="_blank">
-    
-
-
-      
-        opendatalab /
-
-      MinerU</a></p>
-				<p>
-      Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 87657</span>
-						<span>🔱 7130</span>
-					</div>
-				<div class="stars-today">⭐ 963 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/google-gemini/demolab" target="_blank">
-    
-
-
-      
-        google-gemini /
-
-      demolab</a></p>
-				<p>
-      Skills, prompts, and scripts used to build and reproduce Gemini model demos
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 11516</span>
-						<span>🔱 711</span>
-					</div>
-				<div class="stars-today">⭐ 504 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/openai/whisper" target="_blank">
-    
-
-
-      
-        openai /
-
-      whisper</a></p>
-				<p>
-      Robust Speech Recognition via Large-Scale Weak Supervision
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 116562</span>
-						<span>🔱 14135</span>
-					</div>
-				<div class="stars-today">⭐ 204 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/yushui2022/Moltskin-Browser" target="_blank">
-    
-
-
-      
-        yushui2022 /
-
-      Moltskin-Browser</a></p>
-				<p>
-      Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 1485</span>
-						<span>🔱 263</span>
-					</div>
-				<div class="stars-today">⭐ 227 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/HeyPuter/everything" target="_blank">
-    
-
-
-      
-        HeyPuter /
-
-      everything</a></p>
-				<p>
-      We're rebuilding and open-sourcing the world’s software from scratch.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 15514</span>
-						<span>🔱 1545</span>
-					</div>
-				<div class="stars-today">⭐ 1529 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/agegr/pi-web" target="_blank">
-    
-
-
-      
-        agegr /
-
-      pi-web</a></p>
-				<p>
-      Web UI for the pi coding agent
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 9675</span>
-						<span>🔱 1456</span>
-					</div>
-				<div class="stars-today">⭐ 200 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/lusor-ai/lusor" target="_blank">
-    
-
-
-      
-        lusor-ai /
-
-      lusor</a></p>
-				<p>
-      Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 2087</span>
-						<span>🔱 362</span>
-					</div>
-				<div class="stars-today">⭐ 58 stars today</div>
+				<div class="stars-today">⭐ 1547 stars today</div>
 				</div>
 			</div>
 	
@@ -294,10 +118,142 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 8368</span>
-						<span>🔱 847</span>
+						<span>⭐ 8609</span>
+						<span>🔱 865</span>
 					</div>
-				<div class="stars-today">⭐ 230 stars today</div>
+				<div class="stars-today">⭐ 680 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/lusor-ai/lusor" target="_blank">
+    
+
+
+      
+        lusor-ai /
+
+      lusor</a></p>
+				<p>
+      Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 2478</span>
+						<span>🔱 394</span>
+					</div>
+				<div class="stars-today">⭐ 922 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/google/or-tools" target="_blank">
+    
+
+
+      
+        google /
+
+      or-tools</a></p>
+				<p>
+      Google's Operations Research tools:
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 C++</span>
+						<span>⭐ 16451</span>
+						<span>🔱 2792</span>
+					</div>
+				<div class="stars-today">⭐ 604 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/yushui2022/Moltskin-Browser" target="_blank">
+    
+
+
+      
+        yushui2022 /
+
+      Moltskin-Browser</a></p>
+				<p>
+      Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 1587</span>
+						<span>🔱 281</span>
+					</div>
+				<div class="stars-today">⭐ 532 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/Panniantong/Agent-Reach" target="_blank">
+    
+
+
+      
+        Panniantong /
+
+      Agent-Reach</a></p>
+				<p>
+      Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 128455</span>
+						<span>🔱 11593</span>
+					</div>
+				<div class="stars-today">⭐ 2228 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/opendatalab/MinerU" target="_blank">
+    
+
+
+      
+        opendatalab /
+
+      MinerU</a></p>
+				<p>
+      Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 88166</span>
+						<span>🔱 7153</span>
+					</div>
+				<div class="stars-today">⭐ 1076 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/sergebulaev/linkedin-skills" target="_blank">
+    
+
+
+      
+        sergebulaev /
+
+      linkedin-skills</a></p>
+				<p>
+      Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 8807</span>
+						<span>🔱 1195</span>
+					</div>
+				<div class="stars-today">⭐ 911 stars today</div>
 				</div>
 			</div>
 	
