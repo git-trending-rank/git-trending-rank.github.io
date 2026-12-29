@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026-12-29
-date: 2026-12-29T04:02:24Z
+date: 2026-12-29T14:00:46Z
 categories:
 - daily
 keywords:
@@ -30,54 +30,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 11195</span>
-						<span>🔱 945</span>
+						<span>⭐ 12268</span>
+						<span>🔱 1017</span>
 					</div>
-				<div class="stars-today">⭐ 1492 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/Thysrael/Horizon" target="_blank">
-    
-
-
-      
-        Thysrael /
-
-      Horizon</a></p>
-				<p>
-      📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 22868</span>
-						<span>🔱 2983</span>
-					</div>
-				<div class="stars-today">⭐ 1853 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/thisnick/agent-wechat" target="_blank">
-    
-
-
-      
-        thisnick /
-
-      agent-wechat</a></p>
-				<p>
-      Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 3986</span>
-						<span>🔱 1724</span>
-					</div>
-				<div class="stars-today">⭐ 841 stars today</div>
+				<div class="stars-today">⭐ 2028 stars today</div>
 				</div>
 			</div>
 	
@@ -96,98 +52,98 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 28543</span>
-						<span>🔱 5011</span>
+						<span>⭐ 29483</span>
+						<span>🔱 5208</span>
 					</div>
-				<div class="stars-today">⭐ 1546 stars today</div>
+				<div class="stars-today">⭐ 2514 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/NVIDIA/warp" target="_blank">
+				<p><a href="https://github.com/Thysrael/Horizon" target="_blank">
     
 
 
       
-        NVIDIA /
+        Thysrael /
 
-      warp</a></p>
+      Horizon</a></p>
 				<p>
-      A Python framework for GPU-accelerated simulation, robotics, and machine learning.
+      📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 8773</span>
-						<span>🔱 872</span>
+						<span>⭐ 23347</span>
+						<span>🔱 3032</span>
 					</div>
-				<div class="stars-today">⭐ 680 stars today</div>
+				<div class="stars-today">⭐ 1223 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/lusor-ai/lusor" target="_blank">
+				<p><a href="https://github.com/thisnick/agent-wechat" target="_blank">
     
 
 
       
-        lusor-ai /
+        thisnick /
 
-      lusor</a></p>
+      agent-wechat</a></p>
 				<p>
-      Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.
+      Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 4865</span>
+						<span>🔱 2039</span>
+					</div>
+				<div class="stars-today">⭐ 1875 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/shinyobjectz/raea" target="_blank">
+    
+
+
+      
+        shinyobjectz /
+
+      raea</a></p>
+				<p>
+      Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 2729</span>
-						<span>🔱 407</span>
+						<span>⭐ 7187</span>
+						<span>🔱 571</span>
 					</div>
-				<div class="stars-today">⭐ 920 stars today</div>
+				<div class="stars-today">⭐ 222 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/google/or-tools" target="_blank">
+				<p><a href="https://github.com/infiniflow/ragflow" target="_blank">
     
 
 
       
-        google /
+        infiniflow /
 
-      or-tools</a></p>
+      ragflow</a></p>
 				<p>
-      Google's Operations Research tools:
+      RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 C++</span>
-						<span>⭐ 16628</span>
-						<span>🔱 2799</span>
+						<span>🔠 Go</span>
+						<span>⭐ 96444</span>
+						<span>🔱 11829</span>
 					</div>
-				<div class="stars-today">⭐ 605 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/yushui2022/Moltskin-Browser" target="_blank">
-    
-
-
-      
-        yushui2022 /
-
-      Moltskin-Browser</a></p>
-				<p>
-      Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 1795</span>
-						<span>🔱 292</span>
-					</div>
-				<div class="stars-today">⭐ 532 stars today</div>
+				<div class="stars-today">⭐ 273 stars today</div>
 				</div>
 			</div>
 	
@@ -206,54 +162,98 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 128912</span>
-						<span>🔱 11617</span>
+						<span>⭐ 129697</span>
+						<span>🔱 11656</span>
 					</div>
-				<div class="stars-today">⭐ 2232 stars today</div>
+				<div class="stars-today">⭐ 1682 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/opendatalab/MinerU" target="_blank">
+				<p><a href="https://github.com/mattpocock/skills" target="_blank">
     
 
 
       
-        opendatalab /
+        mattpocock /
 
-      MinerU</a></p>
+      skills</a></p>
 				<p>
-      Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+      Skills for Real Engineers. Straight from my .agents directory.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 88499</span>
-						<span>🔱 7170</span>
+						<span>🔠 Shell</span>
+						<span>⭐ 360218</span>
+						<span>🔱 30494</span>
 					</div>
-				<div class="stars-today">⭐ 1071 stars today</div>
+				<div class="stars-today">⭐ 1073 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/sergebulaev/linkedin-skills" target="_blank">
+				<p><a href="https://github.com/pbakaus/impeccable" target="_blank">
     
 
 
       
-        sergebulaev /
+        pbakaus /
 
-      linkedin-skills</a></p>
+      impeccable</a></p>
 				<p>
-      Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
+      The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 132564</span>
+						<span>🔱 8132</span>
+					</div>
+				<div class="stars-today">⭐ 528 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/HeyPuter/everything" target="_blank">
+    
+
+
+      
+        HeyPuter /
+
+      everything</a></p>
+				<p>
+      We're rebuilding and open-sourcing the world’s software from scratch.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 16594</span>
+						<span>🔱 1637</span>
+					</div>
+				<div class="stars-today">⭐ 2380 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/NousResearch/hermes-agent" target="_blank">
+    
+
+
+      
+        NousResearch /
+
+      hermes-agent</a></p>
+				<p>
+      The agent that grows with you
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 9044</span>
-						<span>🔱 1201</span>
+						<span>⭐ 277207</span>
+						<span>🔱 63757</span>
 					</div>
-				<div class="stars-today">⭐ 910 stars today</div>
+				<div class="stars-today">⭐ 365 stars today</div>
 				</div>
 			</div>
 	

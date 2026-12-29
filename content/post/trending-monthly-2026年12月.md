@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-29T04:02:25Z
+date: 2026-12-29T14:00:47Z
 categories:
 - monthly
 keywords:
@@ -30,10 +30,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 28547</span>
-						<span>🔱 5011</span>
+						<span>⭐ 29483</span>
+						<span>🔱 5208</span>
 					</div>
 				<div class="stars-today">⭐ 20027 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/google-gemini/demolab" target="_blank">
+    
+
+
+      
+        google-gemini /
+
+      demolab</a></p>
+				<p>
+      Skills, prompts, and scripts used to build and reproduce Gemini model demos
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 11803</span>
+						<span>🔱 733</span>
+					</div>
+				<div class="stars-today">⭐ 9950 stars this month</div>
 				</div>
 			</div>
 	
@@ -52,8 +74,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 10810</span>
-						<span>🔱 1877</span>
+						<span>⭐ 10913</span>
+						<span>🔱 1894</span>
 					</div>
 				<div class="stars-today">⭐ 8430 stars this month</div>
 				</div>
@@ -74,32 +96,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 56643</span>
-						<span>🔱 20270</span>
+						<span>⭐ 57469</span>
+						<span>🔱 20572</span>
 					</div>
 				<div class="stars-today">⭐ 32080 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/langbot-app/LangBot" target="_blank">
-    
-
-
-      
-        langbot-app /
-
-      LangBot</a></p>
-				<p>
-      AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 27739</span>
-						<span>🔱 2617</span>
-					</div>
-				<div class="stars-today">⭐ 8515 stars this month</div>
 				</div>
 			</div>
 	
@@ -118,10 +118,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 220651</span>
-						<span>🔱 14377</span>
+						<span>⭐ 222171</span>
+						<span>🔱 14498</span>
 					</div>
 				<div class="stars-today">⭐ 76969 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/langbot-app/LangBot" target="_blank">
+    
+
+
+      
+        langbot-app /
+
+      LangBot</a></p>
+				<p>
+      AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 27827</span>
+						<span>🔱 2623</span>
+					</div>
+				<div class="stars-today">⭐ 8515 stars this month</div>
 				</div>
 			</div>
 	
@@ -140,32 +162,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 13476</span>
-						<span>🔱 1563</span>
+						<span>⭐ 13522</span>
+						<span>🔱 1569</span>
 					</div>
 				<div class="stars-today">⭐ 5116 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/p-e-w/heretic" target="_blank">
-    
-
-
-      
-        p-e-w /
-
-      heretic</a></p>
-				<p>
-      Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 50239</span>
-						<span>🔱 11528</span>
-					</div>
-				<div class="stars-today">⭐ 6892 stars this month</div>
 				</div>
 			</div>
 	
@@ -184,8 +184,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 </span>
-						<span>⭐ 148063</span>
-						<span>🔱 15727</span>
+						<span>⭐ 148488</span>
+						<span>🔱 15744</span>
 					</div>
 				<div class="stars-today">⭐ 18612 stars this month</div>
 				</div>
@@ -206,8 +206,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 8577</span>
-						<span>🔱 833</span>
+						<span>⭐ 8618</span>
+						<span>🔱 840</span>
 					</div>
 				<div class="stars-today">⭐ 3743 stars this month</div>
 				</div>
@@ -228,10 +228,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 45054</span>
-						<span>🔱 2961</span>
+						<span>⭐ 45138</span>
+						<span>🔱 2969</span>
 					</div>
 				<div class="stars-today">⭐ 10685 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/p-e-w/heretic" target="_blank">
+    
+
+
+      
+        p-e-w /
+
+      heretic</a></p>
+				<p>
+      Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 50307</span>
+						<span>🔱 11564</span>
+					</div>
+				<div class="stars-today">⭐ 6892 stars this month</div>
 				</div>
 			</div>
 	
@@ -250,8 +272,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Dart</span>
-						<span>⭐ 83632</span>
-						<span>🔱 3475</span>
+						<span>⭐ 84288</span>
+						<span>🔱 3496</span>
 					</div>
 				<div class="stars-today">⭐ 51425 stars this month</div>
 				</div>
@@ -272,10 +294,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 14526</span>
-						<span>🔱 1485</span>
+						<span>⭐ 14569</span>
+						<span>🔱 1486</span>
 					</div>
 				<div class="stars-today">⭐ 5983 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/Thysrael/Horizon" target="_blank">
+    
+
+
+      
+        Thysrael /
+
+      Horizon</a></p>
+				<p>
+      📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 23347</span>
+						<span>🔱 3032</span>
+					</div>
+				<div class="stars-today">⭐ 7322 stars this month</div>
 				</div>
 			</div>
 	
@@ -294,8 +338,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 28182</span>
-						<span>🔱 1826</span>
+						<span>⭐ 28332</span>
+						<span>🔱 1834</span>
 					</div>
 				<div class="stars-today">⭐ 12373 stars this month</div>
 				</div>
@@ -316,54 +360,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 4512</span>
-						<span>🔱 424</span>
+						<span>⭐ 4591</span>
+						<span>🔱 426</span>
 					</div>
 				<div class="stars-today">⭐ 1585 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/mvanhorn/last30days-skill" target="_blank">
-    
-
-
-      
-        mvanhorn /
-
-      last30days-skill</a></p>
-				<p>
-      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 88517</span>
-						<span>🔱 7859</span>
-					</div>
-				<div class="stars-today">⭐ 12086 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/cursor/plugins" target="_blank">
-    
-
-
-      
-        cursor /
-
-      plugins</a></p>
-				<p>
-      Cursor plugin specification and official plugins
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 28476</span>
-						<span>🔱 3116</span>
-					</div>
-				<div class="stars-today">⭐ 8325 stars this month</div>
 				</div>
 			</div>
 	
@@ -382,76 +382,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 76734</span>
-						<span>🔱 7386</span>
+						<span>⭐ 76833</span>
+						<span>🔱 7393</span>
 					</div>
 				<div class="stars-today">⭐ 7323 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/unslothai/unsloth" target="_blank">
+				<p><a href="https://github.com/EL4CTEO/blender-skills" target="_blank">
     
 
 
       
-        unslothai /
+        EL4CTEO /
 
-      unsloth</a></p>
+      blender-skills</a></p>
 				<p>
-      Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
+      Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 85635</span>
-						<span>🔱 8034</span>
+						<span>⭐ 8163</span>
+						<span>🔱 695</span>
 					</div>
-				<div class="stars-today">⭐ 5373 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/sickn33/agentic-awesome-skills" target="_blank">
-    
-
-
-      
-        sickn33 /
-
-      agentic-awesome-skills</a></p>
-				<p>
-      4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 55793</span>
-						<span>🔱 7980</span>
-					</div>
-				<div class="stars-today">⭐ 5319 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/jundot/omlx" target="_blank">
-    
-
-
-      
-        jundot /
-
-      omlx</a></p>
-				<p>
-      LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 26508</span>
-						<span>🔱 2564</span>
-					</div>
-				<div class="stars-today">⭐ 2503 stars this month</div>
+				<div class="stars-today">⭐ 5075 stars this month</div>
 				</div>
 			</div>
 	
@@ -470,10 +426,98 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 21319</span>
-						<span>🔱 3066</span>
+						<span>⭐ 21398</span>
+						<span>🔱 3080</span>
 					</div>
 				<div class="stars-today">⭐ 2261 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/cursor/plugins" target="_blank">
+    
+
+
+      
+        cursor /
+
+      plugins</a></p>
+				<p>
+      Cursor plugin specification and official plugins
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 29342</span>
+						<span>🔱 3182</span>
+					</div>
+				<div class="stars-today">⭐ 8325 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/unslothai/unsloth" target="_blank">
+    
+
+
+      
+        unslothai /
+
+      unsloth</a></p>
+				<p>
+      Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 85692</span>
+						<span>🔱 8044</span>
+					</div>
+				<div class="stars-today">⭐ 5373 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/mvanhorn/last30days-skill" target="_blank">
+    
+
+
+      
+        mvanhorn /
+
+      last30days-skill</a></p>
+				<p>
+      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 88630</span>
+						<span>🔱 7872</span>
+					</div>
+				<div class="stars-today">⭐ 12086 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank">
+    
+
+
+      
+        0x0funky /
+
+      agent-sprite-forge</a></p>
+				<p>
+      Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 12268</span>
+						<span>🔱 1017</span>
+					</div>
+				<div class="stars-today">⭐ 4310 stars this month</div>
 				</div>
 			</div>
 	
