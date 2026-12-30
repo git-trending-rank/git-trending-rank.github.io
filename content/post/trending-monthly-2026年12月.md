@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年12月
-date: 2026-12-30T03:48:07Z
+date: 2026-12-30T11:21:28Z
 categories:
 - monthly
 keywords:
@@ -30,10 +30,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 30641</span>
-						<span>🔱 5386</span>
+						<span>⭐ 31221</span>
+						<span>🔱 5476</span>
 					</div>
 				<div class="stars-today">⭐ 22629 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/Leonxlnx/cinetic" target="_blank">
+    
+
+
+      
+        Leonxlnx /
+
+      cinetic</a></p>
+				<p>
+      Cinematic launch films and motion design from code, directed by your coding agent.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 16084</span>
+						<span>🔱 1032</span>
+					</div>
+				<div class="stars-today">⭐ 14602 stars this month</div>
 				</div>
 			</div>
 	
@@ -52,8 +74,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 11920</span>
-						<span>🔱 742</span>
+						<span>⭐ 12000</span>
+						<span>🔱 743</span>
 					</div>
 				<div class="stars-today">⭐ 9343 stars this month</div>
 				</div>
@@ -74,8 +96,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 11047</span>
-						<span>🔱 1925</span>
+						<span>⭐ 11116</span>
+						<span>🔱 1946</span>
 					</div>
 				<div class="stars-today">⭐ 8607 stars this month</div>
 				</div>
@@ -96,32 +118,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 58447</span>
-						<span>🔱 20967</span>
+						<span>⭐ 58987</span>
+						<span>🔱 21168</span>
 					</div>
 				<div class="stars-today">⭐ 32580 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/stablyai/orca" target="_blank">
-    
-
-
-      
-        stablyai /
-
-      orca</a></p>
-				<p>
-      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 223580</span>
-						<span>🔱 14608</span>
-					</div>
-				<div class="stars-today">⭐ 78849 stars this month</div>
 				</div>
 			</div>
 	
@@ -140,10 +140,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 27936</span>
-						<span>🔱 2629</span>
+						<span>⭐ 28008</span>
+						<span>🔱 2637</span>
 					</div>
 				<div class="stars-today">⭐ 8715 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/stablyai/orca" target="_blank">
+    
+
+
+      
+        stablyai /
+
+      orca</a></p>
+				<p>
+      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 224748</span>
+						<span>🔱 14688</span>
+					</div>
+				<div class="stars-today">⭐ 78849 stars this month</div>
 				</div>
 			</div>
 	
@@ -162,8 +184,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 13580</span>
-						<span>🔱 1578</span>
+						<span>⭐ 13619</span>
+						<span>🔱 1580</span>
 					</div>
 				<div class="stars-today">⭐ 5229 stars this month</div>
 				</div>
@@ -184,10 +206,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 </span>
-						<span>⭐ 148886</span>
-						<span>🔱 15771</span>
+						<span>⭐ 149110</span>
+						<span>🔱 15786</span>
 					</div>
 				<div class="stars-today">⭐ 19330 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/Thysrael/Horizon" target="_blank">
+    
+
+
+      
+        Thysrael /
+
+      Horizon</a></p>
+				<p>
+      📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 24345</span>
+						<span>🔱 3135</span>
+					</div>
+				<div class="stars-today">⭐ 8209 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank">
+    
+
+
+      
+        0x0funky /
+
+      agent-sprite-forge</a></p>
+				<p>
+      Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 14225</span>
+						<span>🔱 1146</span>
+					</div>
+				<div class="stars-today">⭐ 6077 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank">
+    
+
+
+      
+        kalil0321 /
+
+      reverse-api-engineer</a></p>
+				<p>
+      Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 15702</span>
+						<span>🔱 1461</span>
+					</div>
+				<div class="stars-today">⭐ 11066 stars this month</div>
 				</div>
 			</div>
 	
@@ -206,8 +294,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 8680</span>
-						<span>🔱 843</span>
+						<span>⭐ 8715</span>
+						<span>🔱 848</span>
 					</div>
 				<div class="stars-today">⭐ 3807 stars this month</div>
 				</div>
@@ -228,32 +316,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 45237</span>
-						<span>🔱 2975</span>
+						<span>⭐ 45276</span>
+						<span>🔱 2978</span>
 					</div>
 				<div class="stars-today">⭐ 10840 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/p-e-w/heretic" target="_blank">
-    
-
-
-      
-        p-e-w /
-
-      heretic</a></p>
-				<p>
-      Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 50406</span>
-						<span>🔱 11607</span>
-					</div>
-				<div class="stars-today">⭐ 6697 stars this month</div>
 				</div>
 			</div>
 	
@@ -272,54 +338,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Dart</span>
-						<span>⭐ 84925</span>
-						<span>🔱 3516</span>
+						<span>⭐ 85442</span>
+						<span>🔱 3532</span>
 					</div>
 				<div class="stars-today">⭐ 52290 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/MengTo/Skills" target="_blank">
-    
-
-
-      
-        MengTo /
-
-      Skills</a></p>
-				<p>
-      Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 HTML</span>
-						<span>⭐ 14639</span>
-						<span>🔱 1489</span>
-					</div>
-				<div class="stars-today">⭐ 6050 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/Thysrael/Horizon" target="_blank">
-    
-
-
-      
-        Thysrael /
-
-      Horizon</a></p>
-				<p>
-      📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 23976</span>
-						<span>🔱 3094</span>
-					</div>
-				<div class="stars-today">⭐ 8209 stars this month</div>
 				</div>
 			</div>
 	
@@ -338,10 +360,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 28509</span>
-						<span>🔱 1838</span>
+						<span>⭐ 28627</span>
+						<span>🔱 1846</span>
 					</div>
 				<div class="stars-today">⭐ 12884 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/MengTo/Skills" target="_blank">
+    
+
+
+      
+        MengTo /
+
+      Skills</a></p>
+				<p>
+      Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 HTML</span>
+						<span>⭐ 14681</span>
+						<span>🔱 1490</span>
+					</div>
+				<div class="stars-today">⭐ 6050 stars this month</div>
 				</div>
 			</div>
 	
@@ -360,76 +404,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 4666</span>
-						<span>🔱 432</span>
+						<span>⭐ 4720</span>
+						<span>🔱 433</span>
 					</div>
 				<div class="stars-today">⭐ 1782 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank">
-    
-
-
-      
-        shanraisshan /
-
-      claude-code-best-practice</a></p>
-				<p>
-      from vibe coding to agentic engineering - practice makes claude perfect
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 HTML</span>
-						<span>⭐ 76956</span>
-						<span>🔱 7401</span>
-					</div>
-				<div class="stars-today">⭐ 7580 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/EL4CTEO/blender-skills" target="_blank">
-    
-
-
-      
-        EL4CTEO /
-
-      blender-skills</a></p>
-				<p>
-      Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 8330</span>
-						<span>🔱 708</span>
-					</div>
-				<div class="stars-today">⭐ 5077 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/Wan-Video/Wan2.2" target="_blank">
-    
-
-
-      
-        Wan-Video /
-
-      Wan2.2</a></p>
-				<p>
-      Wan: Open and Advanced Large-Scale Video Generative Models
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 21486</span>
-						<span>🔱 3091</span>
-					</div>
-				<div class="stars-today">⭐ 2449 stars this month</div>
 				</div>
 			</div>
 	
@@ -448,10 +426,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 30787</span>
-						<span>🔱 3273</span>
+						<span>⭐ 31526</span>
+						<span>🔱 3350</span>
 					</div>
 				<div class="stars-today">⭐ 9082 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank">
+    
+
+
+      
+        shanraisshan /
+
+      claude-code-best-practice</a></p>
+				<p>
+      from vibe coding to agentic engineering - practice makes claude perfect
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 HTML</span>
+						<span>⭐ 77013</span>
+						<span>🔱 7403</span>
+					</div>
+				<div class="stars-today">⭐ 7580 stars this month</div>
 				</div>
 			</div>
 	
@@ -470,54 +470,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 85773</span>
-						<span>🔱 8057</span>
+						<span>⭐ 85813</span>
+						<span>🔱 8061</span>
 					</div>
 				<div class="stars-today">⭐ 5468 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/mvanhorn/last30days-skill" target="_blank">
+				<p><a href="https://github.com/Wan-Video/Wan2.2" target="_blank">
     
 
 
       
-        mvanhorn /
+        Wan-Video /
 
-      last30days-skill</a></p>
+      Wan2.2</a></p>
 				<p>
-      The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+      Wan: Open and Advanced Large-Scale Video Generative Models
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 88800</span>
-						<span>🔱 7891</span>
+						<span>⭐ 21546</span>
+						<span>🔱 3094</span>
 					</div>
-				<div class="stars-today">⭐ 11848 stars this month</div>
+				<div class="stars-today">⭐ 2449 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank">
+				<p><a href="https://github.com/sickn33/agentic-awesome-skills" target="_blank">
     
 
 
       
-        0x0funky /
+        sickn33 /
 
-      agent-sprite-forge</a></p>
+      agentic-awesome-skills</a></p>
 				<p>
-      Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+      4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 13407</span>
-						<span>🔱 1093</span>
+						<span>⭐ 55955</span>
+						<span>🔱 8028</span>
 					</div>
-				<div class="stars-today">⭐ 6077 stars this month</div>
+				<div class="stars-today">⭐ 5532 stars this month</div>
 				</div>
 			</div>
 	
