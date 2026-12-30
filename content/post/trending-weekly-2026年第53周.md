@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026年第53周
-date: 2026-12-29T21:56:36Z
+date: 2026-12-30T03:48:06Z
 categories:
 - weekly
 keywords:
@@ -30,10 +30,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 23688</span>
-						<span>🔱 3063</span>
+						<span>⭐ 23977</span>
+						<span>🔱 3094</span>
 					</div>
-				<div class="stars-today">⭐ 6163 stars this week</div>
+				<div class="stars-today">⭐ 7285 stars this week</div>
 				</div>
 			</div>
 	
@@ -52,10 +52,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 14476</span>
-						<span>🔱 1303</span>
+						<span>⭐ 14576</span>
+						<span>🔱 1311</span>
 					</div>
-				<div class="stars-today">⭐ 7304 stars this week</div>
+				<div class="stars-today">⭐ 7007 stars this week</div>
 				</div>
 			</div>
 	
@@ -74,10 +74,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 15347</span>
-						<span>🔱 1439</span>
+						<span>⭐ 15487</span>
+						<span>🔱 1449</span>
 					</div>
-				<div class="stars-today">⭐ 7825 stars this week</div>
+				<div class="stars-today">⭐ 8120 stars this week</div>
 				</div>
 			</div>
 	
@@ -96,10 +96,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 12860</span>
-						<span>🔱 1066</span>
+						<span>⭐ 13407</span>
+						<span>🔱 1093</span>
 					</div>
-				<div class="stars-today">⭐ 3153 stars this week</div>
+				<div class="stars-today">⭐ 5225 stars this week</div>
 				</div>
 			</div>
 	
@@ -118,10 +118,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 103221</span>
-						<span>🔱 14965</span>
+						<span>⭐ 103284</span>
+						<span>🔱 14970</span>
 					</div>
-				<div class="stars-today">⭐ 2978 stars this week</div>
+				<div class="stars-today">⭐ 2906 stars this week</div>
 				</div>
 			</div>
 	
@@ -140,10 +140,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 15738</span>
-						<span>🔱 1010</span>
+						<span>⭐ 15869</span>
+						<span>🔱 1020</span>
 					</div>
-				<div class="stars-today">⭐ 6968 stars this week</div>
+				<div class="stars-today">⭐ 5743 stars this week</div>
 				</div>
 			</div>
 	
@@ -162,10 +162,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 11370</span>
-						<span>🔱 1049</span>
+						<span>⭐ 11433</span>
+						<span>🔱 1055</span>
 					</div>
-				<div class="stars-today">⭐ 5340 stars this week</div>
+				<div class="stars-today">⭐ 3589 stars this week</div>
 				</div>
 			</div>
 	
@@ -184,10 +184,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 175725</span>
-						<span>🔱 18181</span>
+						<span>⭐ 175917</span>
+						<span>🔱 18198</span>
 					</div>
-				<div class="stars-today">⭐ 8272 stars this week</div>
+				<div class="stars-today">⭐ 8920 stars this week</div>
 				</div>
 			</div>
 	
@@ -206,10 +206,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 30851</span>
+						<span>⭐ 30874</span>
 						<span>🔱 6871</span>
 					</div>
-				<div class="stars-today">⭐ 1426 stars this week</div>
+				<div class="stars-today">⭐ 1505 stars this week</div>
 				</div>
 			</div>
 	
@@ -228,10 +228,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 15329</span>
-						<span>🔱 1115</span>
+						<span>⭐ 15368</span>
+						<span>🔱 1116</span>
 					</div>
-				<div class="stars-today">⭐ 2923 stars this week</div>
+				<div class="stars-today">⭐ 2379 stars this week</div>
 				</div>
 			</div>
 	
@@ -250,10 +250,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 130145</span>
-						<span>🔱 11684</span>
+						<span>⭐ 130493</span>
+						<span>🔱 11712</span>
 					</div>
-				<div class="stars-today">⭐ 5726 stars this week</div>
+				<div class="stars-today">⭐ 6938 stars this week</div>
 				</div>
 			</div>
 	
@@ -272,10 +272,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C</span>
-						<span>⭐ 4539</span>
-						<span>🔱 406</span>
+						<span>⭐ 4575</span>
+						<span>🔱 413</span>
 					</div>
-				<div class="stars-today">⭐ 1556 stars this week</div>
+				<div class="stars-today">⭐ 1641 stars this week</div>
 				</div>
 			</div>
 	
@@ -294,10 +294,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 9389</span>
-						<span>🔱 1212</span>
+						<span>⭐ 9440</span>
+						<span>🔱 1216</span>
 					</div>
-				<div class="stars-today">⭐ 1953 stars this week</div>
+				<div class="stars-today">⭐ 2594 stars this week</div>
 				</div>
 			</div>
 	
@@ -316,10 +316,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 44839</span>
-						<span>🔱 6999</span>
+						<span>⭐ 44883</span>
+						<span>🔱 7000</span>
 					</div>
-				<div class="stars-today">⭐ 3228 stars this week</div>
+				<div class="stars-today">⭐ 2686 stars this week</div>
 				</div>
 			</div>
 	
@@ -338,10 +338,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 30200</span>
-						<span>🔱 5315</span>
+						<span>⭐ 30641</span>
+						<span>🔱 5386</span>
 					</div>
-				<div class="stars-today">⭐ 5795 stars this week</div>
+				<div class="stars-today">⭐ 7201 stars this week</div>
 				</div>
 			</div>
 	
@@ -360,10 +360,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 8738</span>
+						<span>⭐ 8761</span>
 						<span>🔱 781</span>
 					</div>
-				<div class="stars-today">⭐ 1054 stars this week</div>
+				<div class="stars-today">⭐ 1075 stars this week</div>
 				</div>
 			</div>
 	
@@ -382,10 +382,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 16881</span>
+						<span>⭐ 16917</span>
 						<span>🔱 2812</span>
 					</div>
-				<div class="stars-today">⭐ 1609 stars this week</div>
+				<div class="stars-today">⭐ 2132 stars this week</div>
 				</div>
 			</div>
 	
@@ -404,10 +404,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 89020</span>
-						<span>🔱 7191</span>
+						<span>⭐ 89103</span>
+						<span>🔱 7199</span>
 					</div>
-				<div class="stars-today">⭐ 2587 stars this week</div>
+				<div class="stars-today">⭐ 3455 stars this week</div>
 				</div>
 			</div>
 	
