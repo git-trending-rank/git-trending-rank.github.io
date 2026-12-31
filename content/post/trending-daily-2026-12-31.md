@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2026-12-31
-date: 2026-12-31T08:39:46Z
+date: 2026-12-31T17:32:48Z
 categories:
 - daily
 keywords:
@@ -14,28 +14,6 @@ keywords:
 	<main class="container">
         <div class="repo-list" id="repoList">
 
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/cursor/plugins" target="_blank">
-    
-
-
-      
-        cursor /
-
-      plugins</a></p>
-				<p>
-      Cursor plugin specification and official plugins
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 33441</span>
-						<span>🔱 3551</span>
-					</div>
-				<div class="stars-today">⭐ 2574 stars today</div>
-				</div>
-			</div>
 	
 			<div class="repo-card">
 				<p><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank">
@@ -52,10 +30,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 15283</span>
-						<span>🔱 1227</span>
+						<span>⭐ 15733</span>
+						<span>🔱 1275</span>
 					</div>
-				<div class="stars-today">⭐ 2326 stars today</div>
+				<div class="stars-today">⭐ 1251 stars today</div>
 				</div>
 			</div>
 	
@@ -74,142 +52,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 362871</span>
-						<span>🔱 30680</span>
+						<span>⭐ 363376</span>
+						<span>🔱 30727</span>
 					</div>
-				<div class="stars-today">⭐ 1689 stars today</div>
+				<div class="stars-today">⭐ 1482 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/OpenBMB/VoxCPM" target="_blank">
+				<p><a href="https://github.com/KeygraphHQ/shannon" target="_blank">
     
 
 
       
-        OpenBMB /
+        KeygraphHQ /
 
-      VoxCPM</a></p>
+      shannon</a></p>
 				<p>
-      VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning
+      Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 46991</span>
-						<span>🔱 5308</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 55870</span>
+						<span>🔱 6597</span>
 					</div>
-				<div class="stars-today">⭐ 495 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/pbakaus/impeccable" target="_blank">
-    
-
-
-      
-        pbakaus /
-
-      impeccable</a></p>
-				<p>
-      The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 134351</span>
-						<span>🔱 8218</span>
-					</div>
-				<div class="stars-today">⭐ 1065 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/BitterSecurity/Decepticon" target="_blank">
-    
-
-
-      
-        BitterSecurity /
-
-      Decepticon</a></p>
-				<p>
-      Autonomous Hacking Agent for Red Team
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 32559</span>
-						<span>🔱 5722</span>
-					</div>
-				<div class="stars-today">⭐ 2052 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/infiniflow/ragflow" target="_blank">
-    
-
-
-      
-        infiniflow /
-
-      ragflow</a></p>
-				<p>
-      RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 97394</span>
-						<span>🔱 11936</span>
-					</div>
-				<div class="stars-today">⭐ 635 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/thisnick/agent-wechat" target="_blank">
-    
-
-
-      
-        thisnick /
-
-      agent-wechat</a></p>
-				<p>
-      Paused. Updates: thisnick.me/updates
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 HTML</span>
-						<span>⭐ 5823</span>
-						<span>🔱 2354</span>
-					</div>
-				<div class="stars-today">⭐ 1024 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/coreyhaines31/marketingskills" target="_blank">
-    
-
-
-      
-        coreyhaines31 /
-
-      marketingskills</a></p>
-				<p>
-      Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 70205</span>
-						<span>🔱 10508</span>
-					</div>
-				<div class="stars-today">⭐ 313 stars today</div>
+				<div class="stars-today">⭐ 178 stars today</div>
 				</div>
 			</div>
 	
@@ -228,10 +96,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 90094</span>
-						<span>🔱 7249</span>
+						<span>⭐ 90381</span>
+						<span>🔱 7260</span>
 					</div>
-				<div class="stars-today">⭐ 403 stars today</div>
+				<div class="stars-today">⭐ 971 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/soxoj/maigret" target="_blank">
+    
+
+
+      
+        soxoj /
+
+      maigret</a></p>
+				<p>
+      🕵️‍♂️ Collect a dossier on a person by username from 30K websites
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 42764</span>
+						<span>🔱 3568</span>
+					</div>
+				<div class="stars-today">⭐ 134 stars today</div>
 				</div>
 			</div>
 	
@@ -250,32 +140,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 226753</span>
-						<span>🔱 11825</span>
+						<span>⭐ 227122</span>
+						<span>🔱 11842</span>
 					</div>
-				<div class="stars-today">⭐ 515 stars today</div>
+				<div class="stars-today">⭐ 1192 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/obra/superpowers" target="_blank">
+				<p><a href="https://github.com/shinyobjectz/raea" target="_blank">
     
 
 
       
-        obra /
+        shinyobjectz /
 
-      superpowers</a></p>
+      raea</a></p>
 				<p>
-      An agentic skills framework & software development methodology that works.
+      Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 346350</span>
-						<span>🔱 30677</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 9249</span>
+						<span>🔱 673</span>
 					</div>
-				<div class="stars-today">⭐ 541 stars today</div>
+				<div class="stars-today">⭐ 430 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/hatchet-dev/hatchet" target="_blank">
+    
+
+
+      
+        hatchet-dev /
+
+      hatchet</a></p>
+				<p>
+      🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Go</span>
+						<span>⭐ 8672</span>
+						<span>🔱 591</span>
+					</div>
+				<div class="stars-today">⭐ 22 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/bytedance/deer-flow" target="_blank">
+    
+
+
+      
+        bytedance /
+
+      deer-flow</a></p>
+				<p>
+      An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 88140</span>
+						<span>🔱 12637</span>
+					</div>
+				<div class="stars-today">⭐ 403 stars today</div>
 				</div>
 			</div>
 	
@@ -294,76 +228,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 6572</span>
-						<span>🔱 488</span>
+						<span>⭐ 7420</span>
+						<span>🔱 527</span>
 					</div>
-				<div class="stars-today">⭐ 1170 stars today</div>
+				<div class="stars-today">⭐ 1777 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/yushui2022/Moltskin-Browser" target="_blank">
+				<p><a href="https://github.com/OpenBMB/MiniCPM-o" target="_blank">
     
 
 
       
-        yushui2022 /
+        OpenBMB /
 
-      Moltskin-Browser</a></p>
+      MiniCPM-o</a></p>
 				<p>
-      Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+      See, listen, and speak while thinking and acting.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 3015</span>
-						<span>🔱 443</span>
+						<span>⭐ 27950</span>
+						<span>🔱 2196</span>
 					</div>
-				<div class="stars-today">⭐ 520 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/NousResearch/hermes-agent" target="_blank">
-    
-
-
-      
-        NousResearch /
-
-      hermes-agent</a></p>
-				<p>
-      The agent that grows with you
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 278422</span>
-						<span>🔱 63984</span>
-					</div>
-				<div class="stars-today">⭐ 776 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/togg53192-cmd/jailbreaks" target="_blank">
-    
-
-
-      
-        togg53192-cmd /
-
-      jailbreaks</a></p>
-				<p>
-      LIST OF ALL MY JAILBREAKS
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 </span>
-						<span>⭐ 33429</span>
-						<span>🔱 6876</span>
-					</div>
-				<div class="stars-today">⭐ 1164 stars today</div>
+				<div class="stars-today">⭐ 208 stars today</div>
 				</div>
 			</div>
 	
