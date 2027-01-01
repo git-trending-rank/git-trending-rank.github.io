@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2027年1月
-date: 2027-01-01T04:07:04Z
+date: 2027-01-01T13:59:14Z
 categories:
 - monthly
 keywords:
@@ -30,32 +30,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 33281</span>
-						<span>🔱 5880</span>
+						<span>⭐ 33627</span>
+						<span>🔱 5948</span>
 					</div>
 				<div class="stars-today">⭐ 26025 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/jesdga95/basalt" target="_blank">
-    
-
-
-      
-        jesdga95 /
-
-      basalt</a></p>
-				<p>
-      Local inference engine optimized for NVIDIA Blackwell
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 C++</span>
-						<span>⭐ 11470</span>
-						<span>🔱 2017</span>
-					</div>
-				<div class="stars-today">⭐ 8937 stars this month</div>
 				</div>
 			</div>
 	
@@ -74,10 +52,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 17008</span>
-						<span>🔱 1102</span>
+						<span>⭐ 17180</span>
+						<span>🔱 1113</span>
 					</div>
 				<div class="stars-today">⭐ 15206 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/jesdga95/basalt" target="_blank">
+    
+
+
+      
+        jesdga95 /
+
+      basalt</a></p>
+				<p>
+      Local inference engine optimized for NVIDIA Blackwell
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 C++</span>
+						<span>⭐ 11557</span>
+						<span>🔱 2042</span>
+					</div>
+				<div class="stars-today">⭐ 8937 stars this month</div>
 				</div>
 			</div>
 	
@@ -96,8 +96,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 16065</span>
-						<span>🔱 1305</span>
+						<span>⭐ 16438</span>
+						<span>🔱 1335</span>
 					</div>
 				<div class="stars-today">⭐ 9413 stars this month</div>
 				</div>
@@ -118,54 +118,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 28314</span>
-						<span>🔱 2656</span>
+						<span>⭐ 28379</span>
+						<span>🔱 2658</span>
 					</div>
 				<div class="stars-today">⭐ 9119 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/google-gemini/demolab" target="_blank">
-    
-
-
-      
-        google-gemini /
-
-      demolab</a></p>
-				<p>
-      Skills, prompts, and scripts used to build and reproduce Gemini model demos
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 12303</span>
-						<span>🔱 760</span>
-					</div>
-				<div class="stars-today">⭐ 8854 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/BaaRai/ARTEX" target="_blank">
-    
-
-
-      
-        BaaRai /
-
-      ARTEX</a></p>
-				<p>
-      ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 61115</span>
-						<span>🔱 22049</span>
-					</div>
-				<div class="stars-today">⭐ 34539 stars this month</div>
 				</div>
 			</div>
 	
@@ -184,10 +140,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 228506</span>
-						<span>🔱 14952</span>
+						<span>⭐ 229242</span>
+						<span>🔱 15017</span>
 					</div>
 				<div class="stars-today">⭐ 82420 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/BaaRai/ARTEX" target="_blank">
+    
+
+
+      
+        BaaRai /
+
+      ARTEX</a></p>
+				<p>
+      Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Go</span>
+						<span>⭐ 61445</span>
+						<span>🔱 22196</span>
+					</div>
+				<div class="stars-today">⭐ 34539 stars this month</div>
 				</div>
 			</div>
 	
@@ -206,10 +184,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 25015</span>
-						<span>🔱 3203</span>
+						<span>⭐ 25155</span>
+						<span>🔱 3221</span>
 					</div>
 				<div class="stars-today">⭐ 9553 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/google-gemini/demolab" target="_blank">
+    
+
+
+      
+        google-gemini /
+
+      demolab</a></p>
+				<p>
+      Skills, prompts, and scripts used to build and reproduce Gemini model demos
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 12380</span>
+						<span>🔱 762</span>
+					</div>
+				<div class="stars-today">⭐ 8854 stars this month</div>
 				</div>
 			</div>
 	
@@ -228,7 +228,7 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 13759</span>
+						<span>⭐ 13792</span>
 						<span>🔱 1591</span>
 					</div>
 				<div class="stars-today">⭐ 5392 stars this month</div>
@@ -250,8 +250,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 4781</span>
-						<span>🔱 760</span>
+						<span>⭐ 4898</span>
+						<span>🔱 765</span>
 					</div>
 				<div class="stars-today">⭐ 3224 stars this month</div>
 				</div>
@@ -272,8 +272,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 17442</span>
-						<span>🔱 1614</span>
+						<span>⭐ 17845</span>
+						<span>🔱 1644</span>
 					</div>
 				<div class="stars-today">⭐ 12054 stars this month</div>
 				</div>
@@ -294,7 +294,7 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 8895</span>
+						<span>⭐ 8940</span>
 						<span>🔱 863</span>
 					</div>
 				<div class="stars-today">⭐ 3932 stars this month</div>
@@ -302,24 +302,24 @@ keywords:
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">
+				<p><a href="https://github.com/fastrepl/anarlog" target="_blank">
     
 
 
       
-        VoltAgent /
+        fastrepl /
 
-      awesome-design-md</a></p>
+      anarlog</a></p>
 				<p>
-      A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+      Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 </span>
-						<span>⭐ 149950</span>
-						<span>🔱 15838</span>
+						<span>🔠 Rust</span>
+						<span>⭐ 15528</span>
+						<span>🔱 1128</span>
 					</div>
-				<div class="stars-today">⭐ 20367 stars this month</div>
+				<div class="stars-today">⭐ 5549 stars this month</div>
 				</div>
 			</div>
 	
@@ -338,32 +338,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Dart</span>
-						<span>⭐ 87531</span>
-						<span>🔱 3607</span>
+						<span>⭐ 88271</span>
+						<span>🔱 3622</span>
 					</div>
 				<div class="stars-today">⭐ 54433 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/mksglu/context-mode" target="_blank">
-    
-
-
-      
-        mksglu /
-
-      context-mode</a></p>
-				<p>
-      Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 45477</span>
-						<span>🔱 2990</span>
-					</div>
-				<div class="stars-today">⭐ 11107 stars this month</div>
 				</div>
 			</div>
 	
@@ -382,10 +360,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 33988</span>
-						<span>🔱 3623</span>
+						<span>⭐ 34203</span>
+						<span>🔱 3641</span>
 					</div>
 				<div class="stars-today">⭐ 13327 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">
+    
+
+
+      
+        VoltAgent /
+
+      awesome-design-md</a></p>
+				<p>
+      A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 </span>
+						<span>⭐ 150134</span>
+						<span>🔱 15859</span>
+					</div>
+				<div class="stars-today">⭐ 20367 stars this month</div>
 				</div>
 			</div>
 	
@@ -404,10 +404,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 4966</span>
-						<span>🔱 447</span>
+						<span>⭐ 5036</span>
+						<span>🔱 450</span>
 					</div>
 				<div class="stars-today">⭐ 2060 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/mksglu/context-mode" target="_blank">
+    
+
+
+      
+        mksglu /
+
+      context-mode</a></p>
+				<p>
+      Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 45525</span>
+						<span>🔱 2996</span>
+					</div>
+				<div class="stars-today">⭐ 11107 stars this month</div>
 				</div>
 			</div>
 	
@@ -426,32 +448,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 14857</span>
-						<span>🔱 1503</span>
+						<span>⭐ 14912</span>
+						<span>🔱 1508</span>
 					</div>
 				<div class="stars-today">⭐ 6148 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/thesysdev/openui" target="_blank">
-    
-
-
-      
-        thesysdev /
-
-      openui</a></p>
-				<p>
-      The Open Standard for Generative UI
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 29208</span>
-						<span>🔱 1879</span>
-					</div>
-				<div class="stars-today">⭐ 13544 stars this month</div>
 				</div>
 			</div>
 	
@@ -470,10 +470,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 77410</span>
-						<span>🔱 7428</span>
+						<span>⭐ 77467</span>
+						<span>🔱 7433</span>
 					</div>
 				<div class="stars-today">⭐ 8042 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/thesysdev/openui" target="_blank">
+    
+
+
+      
+        thesysdev /
+
+      openui</a></p>
+				<p>
+      The Open Standard for Generative UI
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 29326</span>
+						<span>🔱 1888</span>
+					</div>
+				<div class="stars-today">⭐ 13544 stars this month</div>
 				</div>
 			</div>
 	
@@ -492,8 +514,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 86280</span>
-						<span>🔱 8105</span>
+						<span>⭐ 86388</span>
+						<span>🔱 8114</span>
 					</div>
 				<div class="stars-today">⭐ 5869 stars this month</div>
 				</div>
@@ -514,8 +536,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 21822</span>
-						<span>🔱 3119</span>
+						<span>⭐ 21876</span>
+						<span>🔱 3124</span>
 					</div>
 				<div class="stars-today">⭐ 2760 stars this month</div>
 				</div>
@@ -536,8 +558,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 56176</span>
-						<span>🔱 8061</span>
+						<span>⭐ 56223</span>
+						<span>🔱 8073</span>
 					</div>
 				<div class="stars-today">⭐ 5710 stars this month</div>
 				</div>

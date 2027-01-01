@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2027-01-01
-date: 2027-01-01T04:07:03Z
+date: 2027-01-01T13:59:12Z
 categories:
 - daily
 keywords:
@@ -16,24 +16,24 @@ keywords:
 
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank">
+				<p><a href="https://github.com/physicsdolphin/nv-uefi-unlocker" target="_blank">
     
 
 
       
-        0x0funky /
+        physicsdolphin /
 
-      agent-sprite-forge</a></p>
+      nv-uefi-unlocker</a></p>
 				<p>
-      Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+      UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 16064</span>
-						<span>🔱 1305</span>
+						<span>🔠 Rust</span>
+						<span>⭐ 8640</span>
+						<span>🔱 599</span>
 					</div>
-				<div class="stars-today">⭐ 1260 stars today</div>
+				<div class="stars-today">⭐ 1568 stars today</div>
 				</div>
 			</div>
 	
@@ -52,76 +52,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Shell</span>
-						<span>⭐ 363711</span>
-						<span>🔱 30756</span>
+						<span>⭐ 364201</span>
+						<span>🔱 30810</span>
 					</div>
-				<div class="stars-today">⭐ 1489 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/KeygraphHQ/shannon" target="_blank">
-    
-
-
-      
-        KeygraphHQ /
-
-      shannon</a></p>
-				<p>
-      Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 56057</span>
-						<span>🔱 6618</span>
-					</div>
-				<div class="stars-today">⭐ 207 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/opendatalab/MinerU" target="_blank">
-    
-
-
-      
-        opendatalab /
-
-      MinerU</a></p>
-				<p>
-      Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 90674</span>
-						<span>🔱 7276</span>
-					</div>
-				<div class="stars-today">⭐ 968 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/soxoj/maigret" target="_blank">
-    
-
-
-      
-        soxoj /
-
-      maigret</a></p>
-				<p>
-      🕵️‍♂️ Collect a dossier on a person by username from 30K websites
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 43033</span>
-						<span>🔱 3581</span>
-					</div>
-				<div class="stars-today">⭐ 152 stars today</div>
+				<div class="stars-today">⭐ 1052 stars today</div>
 				</div>
 			</div>
 	
@@ -140,98 +74,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 227474</span>
-						<span>🔱 11862</span>
+						<span>⭐ 227861</span>
+						<span>🔱 11895</span>
 					</div>
-				<div class="stars-today">⭐ 1189 stars today</div>
+				<div class="stars-today">⭐ 912 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/shinyobjectz/raea" target="_blank">
+				<p><a href="https://github.com/t8y2/motty" target="_blank">
     
 
 
       
-        shinyobjectz /
+        t8y2 /
 
-      raea</a></p>
+      motty</a></p>
 				<p>
-      Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 9701</span>
-						<span>🔱 693</span>
-					</div>
-				<div class="stars-today">⭐ 318 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/hatchet-dev/hatchet" target="_blank">
-    
-
-
-      
-        hatchet-dev /
-
-      hatchet</a></p>
-				<p>
-      🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+      SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Go</span>
-						<span>⭐ 8807</span>
-						<span>🔱 601</span>
+						<span>⭐ 6622</span>
+						<span>🔱 608</span>
 					</div>
-				<div class="stars-today">⭐ 35 stars today</div>
+				<div class="stars-today">⭐ 160 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/bytedance/deer-flow" target="_blank">
+				<p><a href="https://github.com/AlexsJones/llmfit" target="_blank">
     
 
 
       
-        bytedance /
+        AlexsJones /
 
-      deer-flow</a></p>
+      llmfit</a></p>
 				<p>
-      An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 88364</span>
-						<span>🔱 12657</span>
-					</div>
-				<div class="stars-today">⭐ 376 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/physicsdolphin/nv-uefi-unlocker" target="_blank">
-    
-
-
-      
-        physicsdolphin /
-
-      nv-uefi-unlocker</a></p>
-				<p>
-      UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
+      Hundreds of models & providers. One command to find what runs on your hardware.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 7952</span>
-						<span>🔱 560</span>
+						<span>⭐ 42300</span>
+						<span>🔱 2805</span>
 					</div>
-				<div class="stars-today">⭐ 1774 stars today</div>
+				<div class="stars-today">⭐ 37 stars today</div>
 				</div>
 			</div>
 	
@@ -250,10 +140,208 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 28097</span>
-						<span>🔱 2214</span>
+						<span>⭐ 28225</span>
+						<span>🔱 2221</span>
 					</div>
-				<div class="stars-today">⭐ 213 stars today</div>
+				<div class="stars-today">⭐ 365 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/KeygraphHQ/shannon" target="_blank">
+    
+
+
+      
+        KeygraphHQ /
+
+      shannon</a></p>
+				<p>
+      Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 56229</span>
+						<span>🔱 6631</span>
+					</div>
+				<div class="stars-today">⭐ 450 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/soxoj/maigret" target="_blank">
+    
+
+
+      
+        soxoj /
+
+      maigret</a></p>
+				<p>
+      🕵️‍♂️ Collect a dossier on a person by username from 30K websites
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 43375</span>
+						<span>🔱 3608</span>
+					</div>
+				<div class="stars-today">⭐ 683 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/google/osv-scanner" target="_blank">
+    
+
+
+      
+        google /
+
+      osv-scanner</a></p>
+				<p>
+      Vulnerability scanner written in Go which uses the data provided by https://osv.dev
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Go</span>
+						<span>⭐ 12424</span>
+						<span>🔱 969</span>
+					</div>
+				<div class="stars-today">⭐ 160 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/LadybirdBrowser/ladybird" target="_blank">
+    
+
+
+      
+        LadybirdBrowser /
+
+      ladybird</a></p>
+				<p>
+      Truly independent web browser
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 73433</span>
+						<span>🔱 3554</span>
+					</div>
+				<div class="stars-today">⭐ 168 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/unslothai/unsloth" target="_blank">
+    
+
+
+      
+        unslothai /
+
+      unsloth</a></p>
+				<p>
+      Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 86386</span>
+						<span>🔱 8114</span>
+					</div>
+				<div class="stars-today">⭐ 336 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/huggingface/speech-to-speech" target="_blank">
+    
+
+
+      
+        huggingface /
+
+      speech-to-speech</a></p>
+				<p>
+      Build voice agents with open-source models
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 14489</span>
+						<span>🔱 1795</span>
+					</div>
+				<div class="stars-today">⭐ 258 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/hatchet-dev/hatchet" target="_blank">
+    
+
+
+      
+        hatchet-dev /
+
+      hatchet</a></p>
+				<p>
+      🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Go</span>
+						<span>⭐ 8942</span>
+						<span>🔱 610</span>
+					</div>
+				<div class="stars-today">⭐ 313 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/NVIDIA/SkillEvaluator" target="_blank">
+    
+
+
+      
+        NVIDIA /
+
+      SkillEvaluator</a></p>
+				<p>
+      Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 5483</span>
+						<span>🔱 492</span>
+					</div>
+				<div class="stars-today">⭐ 153 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/DavidHDev/react-bits" target="_blank">
+    
+
+
+      
+        DavidHDev /
+
+      react-bits</a></p>
+				<p>
+      The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 56222</span>
+						<span>🔱 2935</span>
+					</div>
+				<div class="stars-today">⭐ 374 stars today</div>
 				</div>
 			</div>
 	
