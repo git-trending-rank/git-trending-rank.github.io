@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2027年1月
-date: 2027-01-02T02:16:30Z
+date: 2027-01-02T10:54:52Z
 categories:
 - monthly
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 34317</span>
-						<span>🔱 6068</span>
+						<span>⭐ 34678</span>
+						<span>🔱 6129</span>
 					</div>
 				<div class="stars-today">⭐ 26819 stars this month</div>
 				</div>
@@ -52,10 +52,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 17372</span>
-						<span>🔱 1126</span>
+						<span>⭐ 17493</span>
+						<span>🔱 1133</span>
 					</div>
 				<div class="stars-today">⭐ 15627 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/magnitudedev/magnitude" target="_blank">
+    
+
+
+      
+        magnitudedev /
+
+      magnitude</a></p>
+				<p>
+      Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 26583</span>
+						<span>🔱 2300</span>
+					</div>
+				<div class="stars-today">⭐ 17272 stars this month</div>
 				</div>
 			</div>
 	
@@ -74,8 +96,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 C++</span>
-						<span>⭐ 11673</span>
-						<span>🔱 2074</span>
+						<span>⭐ 11749</span>
+						<span>🔱 2087</span>
 					</div>
 				<div class="stars-today">⭐ 9088 stars this month</div>
 				</div>
@@ -96,8 +118,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 16738</span>
-						<span>🔱 1352</span>
+						<span>⭐ 16916</span>
+						<span>🔱 1366</span>
 					</div>
 				<div class="stars-today">⭐ 10223 stars this month</div>
 				</div>
@@ -118,142 +140,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 28454</span>
-						<span>🔱 2664</span>
+						<span>⭐ 28512</span>
+						<span>🔱 2669</span>
 					</div>
 				<div class="stars-today">⭐ 9245 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/stablyai/orca" target="_blank">
-    
-
-
-      
-        stablyai /
-
-      orca</a></p>
-				<p>
-      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 229984</span>
-						<span>🔱 15063</span>
-					</div>
-				<div class="stars-today">⭐ 81861 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/BaaRai/ARTEX" target="_blank">
-    
-
-
-      
-        BaaRai /
-
-      ARTEX</a></p>
-				<p>
-      Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 61911</span>
-						<span>🔱 22373</span>
-					</div>
-				<div class="stars-today">⭐ 34058 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/Thysrael/Horizon" target="_blank">
-    
-
-
-      
-        Thysrael /
-
-      Horizon</a></p>
-				<p>
-      📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 25291</span>
-						<span>🔱 3241</span>
-					</div>
-				<div class="stars-today">⭐ 9857 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/google-gemini/demolab" target="_blank">
-    
-
-
-      
-        google-gemini /
-
-      demolab</a></p>
-				<p>
-      Skills, prompts, and scripts used to build and reproduce Gemini model demos
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 12468</span>
-						<span>🔱 765</span>
-					</div>
-				<div class="stars-today">⭐ 8586 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/openai/plugins" target="_blank">
-    
-
-
-      
-        openai /
-
-      plugins</a></p>
-				<p>
-      OpenAI Plugins
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 13834</span>
-						<span>🔱 1597</span>
-					</div>
-				<div class="stars-today">⭐ 5453 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/artemnovitckii/claude-animation-skills" target="_blank">
-    
-
-
-      
-        artemnovitckii /
-
-      claude-animation-skills</a></p>
-				<p>
-      Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 HTML</span>
-						<span>⭐ 5041</span>
-						<span>🔱 777</span>
-					</div>
-				<div class="stars-today">⭐ 3323 stars this month</div>
 				</div>
 			</div>
 	
@@ -272,32 +162,120 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 18433</span>
-						<span>🔱 1692</span>
+						<span>⭐ 18692</span>
+						<span>🔱 1713</span>
 					</div>
 				<div class="stars-today">⭐ 13093 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/google-gemini/gemini-skills" target="_blank">
+				<p><a href="https://github.com/stablyai/orca" target="_blank">
+    
+
+
+      
+        stablyai /
+
+      orca</a></p>
+				<p>
+      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 230748</span>
+						<span>🔱 15141</span>
+					</div>
+				<div class="stars-today">⭐ 81861 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/Thysrael/Horizon" target="_blank">
+    
+
+
+      
+        Thysrael /
+
+      Horizon</a></p>
+				<p>
+      📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 25390</span>
+						<span>🔱 3252</span>
+					</div>
+				<div class="stars-today">⭐ 9857 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/BaaRai/ARTEX" target="_blank">
+    
+
+
+      
+        BaaRai /
+
+      ARTEX</a></p>
+				<p>
+      Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Go</span>
+						<span>⭐ 62218</span>
+						<span>🔱 22485</span>
+					</div>
+				<div class="stars-today">⭐ 34058 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/openai/plugins" target="_blank">
+    
+
+
+      
+        openai /
+
+      plugins</a></p>
+				<p>
+      OpenAI Plugins
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 13855</span>
+						<span>🔱 1598</span>
+					</div>
+				<div class="stars-today">⭐ 5453 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/google-gemini/demolab" target="_blank">
     
 
 
       
         google-gemini /
 
-      gemini-skills</a></p>
+      demolab</a></p>
 				<p>
-      Skills for the Gemini API, SDK and model/agent interactions
+      Skills, prompts, and scripts used to build and reproduce Gemini model demos
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 8987</span>
-						<span>🔱 867</span>
+						<span>🔠 JavaScript</span>
+						<span>⭐ 12555</span>
+						<span>🔱 771</span>
 					</div>
-				<div class="stars-today">⭐ 3993 stars this month</div>
+				<div class="stars-today">⭐ 8586 stars this month</div>
 				</div>
 			</div>
 	
@@ -316,10 +294,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 15578</span>
-						<span>🔱 1134</span>
+						<span>⭐ 15607</span>
+						<span>🔱 1136</span>
 					</div>
 				<div class="stars-today">⭐ 5578 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/artemnovitckii/claude-animation-skills" target="_blank">
+    
+
+
+      
+        artemnovitckii /
+
+      claude-animation-skills</a></p>
+				<p>
+      Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 HTML</span>
+						<span>⭐ 5151</span>
+						<span>🔱 788</span>
+					</div>
+				<div class="stars-today">⭐ 3323 stars this month</div>
 				</div>
 			</div>
 	
@@ -338,10 +338,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Dart</span>
-						<span>⭐ 88852</span>
-						<span>🔱 3633</span>
+						<span>⭐ 89467</span>
+						<span>🔱 3649</span>
 					</div>
 				<div class="stars-today">⭐ 54919 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/google-gemini/gemini-skills" target="_blank">
+    
+
+
+      
+        google-gemini /
+
+      gemini-skills</a></p>
+				<p>
+      Skills for the Gemini API, SDK and model/agent interactions
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 9011</span>
+						<span>🔱 869</span>
+					</div>
+				<div class="stars-today">⭐ 3993 stars this month</div>
 				</div>
 			</div>
 	
@@ -360,54 +382,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 34424</span>
-						<span>🔱 3667</span>
+						<span>⭐ 34665</span>
+						<span>🔱 3693</span>
 					</div>
 				<div class="stars-today">⭐ 13642 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">
-    
-
-
-      
-        VoltAgent /
-
-      awesome-design-md</a></p>
-				<p>
-      A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 </span>
-						<span>⭐ 150392</span>
-						<span>🔱 15875</span>
-					</div>
-				<div class="stars-today">⭐ 20557 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/wondelai/skills" target="_blank">
-    
-
-
-      
-        wondelai /
-
-      skills</a></p>
-				<p>
-      Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 5107</span>
-						<span>🔱 455</span>
-					</div>
-				<div class="stars-today">⭐ 2209 stars this month</div>
 				</div>
 			</div>
 	
@@ -426,32 +404,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 JavaScript</span>
-						<span>⭐ 45650</span>
-						<span>🔱 3001</span>
+						<span>⭐ 45709</span>
+						<span>🔱 3009</span>
 					</div>
 				<div class="stars-today">⭐ 11168 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/MengTo/Skills" target="_blank">
-    
-
-
-      
-        MengTo /
-
-      Skills</a></p>
-				<p>
-      Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 HTML</span>
-						<span>⭐ 15009</span>
-						<span>🔱 1517</span>
-					</div>
-				<div class="stars-today">⭐ 6186 stars this month</div>
 				</div>
 			</div>
 	
@@ -470,32 +426,76 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 HTML</span>
-						<span>⭐ 77587</span>
-						<span>🔱 7437</span>
+						<span>⭐ 77638</span>
+						<span>🔱 7439</span>
 					</div>
 				<div class="stars-today">⭐ 8161 stars this month</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/thesysdev/openui" target="_blank">
+				<p><a href="https://github.com/MengTo/Skills" target="_blank">
     
 
 
       
-        thesysdev /
+        MengTo /
 
-      openui</a></p>
+      Skills</a></p>
 				<p>
-      The Open Standard for Generative UI
+      Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 29447</span>
-						<span>🔱 1899</span>
+						<span>🔠 HTML</span>
+						<span>⭐ 15052</span>
+						<span>🔱 1519</span>
 					</div>
-				<div class="stars-today">⭐ 13793 stars this month</div>
+				<div class="stars-today">⭐ 6186 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/wondelai/skills" target="_blank">
+    
+
+
+      
+        wondelai /
+
+      skills</a></p>
+				<p>
+      Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Shell</span>
+						<span>⭐ 5156</span>
+						<span>🔱 455</span>
+					</div>
+				<div class="stars-today">⭐ 2209 stars this month</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank">
+    
+
+
+      
+        VoltAgent /
+
+      awesome-design-md</a></p>
+				<p>
+      A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 </span>
+						<span>⭐ 150574</span>
+						<span>🔱 15888</span>
+					</div>
+				<div class="stars-today">⭐ 20557 stars this month</div>
 				</div>
 			</div>
 	
@@ -514,8 +514,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 86627</span>
-						<span>🔱 8134</span>
+						<span>⭐ 86759</span>
+						<span>🔱 8144</span>
 					</div>
 				<div class="stars-today">⭐ 6034 stars this month</div>
 				</div>
@@ -536,32 +536,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 21937</span>
-						<span>🔱 3136</span>
+						<span>⭐ 21985</span>
+						<span>🔱 3146</span>
 					</div>
 				<div class="stars-today">⭐ 2867 stars this month</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/sickn33/agentic-awesome-skills" target="_blank">
-    
-
-
-      
-        sickn33 /
-
-      agentic-awesome-skills</a></p>
-				<p>
-      4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 56256</span>
-						<span>🔱 8078</span>
-					</div>
-				<div class="stars-today">⭐ 5753 stars this month</div>
 				</div>
 			</div>
 	

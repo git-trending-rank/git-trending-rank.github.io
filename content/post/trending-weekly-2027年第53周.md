@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2027年第53周
-date: 2027-01-02T02:16:29Z
+date: 2027-01-02T10:54:52Z
 categories:
 - weekly
 keywords:
@@ -30,8 +30,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 16738</span>
-						<span>🔱 1352</span>
+						<span>⭐ 16916</span>
+						<span>🔱 1366</span>
 					</div>
 				<div class="stars-today">⭐ 9273 stars this week</div>
 				</div>
@@ -52,8 +52,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 25291</span>
-						<span>🔱 3241</span>
+						<span>⭐ 25390</span>
+						<span>🔱 3252</span>
 					</div>
 				<div class="stars-today">⭐ 7767 stars this week</div>
 				</div>
@@ -74,32 +74,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 91027</span>
-						<span>🔱 7310</span>
+						<span>⭐ 91138</span>
+						<span>🔱 7313</span>
 					</div>
 				<div class="stars-today">⭐ 5320 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank">
-    
-
-
-      
-        kalil0321 /
-
-      reverse-api-engineer</a></p>
-				<p>
-      Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 18433</span>
-						<span>🔱 1692</span>
-					</div>
-				<div class="stars-today">⭐ 7012 stars this week</div>
 				</div>
 			</div>
 	
@@ -118,10 +96,54 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 34317</span>
-						<span>🔱 6068</span>
+						<span>⭐ 34678</span>
+						<span>🔱 6129</span>
 					</div>
 				<div class="stars-today">⭐ 9949 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank">
+    
+
+
+      
+        kalil0321 /
+
+      reverse-api-engineer</a></p>
+				<p>
+      Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 18692</span>
+						<span>🔱 1713</span>
+					</div>
+				<div class="stars-today">⭐ 7012 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/shinyobjectz/raea" target="_blank">
+    
+
+
+      
+        shinyobjectz /
+
+      raea</a></p>
+				<p>
+      Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 10468</span>
+						<span>🔱 743</span>
+					</div>
+				<div class="stars-today">⭐ 3557 stars this week</div>
 				</div>
 			</div>
 	
@@ -140,8 +162,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 132227</span>
-						<span>🔱 11873</span>
+						<span>⭐ 132416</span>
+						<span>🔱 11893</span>
 					</div>
 				<div class="stars-today">⭐ 8655 stars this week</div>
 				</div>
@@ -162,54 +184,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 TypeScript</span>
-						<span>⭐ 14018</span>
-						<span>🔱 3500</span>
+						<span>⭐ 14105</span>
+						<span>🔱 3514</span>
 					</div>
 				<div class="stars-today">⭐ 2851 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank">
-    
-
-
-      
-        nextlevelbuilder /
-
-      ui-ux-pro-max-skill</a></p>
-				<p>
-      An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 178013</span>
-						<span>🔱 18378</span>
-					</div>
-				<div class="stars-today">⭐ 6816 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/shinyobjectz/raea" target="_blank">
-    
-
-
-      
-        shinyobjectz /
-
-      raea</a></p>
-				<p>
-      Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 10344</span>
-						<span>🔱 734</span>
-					</div>
-				<div class="stars-today">⭐ 3557 stars this week</div>
 				</div>
 			</div>
 	
@@ -228,8 +206,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 9971</span>
-						<span>🔱 1247</span>
+						<span>⭐ 10024</span>
+						<span>🔱 1251</span>
 					</div>
 				<div class="stars-today">⭐ 3072 stars this week</div>
 				</div>
@@ -250,8 +228,8 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 47281</span>
-						<span>🔱 5336</span>
+						<span>⭐ 47349</span>
+						<span>🔱 5342</span>
 					</div>
 				<div class="stars-today">⭐ 2621 stars this week</div>
 				</div>
@@ -272,32 +250,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 88634</span>
-						<span>🔱 12702</span>
+						<span>⭐ 88704</span>
+						<span>🔱 12724</span>
 					</div>
 				<div class="stars-today">⭐ 1784 stars this week</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/Gamer92000/echo-dot-assist" target="_blank">
-    
-
-
-      
-        Gamer92000 /
-
-      echo-dot-assist</a></p>
-				<p>
-      Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 C</span>
-						<span>⭐ 4959</span>
-						<span>🔱 440</span>
-					</div>
-				<div class="stars-today">⭐ 1356 stars this week</div>
 				</div>
 			</div>
 	
@@ -316,10 +272,32 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 9095</span>
-						<span>🔱 902</span>
+						<span>⭐ 9121</span>
+						<span>🔱 906</span>
 					</div>
 				<div class="stars-today">⭐ 1550 stars this week</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/soxoj/maigret" target="_blank">
+    
+
+
+      
+        soxoj /
+
+      maigret</a></p>
+				<p>
+      🕵️‍♂️ Collect a dossier on a person by username from 30K websites
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 44056</span>
+						<span>🔱 3649</span>
+					</div>
+				<div class="stars-today">⭐ 1849 stars this week</div>
 				</div>
 			</div>
 	

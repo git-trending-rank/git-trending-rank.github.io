@@ -1,6 +1,6 @@
 ---
 title: GitHub 趋势 2027-01-02
-date: 2027-01-02T02:16:29Z
+date: 2027-01-02T10:54:52Z
 categories:
 - daily
 keywords:
@@ -25,147 +25,15 @@ keywords:
 
       nv-uefi-unlocker</a></p>
 				<p>
-      UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
+      UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.
     </p>
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Rust</span>
-						<span>⭐ 9698</span>
-						<span>🔱 656</span>
+						<span>⭐ 10293</span>
+						<span>🔱 684</span>
 					</div>
 				<div class="stars-today">⭐ 1564 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/mattpocock/skills" target="_blank">
-    
-
-
-      
-        mattpocock /
-
-      skills</a></p>
-				<p>
-      Skills for Real Engineers. Straight from my .agents directory.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Shell</span>
-						<span>⭐ 364917</span>
-						<span>🔱 30857</span>
-					</div>
-				<div class="stars-today">⭐ 1051 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/firecrawl/firecrawl" target="_blank">
-    
-
-
-      
-        firecrawl /
-
-      firecrawl</a></p>
-				<p>
-      Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 228405</span>
-						<span>🔱 11927</span>
-					</div>
-				<div class="stars-today">⭐ 909 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/t8y2/motty" target="_blank">
-    
-
-
-      
-        t8y2 /
-
-      motty</a></p>
-				<p>
-      SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 6955</span>
-						<span>🔱 630</span>
-					</div>
-				<div class="stars-today">⭐ 124 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/AlexsJones/llmfit" target="_blank">
-    
-
-
-      
-        AlexsJones /
-
-      llmfit</a></p>
-				<p>
-      Hundreds of models & providers. One command to find what runs on your hardware.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 42502</span>
-						<span>🔱 2813</span>
-					</div>
-				<div class="stars-today">⭐ 45 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/OpenBMB/MiniCPM-o" target="_blank">
-    
-
-
-      
-        OpenBMB /
-
-      MiniCPM-o</a></p>
-				<p>
-      See, listen, and speak while thinking and acting.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 28394</span>
-						<span>🔱 2229</span>
-					</div>
-				<div class="stars-today">⭐ 362 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/KeygraphHQ/shannon" target="_blank">
-    
-
-
-      
-        KeygraphHQ /
-
-      shannon</a></p>
-				<p>
-      Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 TypeScript</span>
-						<span>⭐ 56501</span>
-						<span>🔱 6655</span>
-					</div>
-				<div class="stars-today">⭐ 444 stars today</div>
 				</div>
 			</div>
 	
@@ -184,120 +52,10 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 43812</span>
-						<span>🔱 3632</span>
+						<span>⭐ 44056</span>
+						<span>🔱 3649</span>
 					</div>
 				<div class="stars-today">⭐ 684 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/google/osv-scanner" target="_blank">
-    
-
-
-      
-        google /
-
-      osv-scanner</a></p>
-				<p>
-      Vulnerability scanner written in Go which uses the data provided by https://osv.dev
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 12670</span>
-						<span>🔱 981</span>
-					</div>
-				<div class="stars-today">⭐ 144 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/LadybirdBrowser/ladybird" target="_blank">
-    
-
-
-      
-        LadybirdBrowser /
-
-      ladybird</a></p>
-				<p>
-      Truly independent web browser
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Rust</span>
-						<span>⭐ 73647</span>
-						<span>🔱 3564</span>
-					</div>
-				<div class="stars-today">⭐ 161 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/unslothai/unsloth" target="_blank">
-    
-
-
-      
-        unslothai /
-
-      unsloth</a></p>
-				<p>
-      Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 86627</span>
-						<span>🔱 8134</span>
-					</div>
-				<div class="stars-today">⭐ 200 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/huggingface/speech-to-speech" target="_blank">
-    
-
-
-      
-        huggingface /
-
-      speech-to-speech</a></p>
-				<p>
-      Build voice agents with open-source models
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Python</span>
-						<span>⭐ 14783</span>
-						<span>🔱 1813</span>
-					</div>
-				<div class="stars-today">⭐ 195 stars today</div>
-				</div>
-			</div>
-	
-			<div class="repo-card">
-				<p><a href="https://github.com/hatchet-dev/hatchet" target="_blank">
-    
-
-
-      
-        hatchet-dev /
-
-      hatchet</a></p>
-				<p>
-      🪓 An orchestration engine for background tasks, AI agents, and durable workflows
-    </p>
-				<div class="repo-stats">
-					<div>
-						<span>🔠 Go</span>
-						<span>⭐ 9162</span>
-						<span>🔱 621</span>
-					</div>
-				<div class="stars-today">⭐ 309 stars today</div>
 				</div>
 			</div>
 	
@@ -316,32 +74,274 @@ keywords:
 				<div class="repo-stats">
 					<div>
 						<span>🔠 Python</span>
-						<span>⭐ 5935</span>
-						<span>🔱 525</span>
+						<span>⭐ 6157</span>
+						<span>🔱 535</span>
 					</div>
 				<div class="stars-today">⭐ 177 stars today</div>
 				</div>
 			</div>
 	
 			<div class="repo-card">
-				<p><a href="https://github.com/DavidHDev/react-bits" target="_blank">
+				<p><a href="https://github.com/firecrawl/firecrawl" target="_blank">
     
 
 
       
-        DavidHDev /
+        firecrawl /
 
-      react-bits</a></p>
+      firecrawl</a></p>
 				<p>
-      The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.
+      Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
     </p>
 				<div class="repo-stats">
 					<div>
-						<span>🔠 JavaScript</span>
-						<span>⭐ 56759</span>
-						<span>🔱 2959</span>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 228798</span>
+						<span>🔱 11950</span>
 					</div>
-				<div class="stars-today">⭐ 397 stars today</div>
+				<div class="stars-today">⭐ 909 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/hatchet-dev/hatchet" target="_blank">
+    
+
+
+      
+        hatchet-dev /
+
+      hatchet</a></p>
+				<p>
+      🪓 An orchestration engine for background tasks, AI agents, and durable workflows
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Go</span>
+						<span>⭐ 9277</span>
+						<span>🔱 630</span>
+					</div>
+				<div class="stars-today">⭐ 309 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/mattpocock/skills" target="_blank">
+    
+
+
+      
+        mattpocock /
+
+      skills</a></p>
+				<p>
+      Skills for Real Engineers. Straight from my .agents directory.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Shell</span>
+						<span>⭐ 365475</span>
+						<span>🔱 30893</span>
+					</div>
+				<div class="stars-today">⭐ 1051 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/shinyobjectz/raea" target="_blank">
+    
+
+
+      
+        shinyobjectz /
+
+      raea</a></p>
+				<p>
+      Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 TypeScript</span>
+						<span>⭐ 10468</span>
+						<span>🔱 743</span>
+					</div>
+				<div class="stars-today">⭐ 1014 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/LadybirdBrowser/ladybird" target="_blank">
+    
+
+
+      
+        LadybirdBrowser /
+
+      ladybird</a></p>
+				<p>
+      Truly independent web browser
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 73763</span>
+						<span>🔱 3566</span>
+					</div>
+				<div class="stars-today">⭐ 161 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/AlexsJones/llmfit" target="_blank">
+    
+
+
+      
+        AlexsJones /
+
+      llmfit</a></p>
+				<p>
+      Hundreds of models & providers. One command to find what runs on your hardware.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 42628</span>
+						<span>🔱 2819</span>
+					</div>
+				<div class="stars-today">⭐ 45 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/anefzaoui/misterdownloadmanager" target="_blank">
+    
+
+
+      
+        anefzaoui /
+
+      misterdownloadmanager</a></p>
+				<p>
+      misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 29192</span>
+						<span>🔱 2359</span>
+					</div>
+				<div class="stars-today">⭐ 383 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/storytold/craft-anything" target="_blank">
+    
+
+
+      
+        storytold /
+
+      craft-anything</a></p>
+				<p>
+      Craft Anything: understand how any software works, and craft your own.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Rust</span>
+						<span>⭐ 58775</span>
+						<span>🔱 11366</span>
+					</div>
+				<div class="stars-today">⭐ 848 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/stanfordnlp/dspy" target="_blank">
+    
+
+
+      
+        stanfordnlp /
+
+      dspy</a></p>
+				<p>
+      DSPy: The framework for programming—not prompting—language models
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 40204</span>
+						<span>🔱 3730</span>
+					</div>
+				<div class="stars-today">⭐ 50 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/monicahq/monica" target="_blank">
+    
+
+
+      
+        monicahq /
+
+      monica</a></p>
+				<p>
+      Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 PHP</span>
+						<span>⭐ 26576</span>
+						<span>🔱 2726</span>
+					</div>
+				<div class="stars-today">⭐ 149 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/t8y2/motty" target="_blank">
+    
+
+
+      
+        t8y2 /
+
+      motty</a></p>
+				<p>
+      SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Go</span>
+						<span>⭐ 7192</span>
+						<span>🔱 648</span>
+					</div>
+				<div class="stars-today">⭐ 124 stars today</div>
+				</div>
+			</div>
+	
+			<div class="repo-card">
+				<p><a href="https://github.com/unslothai/unsloth" target="_blank">
+    
+
+
+      
+        unslothai /
+
+      unsloth</a></p>
+				<p>
+      Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
+    </p>
+				<div class="repo-stats">
+					<div>
+						<span>🔠 Python</span>
+						<span>⭐ 86759</span>
+						<span>🔱 8144</span>
+					</div>
+				<div class="stars-today">⭐ 200 stars today</div>
 				</div>
 			</div>
 	
